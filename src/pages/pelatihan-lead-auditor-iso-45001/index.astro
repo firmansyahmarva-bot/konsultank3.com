@@ -1,0 +1,158 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'course',
+  title: 'Pelatihan Lead Auditor ISO 45001:2018 K3 | Konsultan K3',
+  description: 'Pelatihan Lead Auditor dan Internal Auditor ISO 45001:2018 berbasis ISO 19011. Beda jalur terakreditasi vs internal, silabus, syarat, dan in-house.',
+  canonical: '/pelatihan-lead-auditor-iso-45001/',
+  label: 'Lead Auditor ISO 45001',
+  parent: { href: '/pelatihan/', label: 'Pelatihan' },
+  eyebrow: 'Audit Sistem Manajemen K3 Internasional',
+  h1: 'Pelatihan Lead Auditor dan Internal Auditor ISO 45001:2018',
+  intro: 'Audit yang tajam membedakan sistem manajemen K3 yang benar-benar melindungi pekerja dari sistem yang hanya indah di atas kertas. Program ini membekali HSE Manager, koordinator QHSE, konsultan, dan calon auditor dengan penguasaan mendalam klausul ISO 45001:2018 serta teknik memimpin audit berbasis ISO 19011 — mulai dari perencanaan, wawancara, verifikasi bukti lapangan, hingga pelaporan ketidaksesuaian dan tindak lanjut.',
+  image: '/assets/images/pelatihan-auditor-smk3-surabaya-hero.jpg',
+  imageAlt: 'Ilustrasi sesi pelatihan auditor sistem manajemen K3 ISO 45001',
+  highlights: ['ISO 45001:2018 & ISO 19011', 'Jalur Internal & Lead Auditor', 'Simulasi audit & penulisan NCR'],
+  primaryCta: 'Tanya Jadwal Auditor ISO 45001',
+  presetMessage: 'Halo Kak, saya mau tanya jadwal dan perbedaan jalur pelatihan Internal Auditor vs Lead Auditor ISO 45001:2018.',
+  brief: 'Sebutkan tujuan Anda (audit internal perusahaan, audit pemasok/kontraktor, atau karier auditor pihak ketiga), jumlah peserta, serta pengalaman ISO 45001 saat ini.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'apa', nav: 'Apa itu',
+      heading: 'Apa itu Pelatihan Lead Auditor dan Internal Auditor ISO 45001:2018',
+      paragraphs: [
+        'Pelatihan Lead Auditor ISO 45001:2018 adalah program pengembangan kompetensi untuk merencanakan, memimpin, melaksanakan, melaporkan, dan menindaklanjuti audit Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3 internasional) sesuai persyaratan ISO 45001:2018 dengan panduan pelaksanaan audit ISO 19011 (serta prinsip audit pihak ketiga ISO/IEC 17021-1 untuk jalur Lead Auditor).',
+        'Banyak tim HSE kesulitan membedakan antara sekadar memeriksa kelengkapan dokumen dan melakukan audit berbasis risiko. Melalui pelatihan ini, peserta berlatih menelusuri konteks organisasi, mengevaluasi kualitas HIRADC, menguji keterlibatan pekerja, menilai pengendalian kontraktor dan Management of Change, serta merumuskan temuan ketidaksesuaian (Non-Conformity Report / NCR) secara objektif berdasarkan bukti audit.',
+        'Memilih jalur pelatihan yang tepat — apakah Internal Auditor atau Lead Auditor — sangat penting agar investasi pelatihan sesuai tujuan karier maupun kebutuhan audit perusahaan.',
+      ],
+    },
+    {
+      id: 'jenjang', nav: 'Jenjang & jalur',
+      heading: 'Jenjang / Jenis Pelatihan Auditor ISO 45001 dan Beda dengan Auditor SMK3',
+      paragraphs: [
+        'Sebelum mendaftar, kenali perbedaan tiga jenis program audit K3 yang paling sering dicari di Indonesia agar Anda tidak salah memilih skema.',
+      ],
+      table: {
+        headers: ['Program', 'Standar Acuan', 'Kegunaan Utama', 'Catatan Penting'],
+        rows: [
+          ['Internal Auditor ISO 45001:2018', 'ISO 45001:2018 & ISO 19011', 'Memenuhi kewajiban audit internal (klausul 9.2) dan audit kontraktor/vendor (pihak pertama & kedua)', 'Sangat praktis untuk tim QHSE, manajer departemen, dan pengawas internal; ideal untuk in-house'],
+          ['Lead Auditor ISO 45001:2018', 'ISO 45001:2018, ISO 19011 & ISO/IEC 17021-1', 'Memimpin tim audit lintas lokasi, audit pihak kedua skala besar, atau jalur menuju auditor badan sertifikasi (pihak ketiga)', 'Bila menargetkan registrasi auditor pihak ketiga, pilih jalur melalui lembaga pelatihan mitra terakreditasi (misalnya skema CQI/IRCA atau Exemplar Global)'],
+          ['Auditor SMK3 Kemnaker RI', 'PP Nomor 50 Tahun 2012 (166 kriteria)', 'Kewenangan audit SMK3 nasional sesuai regulasi ketenagakerjaan Indonesia', 'Skema regulasi nasional yang berbeda dari ISO 45001; memiliki pelatihan dan SKP tersendiri'],
+        ],
+      },
+      paragraphsAfter: [],
+      list: [
+        'Kami transparan mengenai status skema: pelatihan Internal Auditor dan pemahaman/implementasi ISO 45001 diselenggarakan langsung (publik maupun in-house), sementara peserta yang memerlukan sertifikat Lead Auditor terdaftar pada skema internasional tertentu dikoordinasikan bersama lembaga pelatihan mitra terakreditasi yang sesuai.',
+      ],
+      links: [
+        { href: '/pelatihan-auditor-smk3-kemnaker/', text: 'Bandingkan dengan Pelatihan Auditor SMK3 Kemnaker RI' },
+        { href: '/konsultan-iso-45001/', text: 'Layanan Konsultan Penerapan ISO 45001' },
+      ],
+    },
+    {
+      id: 'hukum', nav: 'Dasar hukum & standar',
+      heading: 'Dasar Hukum dan Acuan Standar Pelatihan Auditor ISO 45001',
+      paragraphs: [
+        'Meskipun ISO 45001 bersifat standar internasional sukarela, klausul 6.1.3 dan 9.1.2 mewajibkan organisasi mengevaluasi kepatuhan terhadap peraturan perundangan K3 yang berlaku. Karena itu auditor ISO 45001 di Indonesia wajib memahami regulasi nasional di samping standar ISO.',
+      ],
+      list: [
+        'ISO 45001:2018 — Occupational Health and Safety Management Systems — Requirements with guidance for use.',
+        'ISO 19011:2018 — Guidelines for Auditing Management Systems.',
+        'ISO/IEC 17021-1 — Conformity assessment — Requirements for bodies providing audit and certification of management systems (acuan audit pihak ketiga).',
+        'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja serta PP Nomor 50 Tahun 2012 tentang SMK3 (sebagai acuan evaluasi kepatuhan hukum K3 Indonesia).',
+      ],
+    },
+    {
+      id: 'silabus', nav: 'Silabus',
+      heading: 'Silabus Pembelajaran Lead Auditor & Internal Auditor ISO 45001',
+      paragraphs: [
+        'Silabus menekankan studi kasus industri nyata, role-play wawancara audit, dan latihan menulis temuan berbasis bukti objektif.',
+      ],
+      table: {
+        headers: ['Modul', 'Cakupan Pembahasan & Latihan'],
+        rows: [
+          ['1. Konsep & Struktur ISO 45001:2018', 'High-Level Structure (Annex SL), perbedaan kunci dari OHSAS 18001, konsep konteks organisasi, pekerja, risiko & peluang K3'],
+          ['2. Telaah Mendalam Klausul 4–10', 'Klausul 4 (konteks), 5 (kepemimpinan & partisipasi pekerja), 6 (HIRADC & kewajiban hukum), 7 (dukungan), 8 (operasi, MOC, kontraktor, darurat), 9 (evaluasi kinerja), 10 (insiden & peningkatan)'],
+          ['3. Prinsip & Manajemen Program Audit (ISO 19011)', 'Integritas, penyajian yang adil, pendekatan berbasis bukti & risiko, peran Lead Auditor vs anggota tim, penyusunan program & rencana audit'],
+          ['4. Persiapan & Audit Tahap 1 (Dokumen)', 'Tinjauan informasi terdokumentasi, identifikasi titik kritis risiko, penyusunan checklist audit berbasis proses (bukan sekadar daftar klausul)'],
+          ['5. Pelaksanaan Audit Lapangan (Role-Play)', 'Opening meeting, teknik bertanya terbuka, wawancara manajemen puncak & pekerja lapangan, verifikasi bukti fisik vs rekaman, menangani situasi sulit'],
+          ['6. Penulisan Temuan & Klasifikasi NCR', 'Membedakan temuan Mayor, Minor, dan Observasi; merumuskan pernyataan temuan (Problem–Location–Objective Evidence–Requirement); closing meeting'],
+          ['7. Evaluasi Tindakan Korektif & Penutupan', 'Menilai kecukupan analisis akar masalah (root cause) dari auditee, verifikasi efektivitas koreksi, dan penyusunan laporan audit final'],
+          ['8. Ujian & Evaluasi Akhir', 'Penilaian partisipasi studi kasus serta ujian tertulis pemahaman standar dan skenario audit'],
+        ],
+      },
+    },
+    {
+      id: 'alur', nav: 'Alur & ujian',
+      heading: 'Alur Pelatihan dan Ujian Auditor ISO 45001',
+      list: [
+        'Konsultasi pemilihan jalur yang tepat (Internal Auditor, Integrasi QHSE ISO 9001/14001/45001, atau Lead Auditor skema terakreditasi).',
+        'Penilaian kesiapan dasar peserta mengenai pemahaman klausul ISO 45001.',
+        'Sesi pembelajaran interaktif, workshop penulisan checklist, dan simulasi audit (role-play).',
+        'Evaluasi berkelanjutan atas latihan kelompok dan ujian akhir sesuai skema pelatihan.',
+        'Penerbitan sertifikat kelulusan atau penyelesaian pelatihan sesuai skema yang diikuti.',
+      ],
+      paragraphs: [
+        'Durasi pelatihan menyesuaikan jalur yang dipilih (jalur Lead Auditor memiliki jam pembelajaran dan intensitas evaluasi lebih panjang dibanding Internal Auditor). Detail durasi dan jadwal diinformasikan saat konsultasi.',
+      ],
+    },
+    {
+      id: 'syarat', nav: 'Persyaratan',
+      heading: 'Persyaratan Peserta Pelatihan Auditor ISO 45001',
+      list: [
+        'Disarankan telah memiliki pemahaman dasar klausul ISO 45001:2018 atau pengalaman praktis dalam penerapan sistem manajemen K3 / SMK3 di tempat kerja.',
+        'Memahami prinsip dasar manajemen risiko (HIRADC), hierarki pengendalian, serta gambaran umum regulasi K3 Indonesia.',
+        'Cocok untuk HSE Manager, Koordinator ISO/QHSE, Ahli K3 Umum, konsultan K3, supervisor operasional, dan calon auditor sistem manajemen.',
+        'Identitas diri dan surat tugas (untuk utusan perusahaan); untuk jalur skema internasional tertentu, persyaratan tambahan mengikuti ketentuan lembaga penyelenggara mitra.',
+      ],
+      paragraphs: [
+        'Bagi tim yang belum mengenal klausul ISO 45001 sama sekali, sesi Awareness ISO 45001 dapat diambil terlebih dahulu sebelum masuk ke teknik audit.',
+      ],
+    },
+    {
+      id: 'integrasi', nav: 'Audit terintegrasi',
+      heading: 'Opsi Pelatihan In-House dan Audit Terintegrasi (ISO 45001, 14001, 9001)',
+      paragraphs: [
+        'Banyak perusahaan di Indonesia menjalankan Integrated Management System (IMS) sekaligus untuk Mutu (ISO 9001), Lingkungan (ISO 14001), dan K3 (ISO 45001). Pada format in-house, pelatihan Internal Auditor dapat dirancang sebagai audit terintegrasi menggunakan prosedur, HIRADC, dan aspek lingkungan aktual milik perusahaan Anda, sehingga peserta langsung menghasilkan rencana audit internal siap pakai.',
+      ],
+      links: [
+        { href: '/konsultasi-integrated-management-system/', text: 'Konsultasi Integrated Management System (IMS)' },
+        { href: '/konsultan-iso-14001-iso-9001/', text: 'Konsultan ISO 14001 & ISO 9001' },
+        { href: '/in-house-training-k3-jakarta-surabaya-balikpapan/', text: 'Layanan In-House Training K3' },
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Pelatihan Lead Auditor ISO 45001',
+  faqs: [
+    { q: 'Apakah dengan sertifikat Lead Auditor ISO 45001 saya boleh mengaudit SMK3 PP 50/2012?', a: 'Untuk audit internal perusahaan tentu sangat membantu, tetapi untuk melaksanakan audit eksternal SMK3 sesuai PP 50/2012 atas nama lembaga audit SMK3, auditor wajib memiliki sertifikat dan penunjukan Auditor SMK3 dari Kementerian Ketenagakerjaan RI.' },
+    { q: 'Apakah untuk menjadi auditor internal di perusahaan wajib mengambil Lead Auditor?', a: 'Tidak wajib. ISO 45001 klausul 9.2 dan 7.2 mensyaratkan auditor internal yang kompeten dan objektif, yang pada umumnya cukup dipenuhi melalui pelatihan Internal Auditor ISO 45001 ditambah pengalaman praktik audit. Lead Auditor lebih tepat bagi ketua tim audit multi-site, konsultan, atau calon auditor badan sertifikasi.' },
+    { q: 'Apa perbedaan pelatihan Lead Auditor terakreditasi (misalnya CQI/IRCA atau Exemplar Global) dengan pelatihan biasa?', a: 'Pelatihan pada skema terakreditasi mengikuti silabus, rasio instruktur, dan sistem ujian terstandar yang menjadi syarat administratif bila Anda ingin mendaftar sebagai auditor pihak ketiga di badan sertifikasi. Sampaikan tujuan karier Anda saat konsultasi agar kami arahkan ke jalur yang tepat.' },
+    { q: 'Apakah pelatihan Lead Auditor bisa diikuti secara online?', a: 'Banyak penyelenggara menyediakan format tatap muka maupun virtual live classroom secara interaktif. Pastikan jadwal dan ketentuan ujian jalur yang Anda pilih sebelum mendaftar.' },
+    { q: 'Apakah sertifikat pelatihan Lead Auditor ISO 45001 punya masa berlaku?', a: 'Sertifikat penyelesaian/kelulusan kursus umumnya berlaku selama edisi standar ISO 45001:2018 masih aktif (kecuali bila ada revisi besar standar yang memerlukan kursus transisi). Sementara registrasi auditor profesional pada badan registrasi tertentu memiliki syarat pembaruan dan log jam audit tahunan.' },
+    { q: 'Apakah peserta harus sudah punya sertifikat Ahli K3 Umum sebelum ikut?', a: 'Tidak wajib, meskipun latar belakang Ahli K3 Umum atau pengalaman HSE membuat peserta jauh lebih cepat memahami evaluasi kepatuhan hukum dan pengendalian bahaya di lapangan.' },
+    { q: 'Bisakah pelatihan auditor internal ISO 45001 digabung dengan simulasi audit langsung di pabrik kami?', a: 'Bisa melalui skema in-house training. Hari terakhir dapat diisi praktik live audit di beberapa departemen perusahaan Anda yang didampingi instruktur.' },
+    { q: 'Bagaimana cara mendapatkan jadwal kelas dan penawaran in-house 2027?', a: 'Hubungi tim kami melalui WhatsApp atau isi formulir di halaman Minta Penawaran dengan menyebutkan jalur yang diminati (Internal atau Lead Auditor) dan jumlah peserta.' },
+  ],
+  ctaHeading: 'Bangun tim auditor internal dan Lead Auditor ISO 45001 yang tajam',
+  cta: 'Ceritakan tujuan pelatihan Anda (audit internal perusahaan, audit vendor, atau jalur Lead Auditor) serta jumlah peserta. Kami rekomendasikan jalur paling efisien beserta jadwalnya.',
+  related: [
+    { href: '/konsultan-iso-45001/', text: 'Jasa Konsultan ISO 45001' },
+    { href: '/pelatihan-auditor-smk3-kemnaker/', text: 'Pelatihan Auditor SMK3 Kemnaker' },
+    { href: '/konsultasi-integrated-management-system/', text: 'Konsultasi Integrated Management System' },
+    { href: '/jasa-konsultan-smk3/', text: 'Jasa Konsultan SMK3 PP 50/2012' },
+    { href: '/penyusunan-hiradc-jsa/', text: 'Jasa Penyusunan HIRADC & JSA' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal Pelatihan K3 2027' },
+    { href: '/biaya-pelatihan-k3/', text: 'Komponen Biaya Pelatihan K3' },
+    { href: '/pelatihan/', text: 'Katalog Pelatihan K3' },
+  ],
+  sources: [
+    { text: 'ISO 45001:2018 Occupational Health and Safety Management Systems — Requirements with guidance for use' },
+    { text: 'ISO 19011:2018 Guidelines for Auditing Management Systems' },
+    { text: 'ISO/IEC 17021-1 Conformity Assessment — Requirements for Bodies Providing Audit and Certification of Management Systems' },
+    { text: 'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja' },
+  ],
+};
+---
+<ServiceLayout page={page} />

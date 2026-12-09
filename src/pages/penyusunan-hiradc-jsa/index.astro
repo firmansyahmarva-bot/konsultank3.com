@@ -1,0 +1,154 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'service',
+  title: 'Jasa Penyusunan HIRADC & JSA Perusahaan | Konsultan K3',
+  description: 'Jasa penyusunan HIRADC, HIRARC, dan JSA: identifikasi bahaya, penilaian risiko, matriks risiko, hierarki pengendalian, dan risk register siap audit.',
+  canonical: '/penyusunan-hiradc-jsa/',
+  label: 'HIRADC & JSA',
+  parent: { href: '/layanan/', label: 'Layanan' },
+  eyebrow: 'Manajemen risiko K3',
+  h1: 'Jasa Penyusunan HIRADC dan JSA yang Benar-Benar Dipakai di Lapangan',
+  intro: 'HIRADC dan JSA adalah fondasi pengendalian risiko K3, tetapi di banyak perusahaan keduanya hanya menjadi dokumen audit yang tidak dibaca. Kami membantu menyusun identifikasi bahaya, penilaian risiko, dan pengendalian yang spesifik pada aktivitas Anda, melibatkan pekerja, dan terhubung ke prosedur, izin kerja, serta pelatihan.',
+  serviceType: 'Penyusunan HIRADC, HIRARC, dan Job Safety Analysis',
+  image: '/assets/images/Advanced-Accident-Investigation.jpg',
+  imageAlt: 'Ilustrasi tim K3 menganalisis bahaya pekerjaan di lapangan',
+  highlights: ['Spesifik per aktivitas', 'Matriks risiko yang konsisten', 'Siap audit SMK3 dan ISO 45001'],
+  primaryCta: 'Diskusikan Penyusunan HIRADC',
+  presetMessage: 'Halo Kak, kami mau diskusi penyusunan HIRADC dan JSA untuk perusahaan kami.',
+  brief: 'Siapkan daftar departemen dan aktivitas utama, prosedur yang sudah ada, data insiden, dan matriks risiko perusahaan bila sudah ditetapkan.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'pengertian', nav: 'Pengertian',
+      heading: 'Apa itu HIRADC, HIRARC, dan JSA',
+      paragraphs: [
+        'HIRADC (Hazard Identification, Risk Assessment and Determining Control) adalah proses sistematis untuk mengidentifikasi bahaya pada seluruh aktivitas, menilai tingkat risikonya, lalu menetapkan pengendalian. Istilah HIRARC dan IBPR (Identifikasi Bahaya dan Penilaian Risiko) pada dasarnya merujuk pada proses yang sama. Hasilnya berupa risk register yang menjadi dasar program K3.',
+        'JSA (Job Safety Analysis) atau JHA lebih rinci: satu pekerjaan dipecah menjadi langkah-langkah, lalu bahaya dan pengendalian ditetapkan per langkah. JSA biasanya dipakai untuk pekerjaan nonrutin atau berisiko tinggi dan sering menjadi lampiran izin kerja.',
+        'Identifikasi bahaya dan penilaian risiko dipersyaratkan dalam PP 50/2012 maupun klausul 6.1 ISO 45001. Auditor tidak hanya memeriksa keberadaan dokumen, tetapi juga apakah pengendalian yang tertulis benar-benar diterapkan dan apakah dokumen diperbarui ketika terjadi perubahan.',
+      ],
+    },
+    {
+      id: 'perbedaan', nav: 'HIRADC vs JSA',
+      heading: 'Kapan memakai HIRADC dan kapan memakai JSA',
+      table: {
+        headers: ['Aspek', 'HIRADC', 'JSA'],
+        rows: [
+          ['Cakupan', 'Seluruh aktivitas, area, dan proses perusahaan', 'Satu pekerjaan tertentu'],
+          ['Tingkat detail', 'Per aktivitas', 'Per langkah kerja'],
+          ['Penggunaan', 'Dasar program K3, sasaran, dan prioritas', 'Briefing sebelum kerja dan lampiran izin kerja'],
+          ['Pembaruan', 'Berkala dan saat ada perubahan atau insiden', 'Saat metode kerja, alat, atau lokasi berubah'],
+          ['Penyusun', 'Pemilik proses bersama HSE', 'Pengawas dan pekerja yang melakukan pekerjaan'],
+        ],
+      },
+      paragraphs: [
+        'Keduanya saling melengkapi. HIRADC menunjukkan aktivitas mana yang berisiko tinggi, sedangkan JSA merinci cara aman melakukan aktivitas tersebut.',
+      ],
+      links: [
+        { href: '/downloads/Formulir-JSA-Job-Safety-Analysis.html', text: 'Unduh formulir JSA' },
+      ],
+    },
+    {
+      id: 'metode', nav: 'Metodologi',
+      heading: 'Metodologi penilaian risiko yang konsisten',
+      paragraphs: [
+        'Masalah terbesar pada HIRADC adalah penilaian yang tidak konsisten antar departemen. Satu tim menilai bekerja di ketinggian sebagai risiko sedang, tim lain menilai risiko tinggi. Karena itu kami mulai dengan menyepakati matriks risiko perusahaan: definisi tingkat keparahan, kemungkinan, kategori risiko, dan siapa yang berwenang menerima risiko pada tiap kategori.',
+      ],
+      table: {
+        headers: ['Langkah', 'Penjelasan'],
+        rows: [
+          ['Inventarisasi aktivitas', 'Rutin, nonrutin, dan darurat, termasuk kontraktor dan tamu'],
+          ['Identifikasi bahaya', 'Fisika, kimia, biologi, ergonomi, psikososial, mekanis, listrik, dan lainnya'],
+          ['Risiko awal', 'Penilaian dengan pengendalian yang sudah ada'],
+          ['Pengendalian tambahan', 'Mengikuti hierarki: eliminasi, substitusi, rekayasa, administratif, APD'],
+          ['Risiko sisa', 'Penilaian ulang setelah pengendalian tambahan'],
+          ['Penanggung jawab dan tenggat', 'Setiap pengendalian tambahan memiliki pemilik dan target waktu'],
+        ],
+      },
+    },
+    {
+      id: 'hierarki', nav: 'Hierarki pengendalian',
+      heading: 'Hierarki pengendalian: jangan langsung melompat ke APD',
+      paragraphs: [
+        'Pengendalian yang paling efektif menghilangkan bahaya dari sumbernya. APD adalah lapis terakhir karena bergantung pada perilaku pekerja dan kondisi alat. HIRADC yang baik menunjukkan bahwa opsi di tingkat atas sudah dipertimbangkan sebelum memilih pengendalian di tingkat bawah.',
+      ],
+      table: {
+        headers: ['Tingkat', 'Contoh'],
+        rows: [
+          ['Eliminasi', 'Merakit di permukaan tanah agar tidak perlu bekerja di ketinggian'],
+          ['Substitusi', 'Mengganti pelarut berbahaya dengan bahan berbasis air'],
+          ['Rekayasa teknik', 'Guard mesin, ventilasi lokal, guardrail, interlock'],
+          ['Administratif', 'Prosedur, izin kerja, rambu, pelatihan, rotasi kerja'],
+          ['APD', 'Full body harness, respirator, pelindung telinga, sarung tangan'],
+        ],
+      },
+      links: [
+        { href: '/alat-pelindung-diri/', text: 'Standar pemilihan APD' },
+      ],
+    },
+    {
+      id: 'proses', nav: 'Proses kerja',
+      heading: 'Proses penyusunan bersama tim Anda',
+      list: [
+        'Kick-off dan penyepakatan matriks risiko serta format register.',
+        'Workshop per departemen dengan pemilik proses, pengawas, dan perwakilan pekerja.',
+        'Peninjauan lapangan untuk memverifikasi aktivitas dan pengendalian yang ada.',
+        'Penyusunan risk register dan JSA untuk pekerjaan berisiko tinggi.',
+        'Penyelarasan dengan prosedur, izin kerja, program pelatihan, dan rencana inspeksi.',
+        'Pelatihan tim internal agar mampu memperbarui HIRADC dan menyusun JSA secara mandiri.',
+      ],
+      paragraphs: [
+        'Melibatkan pekerja bukan sekadar formalitas. Pekerja paling memahami cara pekerjaan benar-benar dilakukan, termasuk jalan pintas yang tidak tertulis. Partisipasi pekerja juga merupakan persyaratan ISO 45001.',
+      ],
+    },
+    {
+      id: 'deliverables', nav: 'Deliverables',
+      heading: 'Hasil pekerjaan',
+      list: [
+        'Prosedur identifikasi bahaya, penilaian, dan pengendalian risiko.',
+        'Matriks risiko perusahaan dengan definisi yang jelas.',
+        'Risk register HIRADC per departemen atau area dalam format yang dapat diedit.',
+        'JSA untuk pekerjaan berisiko tinggi yang disepakati.',
+        'Daftar tindakan pengendalian tambahan dengan penanggung jawab dan tenggat.',
+        'Materi pelatihan penyusunan HIRADC dan JSA untuk tim internal.',
+      ],
+      paragraphs: [
+        'Untuk proses dengan bahaya besar seperti fasilitas migas dan kimia, HIRADC dapat dilengkapi kajian yang lebih mendalam seperti HAZOP atau fire risk assessment.',
+      ],
+      links: [
+        { href: '/jasa-konsultasi-hazop/', text: 'Studi HAZOP dan HAZID' },
+        { href: '/fire-risk-assessment/', text: 'Fire risk assessment' },
+        { href: '/management-of-change-k3/', text: 'Management of Change' },
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang HIRADC dan JSA',
+  faqs: [
+    { q: 'Apakah HIRADC sama dengan HIRARC dan IBPR?', a: 'Pada praktiknya ketiganya merujuk pada proses identifikasi bahaya, penilaian risiko, dan penetapan pengendalian. Perbedaan istilah biasanya berasal dari kebiasaan perusahaan atau standar yang dirujuk.' },
+    { q: 'Seberapa sering HIRADC harus diperbarui?', a: 'Secara berkala sesuai prosedur perusahaan dan setiap kali terjadi perubahan proses, peralatan, bahan, organisasi, atau setelah insiden. Pembaruan karena perubahan sebaiknya terhubung dengan proses Management of Change.' },
+    { q: 'Apakah JSA wajib untuk semua pekerjaan?', a: 'Umumnya JSA diprioritaskan untuk pekerjaan berisiko tinggi, nonrutin, atau yang memerlukan izin kerja. Pekerjaan rutin berisiko rendah cukup dikendalikan melalui prosedur dan instruksi kerja.' },
+    { q: 'Siapa yang seharusnya menyusun HIRADC?', a: 'Pemilik proses bersama pengawas dan pekerja, difasilitasi oleh fungsi HSE. Konsultan membantu metodologi, fasilitasi, dan kualitas, tetapi kepemilikan risiko tetap pada manajemen lini.' },
+    { q: 'Apakah HIRADC perlu mencakup kontraktor?', a: 'Ya. Aktivitas kontraktor di lokasi Anda harus diidentifikasi bahayanya, dan kontraktor sebaiknya menyusun JSA untuk pekerjaan berisiko tinggi yang mereka lakukan.' },
+    { q: 'Format apa yang dipakai untuk risk register?', a: 'Format dapat menyesuaikan sistem perusahaan, umumnya spreadsheet atau aplikasi manajemen K3. Yang penting adalah kolom yang konsisten, ketertelusuran ke pengendalian, dan kemudahan pembaruan.' },
+    { q: 'Apakah tersedia pelatihan penyusunan HIRADC?', a: 'Ya. Pelatihan dapat dilakukan in-house dengan studi kasus dari aktivitas perusahaan sehingga peserta langsung menghasilkan draf HIRADC dan JSA.' },
+    { q: 'Bagaimana HIRADC dipakai dalam audit?', a: 'Auditor memilih beberapa risiko signifikan, lalu menelusuri apakah pengendalian yang tertulis benar diterapkan di lapangan, apakah pekerja memahaminya, dan apakah ada bukti pemantauannya.' },
+  ],
+  ctaHeading: 'Ubah HIRADC dari dokumen audit menjadi alat kerja',
+  cta: 'Kirim daftar departemen dan aktivitas utama. Kami usulkan metode workshop, jadwal, dan deliverable yang sesuai skala perusahaan Anda.',
+  related: [
+    { href: '/jasa-konsultan-smk3/', text: 'Konsultan SMK3' },
+    { href: '/konsultan-iso-45001/', text: 'Konsultan ISO 45001' },
+    { href: '/jasa-konsultasi-hazop/', text: 'Studi HAZOP' },
+    { href: '/management-of-change-k3/', text: 'Management of Change' },
+    { href: '/pelatihan-investigasi-kecelakaan-kerja-rca-scat/', text: 'Pelatihan investigasi insiden' },
+    { href: '/materi-safety-talk-harian/', text: 'Materi safety talk' },
+    { href: '/layanan/', text: 'Semua layanan' },
+  ],
+  sources: [
+    { text: 'Peraturan Pemerintah Nomor 50 Tahun 2012 tentang Penerapan SMK3' },
+    { text: 'ISO 45001:2018 klausul 6.1 Tindakan untuk menangani risiko dan peluang' },
+  ],
+};
+---
+<ServiceLayout page={page} />

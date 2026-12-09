@@ -1,0 +1,157 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'service',
+  title: 'Konsultan ISO 45001 Sampai Sertifikasi | Konsultan K3',
+  description: 'Konsultan ISO 45001:2018 Indonesia: gap analysis, dokumentasi, pelatihan, audit internal, dan kesiapan audit badan sertifikasi terakreditasi.',
+  canonical: '/konsultan-iso-45001/',
+  label: 'Konsultan ISO 45001',
+  parent: { href: '/layanan/', label: 'Layanan' },
+  eyebrow: 'ISO 45001:2018 / Sistem Manajemen K3 Internasional',
+  h1: 'Konsultan ISO 45001: Dari Gap Analysis hingga Sertifikasi',
+  intro: 'ISO 45001:2018 adalah standar internasional sistem manajemen keselamatan dan kesehatan kerja yang banyak diminta klien global, induk perusahaan, dan tender proyek besar. Kami membantu perusahaan membangun sistem yang memenuhi standar sekaligus kewajiban hukum K3 Indonesia, lalu menyiapkan audit oleh badan sertifikasi terakreditasi.',
+  serviceType: 'Konsultasi penerapan dan kesiapan sertifikasi ISO 45001:2018',
+  image: '/assets/images/hero-safety-officer.jpg',
+  imageAlt: 'Ilustrasi profesional K3 menyiapkan sistem manajemen ISO 45001',
+  highlights: ['Struktur high level ISO', 'Selaras dengan SMK3 PP 50/2012', 'Siap audit tahap 1 dan 2'],
+  primaryCta: 'Diskusikan Target Sertifikasi',
+  presetMessage: 'Halo Kak, kami mau diskusi pendampingan penerapan dan sertifikasi ISO 45001 untuk perusahaan kami.',
+  brief: 'Sebutkan ruang lingkup yang ingin disertifikasi, jumlah pekerja dan lokasi, sistem ISO yang sudah dimiliki, serta tenggat dari klien atau tender.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'apa', nav: 'Tentang ISO 45001',
+      heading: 'Apa itu ISO 45001 dan kapan perusahaan membutuhkannya',
+      paragraphs: [
+        'ISO 45001 diterbitkan pada 2018 menggantikan OHSAS 18001. Standar ini memakai struktur yang sama dengan ISO 9001 dan ISO 14001 sehingga mudah diintegrasikan. Fokusnya adalah konteks organisasi, kepemimpinan, partisipasi pekerja, pengelolaan risiko dan peluang, serta peningkatan berkelanjutan kinerja K3.',
+        'Sertifikasi ISO 45001 bersifat sukarela. Namun dalam praktik, sertifikat ini sering menjadi syarat prakualifikasi vendor bagi perusahaan migas, pertambangan, manufaktur multinasional, dan proyek infrastruktur. Bagi perusahaan yang beroperasi di Indonesia, ISO 45001 tidak menggantikan kewajiban SMK3 berdasarkan PP 50/2012, sehingga pendekatan terbaik adalah satu sistem yang memenuhi keduanya.',
+        'Konsultan ISO 45001 membantu menerjemahkan klausul standar menjadi proses kerja yang nyata, menyiapkan bukti, dan melatih tim internal sehingga audit sertifikasi berjalan lancar dan sistem tetap hidup setelah sertifikat terbit.',
+      ],
+    },
+    {
+      id: 'klausul', nav: 'Klausul standar',
+      heading: 'Klausul ISO 45001 dan bukti yang perlu disiapkan',
+      paragraphs: [
+        'Klausul 4 sampai 10 berisi persyaratan yang diaudit. Tabel berikut merangkum fokus tiap klausul dan contoh bukti yang biasanya diminta auditor badan sertifikasi.',
+      ],
+      table: {
+        headers: ['Klausul', 'Fokus', 'Contoh bukti'],
+        rows: [
+          ['4. Konteks organisasi', 'Isu internal dan eksternal, pihak berkepentingan, ruang lingkup sistem', 'Analisis konteks, daftar pihak berkepentingan, pernyataan ruang lingkup'],
+          ['5. Kepemimpinan dan partisipasi pekerja', 'Komitmen pimpinan, kebijakan K3, peran, konsultasi dan partisipasi pekerja', 'Kebijakan K3, struktur tanggung jawab, notulen konsultasi pekerja atau P2K3'],
+          ['6. Perencanaan', 'Identifikasi bahaya, penilaian risiko dan peluang, kewajiban kepatuhan, sasaran', 'Register HIRADC, register peraturan, sasaran dan program K3'],
+          ['7. Dukungan', 'Sumber daya, kompetensi, kepedulian, komunikasi, informasi terdokumentasi', 'Matriks kompetensi, rekaman pelatihan, rencana komunikasi, pengendalian dokumen'],
+          ['8. Operasi', 'Hierarki pengendalian, manajemen perubahan, pengadaan, kontraktor, tanggap darurat', 'Izin kerja, prosedur MOC, evaluasi kontraktor, rencana dan rekaman drill'],
+          ['9. Evaluasi kinerja', 'Pemantauan, evaluasi kepatuhan, audit internal, tinjauan manajemen', 'Indikator kinerja, laporan evaluasi kepatuhan, laporan audit, notulen tinjauan'],
+          ['10. Peningkatan', 'Insiden, ketidaksesuaian, tindakan korektif, peningkatan berkelanjutan', 'Laporan investigasi, register tindakan korektif, bukti efektivitas'],
+        ],
+      },
+    },
+    {
+      id: 'tahapan', nav: 'Tahapan',
+      heading: 'Tahapan pendampingan menuju sertifikasi ISO 45001',
+      paragraphs: [
+        'Jadwal disesuaikan dengan kesiapan awal dan target perusahaan. Sistem perlu berjalan cukup lama untuk menghasilkan rekaman, termasuk minimal satu siklus audit internal dan tinjauan manajemen sebelum audit sertifikasi.',
+      ],
+      table: {
+        headers: ['Tahap', 'Kegiatan', 'Keluaran'],
+        rows: [
+          ['Gap analysis', 'Penilaian kondisi saat ini terhadap seluruh klausul dan kewajiban hukum K3 Indonesia.', 'Laporan kesenjangan dan rencana proyek.'],
+          ['Perancangan sistem', 'Penetapan ruang lingkup, konteks, kebijakan, peran, dan arsitektur dokumen.', 'Kerangka sistem dan daftar dokumen.'],
+          ['Dokumentasi dan risiko', 'Penyusunan prosedur, HIRADC, register peraturan, dan sasaran K3.', 'Informasi terdokumentasi yang terkendali.'],
+          ['Penerapan', 'Pendampingan operasional, partisipasi pekerja, pengendalian kontraktor, dan drill.', 'Rekaman penerapan.'],
+          ['Pelatihan', 'Kepedulian ISO 45001 dan pelatihan auditor internal.', 'Rekaman kompetensi.'],
+          ['Audit internal dan tinjauan manajemen', 'Audit penuh, tindakan korektif, dan tinjauan manajemen.', 'Laporan audit dan notulen tinjauan.'],
+          ['Audit sertifikasi', 'Pendampingan audit tahap 1 (kesiapan dokumen) dan tahap 2 (penerapan) oleh badan sertifikasi.', 'Rencana penutupan temuan.'],
+        ],
+      },
+    },
+    {
+      id: 'smk3', nav: 'Selaras SMK3',
+      heading: 'Menyelaraskan ISO 45001 dengan SMK3 PP 50/2012',
+      paragraphs: [
+        'Perusahaan di Indonesia yang memenuhi kriteria wajib SMK3 perlu memastikan sistem ISO 45001-nya juga memenuhi kriteria audit SMK3. Banyak persyaratan beririsan, tetapi beberapa kewajiban nasional harus ditambahkan secara eksplisit.',
+      ],
+      table: {
+        headers: ['Topik', 'ISO 45001', 'Tambahan untuk kepatuhan Indonesia'],
+        rows: [
+          ['Partisipasi pekerja', 'Konsultasi dan partisipasi pekerja non-manajerial', 'P2K3 yang disahkan instansi ketenagakerjaan'],
+          ['Kompetensi', 'Kompetensi berdasarkan kebutuhan', 'Lisensi dan sertifikat Kemnaker seperti Ahli K3, operator SIO, petugas P3K dan kebakaran'],
+          ['Peralatan', 'Pengendalian operasional', 'Riksa uji pesawat angkat, bejana tekan, instalasi listrik, dan lainnya'],
+          ['Lingkungan kerja', 'Pemantauan dan pengukuran', 'Pengukuran sesuai Permenaker 5/2018'],
+          ['Audit', 'Audit internal dan audit sertifikasi', 'Audit SMK3 oleh lembaga audit yang ditunjuk'],
+        ],
+      },
+      links: [
+        { href: '/jasa-konsultan-smk3/', text: 'Jasa konsultan SMK3 PP 50/2012' },
+        { href: '/konsultasi-integrated-management-system/', text: 'Integrated Management System' },
+      ],
+    },
+    {
+      id: 'badan-sertifikasi', nav: 'Badan sertifikasi',
+      heading: 'Memilih badan sertifikasi dan memahami peran konsultan',
+      paragraphs: [
+        'Sertifikat ISO 45001 diterbitkan oleh badan sertifikasi, bukan oleh konsultan. Pilih badan sertifikasi yang terakreditasi oleh badan akreditasi anggota IAF, misalnya KAN di Indonesia, agar sertifikat diakui oleh klien dan pemilik tender. Periksa ruang lingkup akreditasi badan sertifikasi sesuai sektor usaha Anda.',
+        'Untuk menjaga independensi, konsultan yang membangun sistem tidak boleh menjadi auditor sertifikasi untuk perusahaan yang sama. Peran kami adalah memastikan kesiapan, mendampingi selama audit, dan membantu menutup temuan. Biaya audit badan sertifikasi dibayarkan langsung oleh perusahaan kepada badan sertifikasi tersebut.',
+      ],
+    },
+    {
+      id: 'kompetensi', nav: 'Kompetensi tim',
+      heading: 'Kompetensi internal yang perlu dibangun',
+      paragraphs: [
+        'Sistem ISO 45001 memerlukan auditor internal yang memahami standar dan teknik audit berbasis ISO 19011. Perusahaan juga membutuhkan personel K3 bersertifikat sesuai ketentuan nasional. Kombinasi pelatihan berikut umumnya dipilih perusahaan yang sedang menuju sertifikasi.',
+      ],
+      links: [
+        { href: '/pelatihan-lead-auditor-iso-45001/', text: 'Pelatihan Lead Auditor dan internal auditor ISO 45001' },
+        { href: '/pelatihan-ahli-k3-umum/', text: 'Pelatihan Ahli K3 Umum Kemnaker' },
+        { href: '/pelatihan-auditor-smk3-kemnaker/', text: 'Pelatihan Auditor SMK3' },
+        { href: '/pelatihan-investigasi-kecelakaan-kerja-rca-scat/', text: 'Pelatihan investigasi insiden RCA dan SCAT' },
+      ],
+    },
+    {
+      id: 'penawaran', nav: 'Lingkup penawaran',
+      heading: 'Hal yang perlu jelas dalam penawaran konsultan ISO 45001',
+      paragraphs: [
+        'Agar penawaran dapat dibandingkan secara adil oleh procurement, pastikan setiap calon konsultan menjawab poin berikut.',
+      ],
+      list: [
+        'Ruang lingkup sertifikasi: lokasi, kegiatan, dan jumlah pekerja yang dicakup.',
+        'Jumlah hari konsultan di lokasi dan daring.',
+        'Deliverable dokumen dan pelatihan yang termasuk.',
+        'Apakah audit internal dan pendampingan audit tahap 1 dan 2 termasuk.',
+        'Integrasi dengan ISO 9001, ISO 14001, atau SMK3 bila diperlukan.',
+        'Biaya yang di luar lingkup, seperti biaya badan sertifikasi, riksa uji, dan pengukuran laboratorium.',
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Konsultan ISO 45001',
+  faqs: [
+    { q: 'Apa perbedaan ISO 45001 dengan OHSAS 18001?', a: 'ISO 45001 menggantikan OHSAS 18001 dengan struktur high level yang sama dengan standar ISO lainnya. Penekanannya lebih besar pada konteks organisasi, kepemimpinan, partisipasi pekerja, serta risiko dan peluang. Sertifikat OHSAS 18001 sudah tidak berlaku setelah masa migrasi berakhir.' },
+    { q: 'Apakah ISO 45001 menggantikan kewajiban SMK3?', a: 'Tidak. SMK3 adalah kewajiban hukum berdasarkan PP 50/2012 bagi perusahaan yang memenuhi kriteria, sedangkan ISO 45001 bersifat sukarela. Keduanya dapat diterapkan dalam satu sistem terintegrasi.' },
+    { q: 'Berapa lama proses menuju sertifikasi?', a: 'Bergantung pada kesiapan awal, ukuran organisasi, dan jumlah lokasi. Sistem perlu berjalan cukup lama untuk menghasilkan rekaman, termasuk audit internal dan tinjauan manajemen. Estimasi realistis diberikan setelah gap analysis.' },
+    { q: 'Siapa yang menerbitkan sertifikat ISO 45001?', a: 'Badan sertifikasi yang melakukan audit. Pilih badan sertifikasi yang terakreditasi agar sertifikat diakui luas. Konsultan tidak menerbitkan sertifikat.' },
+    { q: 'Apakah perusahaan kecil bisa mendapatkan ISO 45001?', a: 'Bisa. Standar ini dirancang untuk organisasi semua ukuran. Dokumentasi dan proses dapat disederhanakan sesuai skala dan kompleksitas kegiatan.' },
+    { q: 'Apakah kami harus punya ISO 9001 terlebih dahulu?', a: 'Tidak wajib. Namun bila sudah memiliki ISO 9001 atau ISO 14001, banyak proses seperti pengendalian dokumen, audit internal, dan tinjauan manajemen dapat dimanfaatkan untuk mempercepat penerapan.' },
+    { q: 'Berapa lama sertifikat berlaku?', a: 'Umumnya tiga tahun dengan audit surveilan berkala oleh badan sertifikasi, lalu audit resertifikasi di akhir siklus. Ketentuan detail mengikuti badan sertifikasi yang dipilih.' },
+    { q: 'Apakah pendampingan bisa dilakukan secara daring?', a: 'Sebagian pekerjaan seperti penyusunan dokumen dan pelatihan dapat dilakukan daring. Peninjauan lapangan, verifikasi pengendalian risiko, dan pendampingan audit sebaiknya dilakukan di lokasi.' },
+  ],
+  ctaHeading: 'Siapkan sertifikasi ISO 45001 dengan rencana yang jelas',
+  cta: 'Kirim ruang lingkup, jumlah lokasi, dan tenggat dari klien atau tender. Kami siapkan usulan gap analysis atau pendampingan penuh dengan deliverable yang dapat diukur.',
+  related: [
+    { href: '/jasa-konsultan-smk3/', text: 'Jasa konsultan SMK3' },
+    { href: '/konsultan-iso-14001-iso-9001/', text: 'Konsultan ISO 14001 dan ISO 9001' },
+    { href: '/konsultasi-integrated-management-system/', text: 'Integrated Management System' },
+    { href: '/pelatihan-lead-auditor-iso-45001/', text: 'Pelatihan Lead Auditor ISO 45001' },
+    { href: '/penyusunan-hiradc-jsa/', text: 'Penyusunan HIRADC dan JSA' },
+    { href: '/contractor-safety-management-system-csms/', text: 'CSMS kontraktor' },
+    { href: '/layanan/', text: 'Semua layanan' },
+  ],
+  sources: [
+    { text: 'ISO 45001:2018 Occupational health and safety management systems — Requirements with guidance for use' },
+    { text: 'ISO 19011:2018 Guidelines for auditing management systems' },
+    { text: 'Peraturan Pemerintah Nomor 50 Tahun 2012 tentang Penerapan SMK3' },
+  ],
+};
+---
+<ServiceLayout page={page} />

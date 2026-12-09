@@ -1,0 +1,154 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'service',
+  title: 'Konsultan ISO 14001 dan ISO 9001 | Konsultan K3',
+  description: 'Konsultan ISO 14001 dan ISO 9001 untuk industri: aspek lingkungan, kepatuhan izin, mutu proses, audit internal, dan integrasi dengan ISO 45001 serta SMK3.',
+  canonical: '/konsultan-iso-14001-iso-9001/',
+  label: 'Konsultan ISO 14001 & 9001',
+  parent: { href: '/layanan/', label: 'Layanan' },
+  eyebrow: 'Sistem manajemen lingkungan & mutu',
+  h1: 'Konsultan ISO 14001 dan ISO 9001 yang Terintegrasi dengan K3',
+  intro: 'Bangun sistem manajemen lingkungan ISO 14001:2015 dan sistem manajemen mutu ISO 9001:2015 yang menyatu dengan sistem K3 perusahaan. Satu kerangka dokumen, satu siklus audit internal, dan satu tinjauan manajemen untuk tiga standar, sehingga beban administrasi turun dan kesiapan audit naik.',
+  serviceType: 'Konsultasi penerapan ISO 14001 dan ISO 9001',
+  image: '/assets/images/training-session.jpg',
+  imageAlt: 'Ilustrasi sesi kerja tim menyusun sistem manajemen ISO',
+  highlights: ['ISO 14001:2015', 'ISO 9001:2015', 'Integrasi dengan ISO 45001 dan SMK3'],
+  primaryCta: 'Diskusikan Sertifikasi ISO',
+  presetMessage: 'Halo Kak, kami mau diskusi pendampingan ISO 14001 dan/atau ISO 9001 untuk perusahaan kami.',
+  brief: 'Sebutkan standar yang ditargetkan, ruang lingkup produk atau jasa, jumlah lokasi, sistem yang sudah ada, dan tenggat dari pelanggan atau tender.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'mengapa', nav: 'Mengapa ISO',
+      heading: 'Mengapa perusahaan membutuhkan ISO 14001 dan ISO 9001',
+      paragraphs: [
+        'ISO 9001 membuktikan bahwa perusahaan mampu menghasilkan produk atau jasa secara konsisten sesuai persyaratan pelanggan. ISO 14001 membuktikan bahwa aspek lingkungan seperti limbah, emisi, air limbah, dan penggunaan sumber daya dikelola secara sistematis serta kewajiban izin lingkungan dipantau. Keduanya sering menjadi syarat vendor bagi perusahaan multinasional, BUMN, dan rantai pasok ekspor.',
+        'Bagi perusahaan yang sudah atau sedang membangun ISO 45001 dan SMK3, menambahkan ISO 14001 dan ISO 9001 jauh lebih efisien bila dilakukan terintegrasi. Seluruh standar memakai struktur high level yang sama: konteks, kepemimpinan, perencanaan, dukungan, operasi, evaluasi kinerja, dan peningkatan.',
+      ],
+    },
+    {
+      id: 'iso14001', nav: 'ISO 14001',
+      heading: 'Fokus penerapan ISO 14001: aspek lingkungan dan kepatuhan',
+      paragraphs: [
+        'Inti ISO 14001 adalah identifikasi aspek dan dampak lingkungan dari seluruh kegiatan, termasuk perspektif daur hidup, lalu menetapkan pengendalian dan sasaran. Di Indonesia, evaluasi kepatuhan perlu mencakup persetujuan lingkungan dan kewajiban pemantauan yang tercantum di dalamnya, pengelolaan limbah B3, baku mutu air limbah dan emisi, serta pelaporan berkala.',
+      ],
+      table: {
+        headers: ['Area', 'Yang disiapkan', 'Keterkaitan'],
+        rows: [
+          ['Aspek dan dampak', 'Register aspek lingkungan dengan kriteria signifikansi', 'Dasar sasaran dan pengendalian operasional'],
+          ['Kewajiban kepatuhan', 'Register peraturan dan izin lingkungan, evaluasi kepatuhan berkala', 'Temuan paling sering pada audit'],
+          ['Limbah dan B3', 'Prosedur penyimpanan, pengangkutan, dan manifest limbah B3', 'Pengawasan instansi lingkungan hidup'],
+          ['Air limbah dan emisi', 'Pemantauan sesuai baku mutu dan kompetensi operator', 'Pelatihan POPAL dan POIPPU'],
+          ['Tanggap darurat lingkungan', 'Skenario tumpahan, kebocoran, dan kebakaran beserta drill', 'Terintegrasi dengan ERP K3'],
+        ],
+      },
+      links: [
+        { href: '/pelatihan-pppa-popal/', text: 'Pelatihan PPPA dan POPAL pengendalian pencemaran air' },
+        { href: '/pelatihan-pppu-poippu/', text: 'Pelatihan PPPU dan POIPPU pengendalian pencemaran udara' },
+        { href: '/pelatihan-spill-response-b3-oil-spill-drill/', text: 'Pelatihan spill response B3' },
+      ],
+    },
+    {
+      id: 'iso9001', nav: 'ISO 9001',
+      heading: 'Fokus penerapan ISO 9001: proses, pelanggan, dan perbaikan',
+      paragraphs: [
+        'ISO 9001 menuntut pendekatan proses dan pemikiran berbasis risiko. Perusahaan memetakan proses utama dan pendukung, menetapkan indikator kinerja, mengendalikan produk tidak sesuai, serta memantau kepuasan pelanggan. Hasil terbaik dicapai ketika sistem mutu dibangun dari cara kerja yang sudah ada, bukan dari dokumen template.',
+      ],
+      table: {
+        headers: ['Area', 'Yang disiapkan'],
+        rows: [
+          ['Peta proses', 'Interaksi proses, pemilik proses, masukan dan keluaran'],
+          ['Risiko dan peluang', 'Register risiko proses dan rencana tindakan'],
+          ['Pengendalian operasional', 'Spesifikasi, inspeksi, kalibrasi alat ukur, ketertelusuran'],
+          ['Pemasok', 'Kriteria seleksi dan evaluasi kinerja pemasok'],
+          ['Pelanggan', 'Penanganan keluhan, survei kepuasan, tinjauan persyaratan'],
+          ['Ketidaksesuaian', 'Pengendalian produk tidak sesuai dan tindakan korektif'],
+        ],
+      },
+    },
+    {
+      id: 'integrasi', nav: 'Integrasi',
+      heading: 'Satu sistem untuk ISO 9001, ISO 14001, ISO 45001, dan SMK3',
+      paragraphs: [
+        'Integrasi tidak berarti menggabungkan semua dokumen menjadi satu buku tebal. Integrasi berarti proses yang sama, seperti pengendalian dokumen, kompetensi, audit internal, tindakan korektif, dan tinjauan manajemen, dijalankan sekali untuk semua standar. Persyaratan khusus tiap standar tetap dikelola di register masing-masing.',
+      ],
+      table: {
+        headers: ['Proses bersama', 'Manfaat integrasi'],
+        rows: [
+          ['Pengendalian dokumen dan rekaman', 'Satu daftar induk dokumen untuk semua standar'],
+          ['Risiko dan peluang', 'Satu metodologi untuk risiko mutu, lingkungan, dan K3'],
+          ['Kompetensi dan pelatihan', 'Satu matriks kompetensi dan rencana pelatihan'],
+          ['Audit internal', 'Audit gabungan dengan auditor yang kompeten lintas standar'],
+          ['Tinjauan manajemen', 'Satu rapat dengan masukan dari semua sistem'],
+        ],
+      },
+      links: [
+        { href: '/konsultasi-integrated-management-system/', text: 'Konsultasi Integrated Management System' },
+        { href: '/konsultan-iso-45001/', text: 'Konsultan ISO 45001' },
+        { href: '/jasa-konsultan-smk3/', text: 'Konsultan SMK3' },
+      ],
+    },
+    {
+      id: 'tahapan', nav: 'Tahapan',
+      heading: 'Tahapan pendampingan sertifikasi',
+      table: {
+        headers: ['Tahap', 'Kegiatan', 'Keluaran'],
+        rows: [
+          ['Gap analysis', 'Penilaian kondisi terhadap standar yang ditargetkan.', 'Laporan kesenjangan dan rencana proyek.'],
+          ['Perancangan', 'Ruang lingkup, kebijakan, peta proses, dan arsitektur dokumen.', 'Kerangka sistem.'],
+          ['Dokumentasi', 'Prosedur, register aspek lingkungan atau risiko proses, register peraturan.', 'Dokumen terkendali.'],
+          ['Penerapan dan pelatihan', 'Pendampingan pemilik proses dan pelatihan kepedulian serta auditor internal.', 'Rekaman penerapan dan kompetensi.'],
+          ['Audit internal dan tinjauan', 'Audit penuh dan tinjauan manajemen.', 'Laporan audit dan notulen.'],
+          ['Audit sertifikasi', 'Pendampingan audit tahap 1 dan 2 oleh badan sertifikasi terakreditasi.', 'Penutupan temuan.'],
+        ],
+      },
+      paragraphs: [
+        'Sertifikat diterbitkan oleh badan sertifikasi terakreditasi yang dipilih perusahaan. Biaya audit badan sertifikasi berada di luar biaya konsultasi dan dibayarkan langsung oleh perusahaan.',
+      ],
+    },
+    {
+      id: 'penawaran', nav: 'Lingkup penawaran',
+      heading: 'Hal yang perlu ditanyakan sebelum memilih konsultan ISO',
+      list: [
+        'Standar yang dicakup dan apakah pendekatannya terintegrasi.',
+        'Ruang lingkup sertifikasi: lokasi, produk, dan jasa.',
+        'Jumlah hari kerja di lokasi dan daring.',
+        'Pelatihan yang termasuk, misalnya kepedulian dan auditor internal.',
+        'Apakah pendampingan audit sertifikasi termasuk.',
+        'Kontribusi waktu yang dibutuhkan dari tim internal.',
+      ],
+      paragraphs: [
+        'Jawaban tertulis atas poin di atas memudahkan procurement membandingkan penawaran berdasarkan lingkup yang sama, bukan hanya harga.',
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Konsultan ISO 14001 dan ISO 9001',
+  faqs: [
+    { q: 'Apakah ISO 14001 dan ISO 9001 bisa disertifikasi bersamaan?', a: 'Bisa. Badan sertifikasi umumnya menawarkan audit gabungan untuk sistem terintegrasi sehingga waktu audit dan gangguan operasional lebih efisien.' },
+    { q: 'Apakah ISO 14001 menggantikan izin lingkungan?', a: 'Tidak. ISO 14001 adalah sistem manajemen sukarela. Kewajiban persetujuan lingkungan dan pelaporan kepada instansi tetap harus dipenuhi dan justru menjadi bagian dari evaluasi kepatuhan dalam ISO 14001.' },
+    { q: 'Perusahaan jasa apakah bisa mendapatkan ISO 9001?', a: 'Bisa. ISO 9001 berlaku untuk organisasi penghasil produk maupun jasa, termasuk kontraktor, logistik, dan jasa profesional.' },
+    { q: 'Berapa lama hingga siap sertifikasi?', a: 'Bergantung pada kesiapan awal, ukuran organisasi, dan jumlah standar. Sistem perlu berjalan cukup lama untuk menghasilkan rekaman, termasuk audit internal dan tinjauan manajemen. Estimasi diberikan setelah gap analysis.' },
+    { q: 'Apakah konsultan menerbitkan sertifikat ISO?', a: 'Tidak. Sertifikat diterbitkan oleh badan sertifikasi terakreditasi setelah audit. Konsultan membantu persiapan dan pendampingan.' },
+    { q: 'Kami sudah punya ISO 9001 versi lama, apa yang perlu dilakukan?', a: 'Lakukan gap analysis terhadap versi yang berlaku saat ini, perbarui dokumen yang terdampak, dan pastikan badan sertifikasi Anda mengaudit sesuai versi terbaru.' },
+    { q: 'Apakah sistem bisa dikelola secara digital?', a: 'Bisa. Pengendalian dokumen, register, dan rekaman dapat dikelola dengan aplikasi atau sistem berbagi dokumen, sepanjang hak akses, versi, dan cadangan data terkendali.' },
+    { q: 'Apakah tersedia pelatihan auditor internal terintegrasi?', a: 'Ya. Pelatihan auditor internal dapat dirancang untuk beberapa standar sekaligus dengan studi kasus dari proses perusahaan.' },
+  ],
+  ctaHeading: 'Bangun sistem ISO yang ringan dan siap audit',
+  cta: 'Kirim standar yang ditargetkan, ruang lingkup, dan tenggat. Kami siapkan rencana integrasi dan penawaran bertahap yang sesuai anggaran.',
+  related: [
+    { href: '/konsultan-iso-45001/', text: 'Konsultan ISO 45001' },
+    { href: '/konsultasi-integrated-management-system/', text: 'Integrated Management System' },
+    { href: '/jasa-konsultan-smk3/', text: 'Konsultan SMK3' },
+    { href: '/audit-kepatuhan-regulasi-k3/', text: 'Audit kepatuhan regulasi' },
+    { href: '/pengukuran-lingkungan-kerja/', text: 'Pengukuran lingkungan kerja' },
+    { href: '/layanan/', text: 'Semua layanan' },
+  ],
+  sources: [
+    { text: 'ISO 14001:2015 Environmental management systems — Requirements with guidance for use' },
+    { text: 'ISO 9001:2015 Quality management systems — Requirements' },
+  ],
+};
+---
+<ServiceLayout page={page} />

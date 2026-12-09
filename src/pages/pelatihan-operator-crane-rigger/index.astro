@@ -1,0 +1,175 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'course',
+  title: 'Pelatihan Operator Crane dan Rigger | Konsultan K3',
+  description: 'Pelatihan SIO Operator Crane (Overhead, Mobile, Tower) Kelas I–III dan Juru Ikat (Rigger) resmi Kemnaker RI sesuai Permenaker 8/2020. Publik dan in-house.',
+  canonical: '/pelatihan-operator-crane-rigger/',
+  label: 'Operator Crane & Rigger',
+  parent: { href: '/pelatihan/', label: 'Pelatihan' },
+  eyebrow: 'Sertifikasi Kemnaker RI / Pesawat Angkat',
+  h1: 'Pelatihan SIO Operator Crane dan Juru Ikat (Rigger) Sertifikasi Kemnaker RI',
+  intro: 'Pekerjaan pengangkatan (lifting operation) di konstruksi, pelabuhan, smelter, manufaktur berat, maupun migas memiliki konsekuensi fatal apabila terjadi kegagalan tali baja, ketidakstabilan outrigger, atau salah komunikasi isyarat. Program ini menyiapkan Operator Crane (Overhead, Mobile, Tower, Pedestal, Crawler) dan Juru Ikat (Rigger) agar kompeten dan memiliki Lisensi K3 resmi Kemnaker RI sesuai Permenaker Nomor 8 Tahun 2020.',
+  image: '/assets/images/pelatihan-operator-crane-rigger-gresik-hero.jpg',
+  imageAlt: 'Ilustrasi pelatihan operator crane dan juru ikat rigger di kawasan industri',
+  highlights: ['Permenaker 8/2020', 'Operator Kelas I–III & Rigger', 'Pembacaan load chart & rigging'],
+  primaryCta: 'Tanya Jadwal Crane & Rigger',
+  presetMessage: 'Halo Kak, saya mau tanya jadwal dan persyaratan pelatihan SIO Operator Crane atau Juru Ikat (Rigger) Kemnaker RI.',
+  brief: 'Sebutkan jenis crane (overhead, mobile, tower, crawler, atau pedestal), kapasitas maksimum tonase, jumlah operator dan rigger, serta lokasi kerja.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'apa', nav: 'Apa itu',
+      heading: 'Apa itu Pelatihan Operator Crane dan Juru Ikat (Rigger)',
+      paragraphs: [
+        'Pengoperasian pesawat angkat jenis crane dan pekerjaan pengikatan beban merupakan satu kesatuan kerja tim. Operator Crane bertugas mengendalikan unit pesawat angkat secara aman sesuai batas kapasitas dan radius kerja, sedangkan Juru Ikat (Rigger) bertugas menaksir berat serta titik berat beban, memilih alat bantu angkat (sling, shackle, spreader bar) yang tepat, mengikat beban dengan benar, serta memandu operator menggunakan isyarat tangan atau radio komunikasi.',
+        'Berdasarkan Permenaker Nomor 8 Tahun 2020, baik Operator Crane maupun Juru Ikat (Rigger) wajib memiliki Lisensi K3 resmi dari Kementerian Ketenagakerjaan RI. Ketiadaan salah satunya — misalnya operator sudah berlisensi tetapi pengikatan dilakukan pekerja umum tanpa sertifikat rigger — tetap melanggar ketentuan dan sangat berisiko menyebabkan beban terlepas saat diangkat.',
+        'Pelatihan ini ditujukan bagi perusahaan konstruksi, EPC, galangan kapal, pelabuhan, smelter, pembangkit listrik, pabrik baja, serta kontraktor penyedia jasa rental alat angkat yang ingin menekan insiden lifting sekaligus lolos prakualifikasi CSMS dan audit SMK3.',
+      ],
+    },
+    {
+      id: 'jenjang', nav: 'Jenjang & kelas',
+      heading: 'Jenjang / Jenis Pelatihan Operator Crane dan Rigger',
+      paragraphs: [
+        'Permenaker Nomor 8 Tahun 2020 membagi kewenangan Operator Crane ke dalam tiga kelas berdasarkan kapasitas angkat maksimum (dan tinggi struktur/jenis tertentu), ditambah kualifikasi terpisah untuk Juru Ikat (Rigger). Jenis crane yang dioperasikan (seperti overhead/bridge crane, mobile crane, crawler crane, tower crane, atau pedestal crane) juga tercatat spesifik pada Lisensi K3.',
+      ],
+      table: {
+        headers: ['Kualifikasi', 'Kapasitas / Lingkup', 'Tanggung Jawab Utama'],
+        rows: [
+          ['Operator Crane Kelas III', 'Kapasitas sampai dengan 25 ton', 'Mengoperasikan crane sesuai jenisnya hingga kapasitas 25 ton'],
+          ['Operator Crane Kelas II', 'Kapasitas di atas 25 ton s.d. kurang dari 100 ton', 'Mengoperasikan crane hingga di bawah 100 ton dan mengawasi operator Kelas III'],
+          ['Operator Crane Kelas I', 'Kapasitas 100 ton atau lebih', 'Mengoperasikan crane berkapasitas besar (≥100 ton) serta mengawasi operator Kelas II dan III'],
+          ['Juru Ikat (Rigger)', 'Seluruh pekerjaan pengikatan beban & pemanduan sinyal', 'Menghitung berat/pusat gravitasi, memilih & memeriksa alat bantu angkat, mengikat beban, memberi aba-aba'],
+        ],
+      },
+      list: [
+        'Jenis pesawat angkat umum yang paling sering disertifikasi: Overhead/Bridge/Gantry Crane di pabrik manufaktur, Mobile & Crawler Crane di konstruksi/migas, serta Tower Crane di proyek gedung bertingkat.',
+        'Pada pekerjaan pengangkatan kritis (critical lift), kerja sama antara Operator Crane, Rigger, dan pengawas pengangkatan yang memahami lifting plan menjadi keharusan.',
+      ],
+    },
+    {
+      id: 'hukum', nav: 'Dasar hukum',
+      heading: 'Dasar Hukum Pelatihan Operator Crane dan Rigger',
+      paragraphs: [
+        'Pembinaan dilaksanakan bersama PJK3 mitra berlisensi Kemnaker RI sesuai peraturan perundangan K3 di Indonesia. Sertifikat pembinaan dan Lisensi K3 diterbitkan oleh Kementerian Ketenagakerjaan RI setelah peserta dinyatakan lulus evaluasi.',
+      ],
+      list: [
+        'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja.',
+        'Peraturan Menteri Ketenagakerjaan Nomor 8 Tahun 2020 tentang Keselamatan dan Kesehatan Kerja Pesawat Angkat dan Pesawat Angkut.',
+        'Peraturan Pemerintah Nomor 50 Tahun 2012 tentang Penerapan SMK3.',
+        'Peraturan Menteri PUPR Nomor 10 Tahun 2021 tentang SMKK (khusus proyek konstruksi).',
+      ],
+    },
+    {
+      id: 'silabus', nav: 'Silabus',
+      heading: 'Silabus Pembelajaran Operator Crane dan Juru Ikat (Rigger)',
+      paragraphs: [
+        'Materi disesuaikan antara jalur Operator Crane dan jalur Juru Ikat (Rigger) mengikuti kurikulum resmi Kemnaker RI, dengan porsi besar pada perhitungan kapasitas, inspeksi alat bantu angkat, dan praktik lapangan.',
+      ],
+      table: {
+        headers: ['Topik', 'Fokus Operator Crane', 'Fokus Juru Ikat (Rigger)'],
+        rows: [
+          ['Regulasi & tanggung jawab', 'Permenaker 8/2020, batas kewenangan kelas, kewajiban pelaporan', 'Permenaker 8/2020, tanggung jawab rigger dalam tim lifting'],
+          ['Konstruksi & perangkat pengaman', 'Struktur boom/girder, limit switch, anti-two-block, load moment indicator (LMI), rem', 'Pengenalan jenis crane, radius kerja, dan titik bahaya area swing'],
+          ['Load chart & stabilitas', 'Membaca daftar beban terhadap panjang boom, sudut, radius, konfigurasi outrigger, kondisi tanah', 'Menaksir berat beban, pusat gravitasi, faktor sudut sling (sling angle factor)'],
+          ['Alat bantu angkat (rigging gear)', 'Inspeksi hook, safety latch, wire rope drum', 'Pemilihan, WLL/SWL, dan kriteria afkir wire rope sling, webbing sling, chain sling, shackle, eyebolt'],
+          ['Teknik pengikatan & sinyal', 'Merespons sinyal standar tangan dan radio dari satu pemandu resmi', 'Hitch (vertical, choker, basket), penggunaan tag line, aba-aba tangan standar internasional'],
+          ['Lifting plan & darurat', 'Bekerja dekat jaringan listrik, batas kecepatan angin, prosedur darurat', 'Persiapan area pendaratan beban, zona larangan di bawah beban tergantung'],
+          ['Praktik & ujian', 'Pemeriksaan harian unit, manuver pengangkatan terkontrol, penempatan presisi', 'Inspeksi sling, pengikatan beban, pemanduan sinyal lapangan'],
+        ],
+      },
+    },
+    {
+      id: 'alur', nav: 'Alur & ujian',
+      heading: 'Alur Pelatihan dan Ujian Sertifikasi',
+      list: [
+        'Verifikasi jenis crane, tonase, dan dokumen persyaratan peserta sebelum penetapan kelas.',
+        'Pembinaan teori mengenai regulasi, pembacaan load chart, inspeksi, dan analisis bahaya pengangkatan.',
+        'Sesi praktik lapangan menggunakan pesawat angkat dan perlengkapan rigging sesuai kualifikasi.',
+        'Ujian tertulis dan ujian praktik untuk menguji pemahaman teknis serta ketepatan aba-aba dan manuver.',
+        'Pemrosesan sertifikat pembinaan dan Lisensi K3 (SIO) oleh Kementerian Ketenagakerjaan RI.',
+      ],
+      paragraphs: [
+        'Durasi pembinaan mengikuti kurikulum resmi masing-masing kualifikasi dan jenjang kelas. Jadwal kelas serta rincian kelengkapan berkas diinformasikan secara tertulis pada saat pendaftaran.',
+      ],
+    },
+    {
+      id: 'syarat', nav: 'Persyaratan',
+      heading: 'Persyaratan Peserta Operator Crane dan Rigger',
+      paragraphs: [
+        'Persyaratan kualifikasi mengacu pada Permenaker Nomor 8 Tahun 2020. Peningkatan kelas (misalnya dari Kelas III ke Kelas II, atau Kelas II ke Kelas I) umumnya mempersyaratkan pengalaman operasional yang lebih panjang pada kelas di bawahnya.',
+      ],
+      table: {
+        headers: ['Kualifikasi', 'Pendidikan Minimal', 'Pengalaman & Usia Umum'],
+        rows: [
+          ['Juru Ikat (Rigger)', 'SLTP / SMP atau sederajat', 'Pengalaman membantu pekerjaan pengikatan minimal 1 tahun, usia minimal 19 tahun'],
+          ['Operator Crane Kelas III', 'SLTP / SMP atau sederajat', 'Pengalaman membantu pelayanan di bidangnya minimal 1 tahun, usia minimal 19 tahun'],
+          ['Operator Crane Kelas II', 'SLTA / SMA / SMK atau sederajat', 'Pengalaman membantu di bidangnya sesuai ketentuan kelas (atau memiliki lisensi Kelas III dengan pengalaman aktif), usia minimal 20 tahun'],
+          ['Operator Crane Kelas I', 'SLTA / SMA / SMK atau sederajat', 'Pengalaman lebih tinggi sesuai ketentuan Permenaker 8/2020 (atau peningkatan dari Kelas II), usia minimal 21 tahun'],
+        ],
+      },
+      list: [
+        'Surat keterangan berbadan sehat dan tidak buta warna dari dokter.',
+        'Fotokopi KTP, ijazah terakhir, pas foto sesuai ketentuan, dan surat keterangan pengalaman kerja/rekomendasi perusahaan.',
+        'Untuk peningkatan kelas, melampirkan fotokopi Lisensi K3 kelas sebelumnya.',
+      ],
+    },
+    {
+      id: 'perusahaan', nav: 'Kesiapan lifting di proyek',
+      heading: 'Melengkapi Sertifikasi Operator dengan Riksa Uji dan Lifting Plan',
+      paragraphs: [
+        'Dalam audit keselamatan proyek maupun penyelidikan insiden pengangkatan, tiga hal selalu diperiksa bersamaan: (1) apakah pesawat angkat dan seluruh alat bantu angkat (sling, shackle) sudah lulus riksa uji berkala, (2) apakah Operator Crane dan Rigger memiliki Lisensi K3 yang masih berlaku dan sesuai kelas kapasitas, serta (3) apakah tersedia lifting plan dan izin kerja untuk pengangkatan kritis.',
+        'Menggabungkan pelatihan Operator Crane dan Rigger dalam satu batch in-house di lokasi pabrik atau proyek membantu menyamakan bahasa isyarat tangan dan standar inspeksi di antara seluruh kru lifting.',
+      ],
+      links: [
+        { href: '/jasa-riksa-uji-k3/', text: 'Koordinasi riksa uji crane dan alat bantu angkat' },
+        { href: '/pelatihan-ahli-k3-pesawat-angkat-angkut/', text: 'Pelatihan Ahli K3 Spesialis Pesawat Angkat & Angkut' },
+        { href: '/smkk-konstruksi/', text: 'Konsultasi SMKK untuk proyek konstruksi' },
+      ],
+    },
+    {
+      id: 'lokasi', nav: 'Kota & in-house',
+      heading: 'Pilihan Kelas Publik, In-House, dan Wilayah Industri',
+      paragraphs: [
+        'Untuk perusahaan di kawasan industri Jawa Timur, pelabuhan, dan smelter Gresik–Surabaya, tersedia halaman informasi wilayah khusus. Bagi perusahaan di kota lain dengan armada overhead crane, mobile crane, atau tower crane sendiri, pelaksanaan in-house sangat efisien karena peserta berlatih langsung pada unit yang digunakan sehari-hari.',
+      ],
+      links: [
+        { href: '/pelatihan-operator-crane-rigger-gresik-surabaya/', text: 'Pelatihan Operator Crane & Rigger Gresik dan Surabaya' },
+        { href: '/pelatihan-sio-operator-forklift/', text: 'Pelatihan SIO Operator Forklift' },
+        { href: '/in-house-training-k3-jakarta-surabaya-balikpapan/', text: 'In-House Training K3 multi-kota' },
+        { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal Pelatihan K3 2027' },
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Pelatihan Operator Crane & Rigger',
+  faqs: [
+    { q: 'Apakah satu SIO Crane berlaku untuk semua jenis crane?', a: 'Tidak. Lisensi K3 mencantumkan jenis pesawat angkat spesifik (misalnya Overhead Crane, Mobile Crane, atau Tower Crane) beserta kelas kapasitasnya. Operator yang berpindah ke jenis crane berbeda perlu menyesuaikan lisensinya.' },
+    { q: 'Apakah operator overhead crane yang dioperasikan dengan pendant/remote tetap wajib SIO?', a: 'Ya. Overhead crane dan gantry crane termasuk pesawat angkat yang diatur dalam Permenaker 8/2020 sehingga operatornya wajib memiliki Lisensi K3 sesuai kapasitas angkatnya.' },
+    { q: 'Apakah operator crane boleh merangkap sebagai rigger pada saat bersamaan?', a: 'Secara keselamatan pengangkatan, peran operator dan rigger sebaiknya dipisahkan agar fokus pengoperasian alat dan pemanduan visual beban tetap terjaga. Untuk pekerjaan kecil dengan hoist tertentu, pastikan penilaian risiko dan prosedur kerja telah ditetapkan dengan jelas.' },
+    { q: 'Berapa masa berlaku Lisensi K3 Operator Crane dan Rigger?', a: 'Berlaku selama 5 tahun dan dapat diperpanjang sesuai ketentuan Kemnaker RI. Ajukan perpanjangan sebelum tanggal habis berlaku agar tidak mengganggu mobilisasi proyek.' },
+    { q: 'Apakah boleh langsung mengambil Operator Crane Kelas I tanpa Kelas II/III?', a: 'Persyaratan masuk langsung atau berjenjang mengikuti ketentuan pendidikan, pengalaman kerja, dan regulasi Kemnaker yang berlaku saat pendaftaran. Kirimkan CV dan surat pengalaman kerja peserta agar kami bantu verifikasi kelayakannya.' },
+    { q: 'Apakah alat bantu angkat (sling dan shackle) juga dibahas dalam pelatihan?', a: 'Ya, terutama pada materi Juru Ikat (Rigger) yang membahas perhitungan beban kerja aman (WLL), pengaruh sudut sling terhadap tegangan, serta kriteria kerusakan yang mengharuskan sling segera diafkir.' },
+    { q: 'Bisakah pelatihan crane dan rigger diadakan in-house di lokasi proyek?', a: 'Bisa, sepanjang tersedia pesawat angkat yang layak pakai, area praktik yang aman dari lalu lintas pekerja lain, serta kelengkapan alat bantu angkat.' },
+    { q: 'Bagaimana cara memverifikasi keaslian SIO Operator Crane kontraktor?', a: 'Periksa keabsahan data Lisensi K3 melalui kanal resmi Kemnaker RI, pastikan jenis crane dan kelas kapasitas sesuai dengan unit di proyek, serta cek masa berlakunya. Lihat panduan di halaman Cek Sertifikat K3.' },
+  ],
+  ctaHeading: 'Siapkan kru lifting yang kompeten dan berlisensi resmi',
+  cta: 'Sebutkan jenis crane, kapasitas tonase, jumlah operator dan rigger, serta kota pelaksanaan. Kami bantu verifikasi syarat kelas dan siapkan penawaran tertulis.',
+  related: [
+    { href: '/pelatihan-operator-crane-rigger-gresik-surabaya/', text: 'Operator Crane & Rigger Gresik Surabaya' },
+    { href: '/pelatihan-ahli-k3-pesawat-angkat-angkut/', text: 'Ahli K3 Pesawat Angkat & Angkut' },
+    { href: '/pelatihan-sio-operator-forklift/', text: 'SIO Operator Forklift' },
+    { href: '/pelatihan-k3-ketinggian-tkbt/', text: 'K3 Bekerja di Ketinggian' },
+    { href: '/jasa-riksa-uji-k3/', text: 'Riksa Uji K3 Pesawat Angkat' },
+    { href: '/contractor-safety-management-system-csms/', text: 'CSMS Kontraktor K3' },
+    { href: '/cek-sertifikat-k3/', text: 'Cara Cek Sertifikat K3' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal Pelatihan K3 2027' },
+  ],
+  sources: [
+    { text: 'Peraturan Menteri Ketenagakerjaan Nomor 8 Tahun 2020 tentang Keselamatan dan Kesehatan Kerja Pesawat Angkat dan Pesawat Angkut' },
+    { text: 'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja' },
+    { text: 'Peraturan Menteri PUPR Nomor 10 Tahun 2021 tentang Pedoman SMKK' },
+  ],
+};
+---
+<ServiceLayout page={page} />

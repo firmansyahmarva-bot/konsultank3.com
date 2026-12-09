@@ -1,0 +1,217 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'service',
+  title: 'Jasa Konsultan SMK3 PP 50/2012 | Konsultan K3',
+  description: 'Jasa konsultan SMK3 PP 50/2012: gap analysis, penyusunan dokumen, pelatihan, audit internal, dan pendampingan audit eksternal tingkat awal hingga lanjutan.',
+  canonical: '/jasa-konsultan-smk3/',
+  label: 'Konsultan SMK3',
+  parent: { href: '/layanan/', label: 'Layanan' },
+  eyebrow: 'Sistem Manajemen K3 / PP 50 Tahun 2012',
+  h1: 'Jasa Konsultan SMK3: Pendampingan Penerapan hingga Audit Eksternal',
+  intro: 'Terapkan Sistem Manajemen Keselamatan dan Kesehatan Kerja sesuai PP 50/2012 dengan cara yang benar-benar berjalan di lapangan. Kami mendampingi perusahaan dari gap analysis, penyusunan kebijakan dan prosedur, pengumpulan bukti penerapan, audit internal, hingga kesiapan audit SMK3 oleh lembaga audit yang ditunjuk.',
+  serviceType: 'Konsultasi penerapan dan pendampingan audit SMK3 PP 50/2012',
+  image: '/assets/images/smk3-audit.jpg',
+  imageAlt: 'Ilustrasi konsultan meninjau dokumen audit SMK3 bersama tim HSE perusahaan',
+  highlights: ['Tingkat awal, transisi, lanjutan', 'Fokus pada bukti penerapan', 'Integrasi dengan ISO 45001'],
+  primaryCta: 'Diskusikan Target Audit SMK3',
+  presetMessage: 'Halo Kak, kami mau diskusi pendampingan penerapan dan audit SMK3 PP 50/2012 untuk perusahaan kami.',
+  brief: 'Siapkan jumlah pekerja, potensi bahaya utama, jumlah lokasi, status dokumen K3 saat ini, dan target tanggal audit. Informasi ini menentukan tingkat penilaian dan durasi pendampingan.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'kewajiban', nav: 'Kewajiban SMK3',
+      heading: 'Siapa yang wajib menerapkan SMK3 dan mengapa perlu konsultan',
+      paragraphs: [
+        'Berdasarkan PP 50 Tahun 2012, setiap perusahaan wajib menerapkan SMK3 apabila mempekerjakan paling sedikit 100 orang atau memiliki tingkat potensi bahaya tinggi. Kewajiban ini berasal dari amanat UU 13/2003 tentang Ketenagakerjaan dan menjadi salah satu objek pemeriksaan pengawas ketenagakerjaan. Di luar kewajiban hukum, SMK3 juga sering diminta pemilik proyek, BUMN, dan perusahaan multinasional sebagai syarat prakualifikasi vendor.',
+        'Banyak perusahaan sudah memiliki sebagian unsur SMK3, misalnya P2K3, prosedur kerja, atau inspeksi rutin, tetapi belum tersusun sebagai sistem yang saling terhubung dan dapat dibuktikan. Peran konsultan adalah memetakan apa yang sudah ada, menutup celah terhadap kriteria audit, dan membangun kebiasaan pencatatan sehingga tim internal mampu mempertahankan sistem setelah pendampingan selesai.',
+        'Jasa konsultan SMK3 kami ditujukan bagi HSE Manager, HR Director, Plant Manager, dan manajemen puncak yang membutuhkan kepastian ruang lingkup, jadwal, serta deliverable yang dapat diukur. Pekerjaan diselenggarakan bersama PJK3 mitra berlisensi Kemnaker RI bila lingkup membutuhkan lisensi khusus.',
+      ],
+    },
+    {
+      id: 'tingkat', nav: 'Tingkat penilaian',
+      heading: 'Tingkat penilaian SMK3: awal, transisi, dan lanjutan',
+      paragraphs: [
+        'Lampiran PP 50/2012 menetapkan 166 kriteria audit yang dikelompokkan dalam 12 elemen. Penilaian dibagi menjadi tiga tingkat sesuai ukuran dan potensi bahaya perusahaan. Pemilihan tingkat yang tepat sangat menentukan beban kerja dan anggaran, sehingga perlu disepakati di awal proyek.',
+      ],
+      table: {
+        headers: ['Tingkat', 'Jumlah kriteria', 'Umumnya untuk'],
+        rows: [
+          ['Tingkat awal', '64 kriteria', 'Perusahaan kecil atau berpotensi bahaya rendah'],
+          ['Tingkat transisi', '122 kriteria', 'Perusahaan sedang atau berpotensi bahaya menengah'],
+          ['Tingkat lanjutan', '166 kriteria', 'Perusahaan besar atau berpotensi bahaya tinggi'],
+        ],
+      },
+      list: [
+        'Capaian 0–59% dikategorikan tingkat penilaian kurang.',
+        'Capaian 60–84% dikategorikan baik.',
+        'Capaian 85–100% dikategorikan memuaskan.',
+        'Temuan kritikal atau mayor tetap harus ditindaklanjuti terlepas dari persentase capaian.',
+      ],
+    },
+    {
+      id: 'elemen', nav: '12 elemen',
+      heading: 'Dua belas elemen audit yang kami siapkan bersama tim Anda',
+      paragraphs: [
+        'Setiap elemen diterjemahkan menjadi daftar bukti konkret: dokumen, rekaman, hasil wawancara, dan kondisi lapangan yang akan diperiksa auditor. Pendekatan ini membuat tim internal tahu persis apa yang harus disiapkan dan siapa pemiliknya.',
+      ],
+      table: {
+        headers: ['Elemen', 'Contoh bukti yang diperiksa'],
+        rows: [
+          ['1. Pembangunan dan pemeliharaan komitmen', 'Kebijakan K3 bertanda tangan, P2K3 yang disahkan, tinjauan manajemen'],
+          ['2. Strategi pendokumentasian', 'Rencana K3, manual SMK3, prosedur penyusunan dokumen'],
+          ['3. Peninjauan desain dan kontrak', 'Identifikasi bahaya pada desain baru dan seleksi kontraktor'],
+          ['4. Pengendalian dokumen', 'Daftar induk dokumen, distribusi, dan pemusnahan dokumen kedaluwarsa'],
+          ['5. Pembelian dan pengendalian produk', 'Spesifikasi K3 pada pembelian, verifikasi barang dan jasa'],
+          ['6. Keamanan bekerja berdasarkan SMK3', 'Izin kerja, APD, riksa uji, pengukuran lingkungan kerja, tanggap darurat'],
+          ['7. Standar pemantauan', 'Inspeksi, pemantauan kesehatan pekerja, kalibrasi alat ukur'],
+          ['8. Pelaporan dan perbaikan kekurangan', 'Pelaporan insiden, investigasi, tindakan perbaikan'],
+          ['9. Pengelolaan material dan perpindahannya', 'Penanganan manual, penyimpanan, bahan kimia berbahaya'],
+          ['10. Pengumpulan dan penggunaan data', 'Rekaman K3, statistik kecelakaan, analisis tren'],
+          ['11. Pemeriksaan SMK3', 'Program dan laporan audit internal'],
+          ['12. Pengembangan keterampilan dan kemampuan', 'Analisis kebutuhan pelatihan, sertifikat kompetensi, lisensi'],
+        ],
+      },
+      links: [
+        { href: '/panduan-penerapan-smk3/', text: 'Baca panduan lengkap penerapan SMK3 dan 166 kriteria' },
+        { href: '/downloads/Checklist-Audit-SMK3-166-Kriteria.html', text: 'Unduh checklist audit SMK3 166 kriteria' },
+      ],
+    },
+    {
+      id: 'tahapan', nav: 'Tahapan proyek',
+      heading: 'Tahapan pendampingan dari gap analysis sampai audit eksternal',
+      paragraphs: [
+        'Durasi pendampingan sangat bergantung pada kondisi awal, jumlah lokasi, dan komitmen waktu tim internal. Tabel berikut menggambarkan alur kerja yang umum, bukan janji durasi untuk semua perusahaan. Jadwal final disepakati setelah gap analysis.',
+      ],
+      table: {
+        headers: ['Tahap', 'Kegiatan utama', 'Keluaran'],
+        rows: [
+          ['1. Gap analysis', 'Telaah dokumen, wawancara, dan peninjauan lapangan terhadap kriteria tingkat penilaian.', 'Laporan kesenjangan dan rencana kerja prioritas.'],
+          ['2. Komitmen dan organisasi', 'Penetapan kebijakan, struktur P2K3, sasaran, dan program K3.', 'Kebijakan, SK P2K3, rencana K3 tahunan.'],
+          ['3. Dokumentasi', 'Penyusunan manual, prosedur, instruksi kerja, dan formulir sesuai proses nyata.', 'Paket dokumen terkendali.'],
+          ['4. Penerapan dan pengumpulan bukti', 'Pendampingan pelaksanaan prosedur dan pengisian rekaman di lapangan.', 'Rekaman penerapan yang dapat diaudit.'],
+          ['5. Pelatihan', 'Sosialisasi SMK3, pelatihan auditor internal, dan kompetensi wajib terkait.', 'Daftar hadir, evaluasi, dan matriks kompetensi.'],
+          ['6. Audit internal', 'Audit menyeluruh terhadap kriteria dan tindak lanjut temuan.', 'Laporan audit internal dan bukti penutupan.'],
+          ['7. Tinjauan manajemen dan kesiapan audit', 'Rapat tinjauan manajemen, simulasi wawancara, dan verifikasi akhir.', 'Notulen tinjauan dan daftar kesiapan audit.'],
+          ['8. Pendampingan audit eksternal', 'Pendampingan saat audit oleh lembaga audit dan penyusunan rencana tindak lanjut.', 'Rencana perbaikan pasca audit.'],
+        ],
+      },
+    },
+    {
+      id: 'deliverables', nav: 'Deliverables',
+      heading: 'Deliverable yang diterima perusahaan',
+      paragraphs: [
+        'Semua dokumen diserahkan dalam format yang dapat diedit agar perusahaan memiliki kendali penuh untuk revisi berikutnya. Dokumen disusun berdasarkan proses kerja Anda, bukan salinan template generik, sehingga pekerja dan auditor menemukan kesesuaian antara tulisan dan praktik.',
+      ],
+      list: [
+        'Laporan gap analysis dengan skor awal per elemen dan daftar prioritas perbaikan.',
+        'Kebijakan K3, sasaran, dan program K3 yang terukur.',
+        'Manual SMK3, prosedur, instruksi kerja, dan formulir rekaman.',
+        'Register identifikasi bahaya, penilaian, dan pengendalian risiko (HIRADC).',
+        'Register peraturan perundangan K3 dan evaluasi kepatuhan.',
+        'Program pelatihan dan matriks kompetensi personel K3.',
+        'Laporan audit internal beserta register tindak lanjut.',
+        'Notulen tinjauan manajemen dan daftar kesiapan audit eksternal.',
+      ],
+      links: [
+        { href: '/penyusunan-hiradc-jsa/', text: 'Layanan penyusunan HIRADC dan JSA' },
+        { href: '/audit-kepatuhan-regulasi-k3/', text: 'Audit kepatuhan dan register peraturan K3' },
+      ],
+    },
+    {
+      id: 'temuan', nav: 'Temuan umum',
+      heading: 'Temuan audit SMK3 yang paling sering muncul',
+      paragraphs: [
+        'Dari pola pemeriksaan di berbagai sektor, kegagalan jarang disebabkan oleh ketiadaan dokumen. Temuan biasanya muncul karena dokumen tidak sesuai praktik atau tidak ada bukti bahwa prosedur benar-benar dijalankan. Kami memprioritaskan area berikut sejak awal pendampingan.',
+      ],
+      table: {
+        headers: ['Area', 'Bentuk temuan', 'Pencegahan'],
+        rows: [
+          ['Riksa uji dan perizinan alat', 'Pesawat angkat, bejana tekan, atau instalasi listrik belum diperiksa atau suket kedaluwarsa.', 'Inventaris alat dan jadwal riksa uji berkala.'],
+          ['Kompetensi dan lisensi', 'Operator tanpa SIO, Ahli K3 belum ditunjuk, petugas P3K atau kebakaran belum terlatih.', 'Matriks kompetensi dan rencana pelatihan tahunan.'],
+          ['Pengukuran lingkungan kerja', 'Kebisingan, iklim kerja, atau paparan kimia belum diukur.', 'Program pengukuran sesuai Permenaker 5/2018.'],
+          ['Investigasi insiden', 'Laporan berhenti di kronologi tanpa analisis penyebab dan verifikasi tindakan.', 'Prosedur investigasi dan register tindakan.'],
+          ['Pengendalian kontraktor', 'Kontraktor bekerja tanpa evaluasi K3 dan izin kerja.', 'Prakualifikasi dan pengawasan kontraktor.'],
+        ],
+      },
+      links: [
+        { href: '/jasa-riksa-uji-k3/', text: 'Koordinasi riksa uji alat dan instalasi' },
+        { href: '/pengukuran-lingkungan-kerja/', text: 'Pengukuran lingkungan kerja' },
+        { href: '/contractor-safety-management-system-csms/', text: 'Sistem pengelolaan K3 kontraktor (CSMS)' },
+      ],
+    },
+    {
+      id: 'kompetensi', nav: 'Kompetensi internal',
+      heading: 'Membangun kompetensi internal agar sistem tetap berjalan',
+      paragraphs: [
+        'SMK3 yang dibangun sepenuhnya oleh pihak luar cenderung berhenti setelah audit. Karena itu pendampingan kami selalu memasukkan transfer pengetahuan: tim internal ikut menyusun dokumen, memimpin inspeksi, dan melakukan audit internal dengan bimbingan. Untuk kompetensi formal, perusahaan dapat mengirim personel ke pelatihan Ahli K3 Umum dan Auditor SMK3 yang diselenggarakan bersama PJK3 mitra.',
+        'Ahli K3 Umum umumnya berperan sebagai sekretaris P2K3 dan motor penggerak penerapan, sedangkan auditor SMK3 internal menjaga siklus pemeriksaan sistem. Kombinasi keduanya membuat perusahaan tidak bergantung pada konsultan untuk siklus audit berikutnya.',
+      ],
+      links: [
+        { href: '/pelatihan-ahli-k3-umum/', text: 'Pelatihan Ahli K3 Umum Kemnaker' },
+        { href: '/pelatihan-auditor-smk3-kemnaker/', text: 'Pelatihan Auditor SMK3' },
+        { href: '/jasa-pengesahan-p2k3-lisensi-p3k/', text: 'Pengesahan P2K3 dan lisensi petugas P3K' },
+      ],
+    },
+    {
+      id: 'integrasi', nav: 'Integrasi ISO',
+      heading: 'Integrasi SMK3 dengan ISO 45001, ISO 14001, dan ISO 9001',
+      paragraphs: [
+        'Perusahaan yang juga menargetkan ISO 45001 tidak perlu membangun dua sistem terpisah. Struktur high level ISO dan elemen SMK3 dapat dipetakan ke satu set kebijakan, prosedur, dan rekaman. Perbedaan yang perlu dijaga misalnya persyaratan khusus peraturan Indonesia seperti P2K3, riksa uji, dan lisensi personel, yang tetap harus dibuktikan dalam audit SMK3.',
+        'Pendekatan terintegrasi mengurangi beban dokumen dan rapat, serta memudahkan audit gabungan. Bila perusahaan sudah memiliki ISO 9001 atau ISO 14001, pengendalian dokumen, audit internal, dan tinjauan manajemen dapat langsung dimanfaatkan.',
+      ],
+      links: [
+        { href: '/konsultan-iso-45001/', text: 'Konsultan ISO 45001' },
+        { href: '/konsultasi-integrated-management-system/', text: 'Konsultasi Integrated Management System' },
+      ],
+    },
+    {
+      id: 'penawaran', nav: 'Membandingkan penawaran',
+      heading: 'Cara membandingkan penawaran jasa konsultan SMK3',
+      paragraphs: [
+        'Harga yang tampak murah sering tidak mencakup kunjungan lapangan, audit internal, atau pendampingan audit eksternal. Agar perbandingan adil, minta setiap calon konsultan menjelaskan hal-hal berikut secara tertulis.',
+      ],
+      list: [
+        'Tingkat penilaian yang menjadi target dan jumlah lokasi yang dicakup.',
+        'Jumlah hari kerja konsultan di lokasi dan secara daring.',
+        'Daftar deliverable dan format penyerahannya.',
+        'Apakah audit internal, pelatihan, dan pendampingan audit eksternal termasuk dalam harga.',
+        'Batas revisi dokumen dan mekanisme perubahan lingkup.',
+        'Kontribusi waktu yang dibutuhkan dari tim internal.',
+        'Biaya yang dibayarkan terpisah, misalnya biaya lembaga audit, riksa uji, atau pengukuran laboratorium.',
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Konsultan SMK3',
+  faqs: [
+    { q: 'Berapa lama waktu yang dibutuhkan hingga siap audit SMK3?', a: 'Bergantung pada kondisi awal, tingkat penilaian, jumlah lokasi, dan ketersediaan tim internal. Perusahaan yang sudah memiliki banyak unsur K3 dapat siap lebih cepat dibanding yang memulai dari nol. Bukti penerapan juga membutuhkan waktu berjalan agar rekaman cukup untuk diaudit. Estimasi jadwal yang realistis diberikan setelah gap analysis.' },
+    { q: 'Apakah konsultan yang melakukan audit eksternal SMK3?', a: 'Tidak. Audit eksternal SMK3 dilakukan oleh lembaga audit yang ditunjuk sesuai ketentuan. Konsultan membantu persiapan dan mendampingi selama proses audit, tetapi tidak boleh menjadi auditor bagi sistem yang ia bangun sendiri.' },
+    { q: 'Apakah dokumen yang disusun memakai template?', a: 'Kerangka dokumen mengikuti struktur kriteria, tetapi isinya disusun dari proses, organisasi, dan risiko perusahaan Anda. Dokumen yang tidak sesuai praktik justru menjadi sumber temuan.' },
+    { q: 'Perusahaan kami kurang dari 100 pekerja, apakah tetap wajib?', a: 'Kewajiban juga berlaku bagi perusahaan dengan tingkat potensi bahaya tinggi meskipun jumlah pekerjanya lebih sedikit. Di luar kewajiban, banyak perusahaan kecil menerapkan SMK3 karena diminta klien atau pemilik proyek.' },
+    { q: 'Apa yang harus disiapkan tim internal?', a: 'Seorang koordinator SMK3, idealnya Ahli K3 Umum, serta waktu dari pemilik proses di setiap departemen untuk menyusun dan menjalankan prosedur. Dukungan manajemen puncak sangat menentukan, terutama untuk kebijakan, sumber daya, dan tinjauan manajemen.' },
+    { q: 'Apakah biaya riksa uji dan pengukuran lingkungan kerja termasuk?', a: 'Umumnya tidak, karena biaya tersebut bergantung pada jumlah alat dan titik ukur. Kami dapat membantu mengoordinasikan pekerjaan tersebut dan mencantumkannya sebagai item terpisah agar anggaran transparan.' },
+    { q: 'Bagaimana jika ada temuan setelah audit eksternal?', a: 'Temuan dicatat dalam rencana tindak lanjut dengan penanggung jawab, tenggat, dan bukti penutupan. Pendampingan pasca audit dapat dimasukkan dalam lingkup kerja agar seluruh temuan ditutup tepat waktu.' },
+    { q: 'Apakah pendampingan bisa dilakukan untuk beberapa lokasi sekaligus?', a: 'Bisa. Untuk perusahaan multi-lokasi, dokumen tingkat perusahaan disusun sekali, sedangkan prosedur dan bukti yang spesifik lokasi dikelola per site. Jumlah kunjungan lapangan disesuaikan dengan jumlah dan sebaran lokasi.' },
+    { q: 'Apakah SMK3 bisa digabung dengan audit ISO 45001?', a: 'Sistemnya dapat diintegrasikan, tetapi audit SMK3 dan sertifikasi ISO 45001 tetap dilakukan oleh lembaga yang berbeda sesuai skemanya masing-masing. Integrasi mengurangi duplikasi dokumen dan memudahkan persiapan kedua audit.' },
+  ],
+  ctaHeading: 'Mulai dari gap analysis yang jujur',
+  cta: 'Kirim profil singkat perusahaan, jumlah pekerja, lokasi, dan target audit. Kami siapkan usulan lingkup gap analysis atau pendampingan penuh dengan deliverable dan asumsi yang jelas.',
+  related: [
+    { href: '/panduan-penerapan-smk3/', text: 'Panduan penerapan SMK3' },
+    { href: '/konsultan-iso-45001/', text: 'Konsultan ISO 45001' },
+    { href: '/pelatihan-auditor-smk3-kemnaker/', text: 'Pelatihan Auditor SMK3' },
+    { href: '/pelatihan-ahli-k3-umum/', text: 'Pelatihan Ahli K3 Umum' },
+    { href: '/jasa-riksa-uji-k3/', text: 'Jasa riksa uji K3' },
+    { href: '/pengukuran-lingkungan-kerja/', text: 'Pengukuran lingkungan kerja' },
+    { href: '/safety-culture-assessment/', text: 'Safety culture assessment' },
+    { href: '/layanan/', text: 'Semua layanan konsultasi' },
+  ],
+  sources: [
+    { text: 'Peraturan Pemerintah Nomor 50 Tahun 2012 tentang Penerapan Sistem Manajemen Keselamatan dan Kesehatan Kerja' },
+    { text: 'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja' },
+    { text: 'Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan, Pasal 87' },
+  ],
+};
+---
+<ServiceLayout page={page} />

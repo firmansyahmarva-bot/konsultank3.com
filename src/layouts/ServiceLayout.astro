@@ -1,0 +1,186 @@
+---
+/**
+ * ServiceLayout — shared data-driven template for service, training (course),
+ * hub, and info pages. Pass a single `page` object. See field docs below.
+ *
+ * page = {
+ *   kind: 'service' | 'course' | 'hub' | 'info',   // controls schema.org type
+ *   title, description, canonical,                  // SEO (title <= 60, desc 70-160)
+ *   label,                                          // breadcrumb label
+ *   parent?: { href, label },                       // optional middle breadcrumb
+ *   eyebrow?, h1, intro,
+ *   serviceType?,                                   // schema Service.serviceType
+ *   image?, imageAlt?,
+ *   highlights?: string[],
+ *   primaryCta?: string, secondaryCta?: { href, text },
+ *   presetMessage,                                  // must start with "Halo Kak"
+ *   brief?, briefHeading?, asideCta?,
+ *   updated?: 'Desember 2026',
+ *   sections: [{
+ *     id, nav, heading,
+ *     paragraphs?: string[],
+ *     list?: string[],
+ *     table?: { headers: string[], rows: string[][] },
+ *     cards?: [{ href, title, desc, tag? }],
+ *     links?: [{ href, text }],
+ *   }],
+ *   faqHeading?, faqs: [{ q, a }],
+ *   ctaHeading, cta,
+ *   related?: [{ href, text }],
+ *   sources?: [{ href, text }],
+ * }
+ */
+import BaseLayout from './BaseLayout.astro';
+import { waLink, WA_DISPLAY } from '../data/contact.js';
+
+const { page } = Astro.props;
+const {
+  kind = 'service',
+  title,
+  description,
+  canonical,
+  faqs = [],
+  presetMessage,
+  sections = [],
+} = page;
+
+const url = 'https://konsultank3.com' + canonical;
+const crumbs = [{ name: 'Beranda', item: 'https://konsultank3.com/' }];
+if (page.parent) crumbs.push({ name: page.parent.label, item: 'https://konsultank3.com' + page.parent.href });
+crumbs.push({ name: page.label, item: url });
+
+const provider = { '@type': 'Organization', name: 'Konsultan K3 Indonesia', url: 'https://konsultank3.com' };
+const graph = [
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.item })),
+  },
+];
+if (kind === 'service') {
+  graph.push({
+    '@type': 'Service', '@id': url + '#service', name: page.h1, description, url,
+    serviceType: page.serviceType || page.label, areaServed: 'ID', provider,
+  });
+} else if (kind === 'course') {
+  graph.push({
+    '@type': 'Course', '@id': url + '#course', name: page.h1, description, url, provider,
+    inLanguage: 'id',
+    hasCourseInstance: { '@type': 'CourseInstance', courseMode: ['Onsite', 'Blended'], location: 'Indonesia' },
+  });
+} else if (kind === 'hub') {
+  graph.push({ '@type': 'CollectionPage', '@id': url + '#page', name: page.h1, description, url, isPartOf: { '@type': 'WebSite', url: 'https://konsultank3.com' } });
+} else {
+  graph.push({ '@type': 'WebPage', '@id': url + '#page', name: page.h1, description, url });
+}
+if (faqs.length) {
+  graph.push({
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  });
+}
+const schema = { '@context': 'https://schema.org', '@graph': graph };
+const wa = waLink(presetMessage);
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={schema} presetMessage={presetMessage}>
+  <header class="relative overflow-hidden bg-slate-950 text-white border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
+      <nav aria-label="Breadcrumb" class="flex flex-wrap gap-2 text-sm text-slate-300 mb-10">
+        <a href="/" class="hover:text-amber-400">Beranda</a><span aria-hidden="true">/</span>
+        {page.parent && <><a href={page.parent.href} class="hover:text-amber-400">{page.parent.label}</a><span aria-hidden="true">/</span></>}
+        <span aria-current="page">{page.label}</span>
+      </nav>
+      <div class={`grid ${page.image ? 'lg:grid-cols-12' : ''} gap-10 items-center`}>
+        <div class={`${page.image ? 'lg:col-span-7' : 'max-w-4xl'} space-y-6`}>
+          {page.eyebrow && <p class="text-emerald-400 text-xs font-bold uppercase tracking-widest">{page.eyebrow}</p>}
+          <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">{page.h1}</h1>
+          <p class="text-slate-300 text-lg leading-relaxed">{page.intro}</p>
+          <div class="flex flex-wrap gap-3">
+            <a href={wa} target="_blank" rel="noopener noreferrer" class="inline-flex rounded-xl px-6 py-4 bg-emerald-600 hover:bg-emerald-500 font-bold">{page.primaryCta || 'Konsultasi via WhatsApp'}</a>
+            <a href={page.secondaryCta?.href || '/minta-penawaran/'} class="inline-flex rounded-xl px-6 py-4 border border-white/20 hover:bg-white/10 font-semibold">{page.secondaryCta?.text || 'Minta Penawaran Tertulis'}</a>
+          </div>
+          {page.highlights && <div class="grid sm:grid-cols-3 gap-3 pt-5">
+            {page.highlights.map((item) => <p class="rounded-xl border border-white/10 bg-white/5 p-4 text-sm text-amber-300">{item}</p>)}
+          </div>}
+        </div>
+        {page.image && <div class="lg:col-span-5">
+          <img src={page.image} alt={page.imageAlt || ''} width="800" height="600" fetchpriority="high" class="w-full aspect-[4/3] object-cover rounded-3xl border border-white/15 shadow-xl" />
+          <p class="text-xs text-slate-400 mt-3">Ilustrasi kegiatan K3. Lingkup, personel, dan jadwal ditetapkan dalam penawaran.</p>
+        </div>}
+      </div>
+    </div>
+  </header>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    {sections.length > 2 && <nav aria-label="Daftar isi halaman" class="rounded-2xl bg-white border border-slate-200 p-5 mb-10">
+      <ul class="flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-emerald-800">
+        {sections.map((s) => <li><a class="hover:underline" href={'#' + s.id}>{s.nav}</a></li>)}
+        {faqs.length > 0 && <li><a class="hover:underline" href="#faq">FAQ</a></li>}
+      </ul>
+    </nav>}
+    <div class="grid lg:grid-cols-12 gap-10 items-start">
+      <article class="lg:col-span-9 space-y-8">
+        {sections.map((s, index) => (
+          <section id={s.id} class="scroll-mt-24 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <p class="text-xs uppercase tracking-widest text-emerald-700 font-bold mb-3">{String(index + 1).padStart(2, '0')} / {s.nav}</p>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mb-5">{s.heading}</h2>
+            {s.paragraphs && <div class="space-y-4 text-slate-700 leading-relaxed">{s.paragraphs.map((p) => <p>{p}</p>)}</div>}
+            {s.list && <ul class="mt-5 space-y-2 text-slate-700 leading-relaxed list-disc pl-5">{s.list.map((li) => <li>{li}</li>)}</ul>}
+            {s.table && <div class="overflow-x-auto mt-6 rounded-xl border border-slate-200" role="region" aria-label={s.heading} tabindex="0">
+              <table class="w-full text-sm text-left">
+                <caption class="sr-only">{s.heading}</caption>
+                <thead class="bg-slate-900 text-white"><tr>{s.table.headers.map((h) => <th scope="col" class="p-4 font-semibold">{h}</th>)}</tr></thead>
+                <tbody>{s.table.rows.map((row) => <tr class="border-t border-slate-200 even:bg-slate-50">{row.map((cell, i) => i === 0 ? <th scope="row" class="p-4 align-top font-semibold text-slate-900">{cell}</th> : <td class="p-4 align-top text-slate-700">{cell}</td>)}</tr>)}</tbody>
+              </table>
+            </div>}
+            {s.cards && <div class="mt-6 grid sm:grid-cols-2 gap-4">
+              {s.cards.map((c) => (
+                <a href={c.href} class="block rounded-2xl border border-slate-200 bg-slate-50 hover:bg-emerald-50 hover:border-emerald-200 p-5 transition-colors">
+                  {c.tag && <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">{c.tag}</span>}
+                  <span class="block font-bold text-slate-900 mt-1">{c.title}</span>
+                  <span class="block text-sm text-slate-600 mt-1 leading-relaxed">{c.desc}</span>
+                </a>
+              ))}
+            </div>}
+            {s.links && <ul class="mt-5 space-y-3">{s.links.map((l) => <li><a href={l.href} class="font-semibold text-emerald-800 underline underline-offset-4 hover:text-emerald-600">{l.text}</a></li>)}</ul>}
+          </section>
+        ))}
+        {faqs.length > 0 && <section id="faq" class="scroll-mt-24 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mb-6">{page.faqHeading || 'Pertanyaan yang Sering Diajukan'}</h2>
+          <div class="divide-y divide-slate-200">{faqs.map(({ q, a }) => (
+            <details class="faq-item py-5 group">
+              <summary class="cursor-pointer font-bold text-slate-900 leading-relaxed">{q}</summary>
+              <p class="pt-4 text-slate-700 leading-relaxed">{a}</p>
+            </details>
+          ))}</div>
+        </section>}
+        <section class="rounded-3xl bg-slate-950 text-white p-6 sm:p-8">
+          <h2 class="font-serif text-2xl font-bold mb-4">{page.ctaHeading}</h2>
+          <p class="text-slate-300 leading-relaxed mb-6">{page.cta}</p>
+          <div class="flex flex-wrap gap-3">
+            <a href={wa} target="_blank" rel="noopener noreferrer" class="inline-flex rounded-xl bg-emerald-600 hover:bg-emerald-500 px-6 py-4 font-bold">WhatsApp {WA_DISPLAY}</a>
+            <a href="/minta-penawaran/" class="inline-flex rounded-xl border border-white/20 hover:bg-white/10 px-6 py-4 font-semibold">Form Permintaan Penawaran</a>
+          </div>
+        </section>
+        {page.related && <section aria-label="Halaman terkait" class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8">
+          <h2 class="font-serif text-xl font-bold text-slate-900 mb-4">Halaman terkait</h2>
+          <ul class="grid sm:grid-cols-2 gap-3">{page.related.map((l) => <li><a href={l.href} class="font-semibold text-emerald-800 underline underline-offset-4 hover:text-emerald-600">{l.text}</a></li>)}</ul>
+        </section>}
+        {page.sources && <section aria-label="Referensi" class="px-2 text-sm text-slate-600">
+          <h2 class="font-bold text-slate-900 mb-3">Acuan regulasi dan standar</h2>
+          <ul class="space-y-2">{page.sources.map((s) => s.href
+            ? <li><a href={s.href} target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-emerald-700">{s.text}</a></li>
+            : <li>{s.text}</li>)}</ul>
+          <p class="mt-4">Keberlakuan regulasi dan edisi standar dikonfirmasi kembali saat penyusunan penawaran.</p>
+        </section>}
+        {page.updated && <p class="px-2 text-xs text-slate-500">Terakhir diperbarui: {page.updated}</p>}
+      </article>
+      <aside class="lg:col-span-3 lg:sticky lg:top-24 rounded-2xl bg-white border border-slate-200 p-6 space-y-5">
+        <p class="text-xs font-bold uppercase tracking-widest text-emerald-700">Mulai dari kebutuhan Anda</p>
+        <h2 class="font-serif text-xl font-bold text-slate-900">{page.briefHeading || 'Siapkan informasi singkat'}</h2>
+        <p class="text-sm text-slate-600 leading-relaxed">{page.brief || 'Sebutkan program atau layanan, jumlah peserta atau lokasi kerja, kota, dan target waktu. Tim kami menyiapkan rekomendasi dan penawaran tertulis.'}</p>
+        <a href={wa} target="_blank" rel="noopener noreferrer" class="block text-center rounded-xl bg-emerald-700 text-white px-4 py-3 font-bold hover:bg-emerald-600">{page.asideCta || 'Tanya via WhatsApp'}</a>
+        <a href="/minta-penawaran/" class="block text-center rounded-xl border border-slate-300 text-slate-800 px-4 py-3 font-semibold hover:bg-slate-50">Minta Penawaran</a>
+        <a href="/jadwal-pelatihan-k3-2027/" class="block text-center text-sm font-semibold text-emerald-800 underline underline-offset-4">Lihat jadwal pelatihan 2027</a>
+      </aside>
+    </div>
+  </div>
+</BaseLayout>

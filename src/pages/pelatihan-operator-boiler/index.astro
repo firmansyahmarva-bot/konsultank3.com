@@ -1,0 +1,173 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'course',
+  title: 'Pelatihan Operator Boiler Kelas I & II | Konsultan K3',
+  description: 'Pelatihan SIO Operator Boiler (Pesawat Uap) Kelas I dan II resmi Kemnaker RI sesuai Permenaker 1/1988. Syarat, silabus, praktik, publik dan in-house.',
+  canonical: '/pelatihan-operator-boiler/',
+  label: 'Operator Boiler',
+  parent: { href: '/pelatihan/', label: 'Pelatihan' },
+  eyebrow: 'Sertifikasi Kemnaker RI / Pesawat Uap',
+  h1: 'Pelatihan SIO Operator Boiler (Pesawat Uap) Kelas I & II Kemnaker RI',
+  intro: 'Ketel uap (boiler) menyimpan energi tekanan dan panas tinggi yang dapat memicu ledakan dahsyat apabila terjadi kekeringan air, kegagalan katup pengaman, atau kesalahan prosedur penyalaan. Pengoperasian boiler di pabrik kelapa sawit, makanan-minuman, tekstil, kertas, kimia, dan pembangkit wajib dilakukan oleh Operator Pesawat Uap berlisensi Kemnaker RI Kelas I atau Kelas II.',
+  image: '/assets/images/pelatihan-operator-boiler-medan-hero.jpg',
+  imageAlt: 'Ilustrasi operator boiler memeriksa panel dan tekanan pesawat uap di pabrik',
+  highlights: ['Kelas II (≤10 ton/jam) & Kelas I (>10 ton/jam)', 'Operasi aman & pencegahan ledakan', 'Publik atau in-house di pabrik'],
+  primaryCta: 'Tanya Jadwal Operator Boiler',
+  presetMessage: 'Halo Kak, saya mau tanya jadwal, syarat, dan biaya pelatihan SIO Operator Boiler (Pesawat Uap) Kelas I / II Kemnaker RI.',
+  brief: 'Sebutkan kapasitas uap boiler (ton/jam), jenis bahan bakar (batubara, cangkang sawit, gas, solar, atau biomassa), jumlah operator per shift, dan kota pabrik.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'apa', nav: 'Apa itu',
+      heading: 'Apa itu Pelatihan Operator Boiler (Pesawat Uap)',
+      paragraphs: [
+        'Pelatihan Operator Boiler adalah pembinaan kompetensi resmi bagi tenaga kerja yang bertugas menyalakan, mengoperasikan, memantau parameter tekanan dan level air, melaksanakan blowdown, serta merespons kondisi abnormal pada ketel uap (pesawat uap). Setelah lulus ujian, peserta memperoleh sertifikat dan Lisensi K3 (SIO) Operator Pesawat Uap dari Kementerian Ketenagakerjaan RI.',
+        'Pesawat uap termasuk objek pengawasan K3 berisiko sangat tinggi. Kesalahan pengoperasian seperti membiarkan level air turun di bawah batas aman (low water), kegagalan pengolahan air umpan yang memicu kerak dan overheating pada pipa, atau menonaktifkan safety valve dapat berakhir pada pecahnya drum atau ledakan boiler.',
+        'Karena pabrik umumnya mengoperasikan boiler selama 24 jam dalam sistem shift, perusahaan perlu memastikan setiap regu shift diisi oleh operator berlisensi dengan kelas dan jumlah personel yang memadai sesuai kapasitas ketel uap.',
+      ],
+    },
+    {
+      id: 'jenjang', nav: 'Jenjang & kelas',
+      heading: 'Jenjang / Jenis Pelatihan Operator Boiler (Kelas I & Kelas II)',
+      paragraphs: [
+        'Mengacu pada Permenaker Nomor PER.01/MEN/1988 tentang Kualifikasi dan Syarat-Syarat Operator Pesawat Uap, klasifikasi kewenangan operator ditentukan berdasarkan kapasitas produksi uap boiler.',
+      ],
+      table: {
+        headers: ['Kelas Operator', 'Kapasitas Pesawat Uap', 'Kewenangan Operasional'],
+        rows: [
+          ['Operator Pesawat Uap Kelas II', 'Kapasitas uap ≤ 10 ton/jam', 'Mengoperasikan ketel uap kapasitas sampai dengan 10 ton/jam dan pesawat uap selain ketel uap untuk semua ukuran'],
+          ['Operator Pesawat Uap Kelas I', 'Kapasitas uap > 10 ton/jam', 'Mengoperasikan ketel uap kapasitas di atas 10 ton/jam, mengoperasikan kapasitas di bawahnya, serta mengawasi operator Kelas II'],
+        ],
+      },
+      list: [
+        'Pabrik makanan-minuman, farmasi, tekstil skala menengah, dan rumah sakit umumnya mengoperasikan boiler ≤ 10 ton/jam (Kelas II).',
+        'Pabrik kelapa sawit (PKS), pabrik kertas/pulp, pabrik kimia besar, pabrik gula, dan pembangkit tenaga uap umumnya mengoperasikan boiler > 10 ton/jam sehingga wajib dipimpin Operator Kelas I.',
+        'Untuk pengawasan keteknikan dan riksa uji pesawat uap serta bejana tekan secara menyeluruh, kompetensi tingkat ahli ditempuh melalui jalur Ahli K3 Pesawat Uap dan Bejana Tekan (PUBT).',
+      ],
+      links: [
+        { href: '/pelatihan-ahli-k3-pesawat-uap-bejana-tekan/', text: 'Pelatihan Ahli K3 Spesialis PUBT' },
+      ],
+    },
+    {
+      id: 'hukum', nav: 'Dasar hukum',
+      heading: 'Dasar Hukum Pelatihan Operator Boiler',
+      paragraphs: [
+        'Pembinaan dilaksanakan bersama PJK3 mitra berlisensi Kemnaker RI. Sertifikat pembinaan dan Lisensi K3 Operator Pesawat Uap diterbitkan oleh Kementerian Ketenagakerjaan RI setelah peserta lulus evaluasi.',
+      ],
+      list: [
+        'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja.',
+        'Undang-Undang Uap Tahun 1930 (Stoom Ordonnantie) dan Peraturan Uap Tahun 1930 (Stoom Verordening).',
+        'Peraturan Menteri Tenaga Kerja Nomor PER.01/MEN/1988 tentang Kualifikasi dan Syarat-Syarat Operator Pesawat Uap.',
+        'Peraturan Menteri Ketenagakerjaan Nomor 37 Tahun 2016 tentang Keselamatan dan Kesehatan Kerja Bejana Tekanan dan Tangki Timbun (untuk peralatan bertekanan dan tangki pendukung instalasi boiler).',
+      ],
+    },
+    {
+      id: 'silabus', nav: 'Silabus',
+      heading: 'Silabus Pembelajaran Operator Boiler',
+      paragraphs: [
+        'Materi mencakup pengetahuan keteknikan ketel uap, pengolahan air umpan, alat pengaman (appendages), hingga simulasi penanganan kondisi darurat sesuai kurikulum resmi Kemnaker RI.',
+      ],
+      table: {
+        headers: ['Kelompok Materi', 'Cakupan Pembahasan'],
+        rows: [
+          ['Regulasi K3 Pesawat Uap', 'UU 1/1970, UU & Peraturan Uap 1930, Permenaker 1/1988, kewajiban akte izin & riksa uji'],
+          ['Jenis & Konstruksi Ketel Uap', 'Fire tube boiler, water tube boiler, thermal oil heater, komponen drum, pipa api/air, ruang bakar'],
+          ['Appendages (Alat Pengaman)', 'Fungsi, kalibrasi, dan pengujian manometer, gelas penduga (sight glass), katup pengaman (safety valve), peluit bahaya, blowdown valve'],
+          ['Pengolahan Air Umpan (Water Treatment)', 'Dampak kesadahan, pH, oksigen terlarut, kerak (scale), korosi, priming dan foaming, serta jadwal blowdown'],
+          ['Teknik Pembakaran & Efisiensi', 'Bahan bakar gas, cair, batubara, dan biomassa/cangkang; purging ruang bakar; pencegahan furnace explosion'],
+          ['Prosedur Operasi & Perawatan', 'Pemeriksaan sebelum penyalaan, start-up bertahap, pemantauan log sheet operasi, normal shutdown, pengawetan saat stop panjang'],
+          ['Penanganan Kondisi Darurat', 'Respons saat low water level, tekanan berlebih, kebocoran pipa, kegagalan listrik, atau kebakaran ruang bakar'],
+          ['Praktik & Ujian', 'Observasi lapangan, pemeriksaan appendages, pencatatan parameter, ujian teori dan praktik'],
+        ],
+      },
+    },
+    {
+      id: 'alur', nav: 'Alur & ujian',
+      heading: 'Alur Pelatihan dan Ujian Sertifikasi Operator Boiler',
+      list: [
+        'Pendaftaran dan verifikasi kesesuaian kelas (Kelas II atau Kelas I) berdasarkan kapasitas boiler dan berkas peserta.',
+        'Pembinaan teori mengenai regulasi, termodinamika dasar, appendages, water treatment, dan keselamatan operasi.',
+        'Sesi praktik atau observasi unit boiler (termasuk pengecekan log sheet dan pengujian alat pengaman).',
+        'Ujian teori tertulis serta evaluasi pemahaman praktik/studi kasus.',
+        'Pemrosesan sertifikat pembinaan dan Lisensi K3 (SIO) Operator Pesawat Uap oleh Kemnaker RI.',
+      ],
+      paragraphs: [
+        'Durasi pembinaan mengikuti kurikulum resmi Kemnaker RI untuk masing-masing kelas. Perusahaan dapat merencanakan rotasi peserta antar gelombang agar operasi boiler tetap berjalan normal selama pelatihan.',
+      ],
+    },
+    {
+      id: 'syarat', nav: 'Persyaratan',
+      heading: 'Persyaratan Peserta Operator Boiler',
+      table: {
+        headers: ['Persyaratan', 'Operator Kelas II (≤10 ton/jam)', 'Operator Kelas I (>10 ton/jam)'],
+        rows: [
+          ['Pendidikan minimal', 'SLTP / SMP atau sederajat (diutamakan teknik)', 'SLTA / SMA / SMK atau sederajat (diutamakan teknik/mesin/listrik)'],
+          ['Pengalaman kerja', 'Pernah membantu pelayanan pesawat uap minimal 1 tahun', 'Pengalaman melayani pesawat uap sebagai operator Kelas II minimal 2 tahun atau sesuai ketentuan regulasi'],
+          ['Usia & kesehatan', 'Usia minimal 20 tahun, sehat jasmani dan rohani (surat dokter)', 'Sehat jasmani dan rohani (surat dokter), berkelakuan baik'],
+          ['Dokumen administrasi', 'Fotokopi KTP, ijazah terakhir, pas foto, surat keterangan kerja/rekomendasi perusahaan', 'Fotokopi KTP, ijazah, pas foto, surat keterangan pengalaman kerja, dan fotokopi SIO Kelas II (bila peningkatan kelas)'],
+        ],
+      },
+      paragraphs: [
+        'Kesesuaian syarat pendidikan dan pengalaman diverifikasi di awal pendaftaran agar proses penerbitan lisensi tidak terkendala.',
+      ],
+    },
+    {
+      id: 'kepatuhan-pabrik', nav: 'Kepatuhan ruang boiler',
+      heading: 'Kepatuhan Menyeluruh di Ruang Boiler: Operator, Riksa Uji, dan Lingkungan Kerja',
+      paragraphs: [
+        'Selain SIO Operator, pemeriksaan pengawas ketenagakerjaan dan auditor SMK3 di ruang boiler biasanya menyoroti tiga hal lain: (1) masa berlaku pemeriksaan dan pengujian berkala ketel uap beserta bejana tekan pendukungnya, (2) tingkat kebisingan dan tekanan panas (iklim kerja ISBB) di sekitar ruang bakar, serta (3) kesiapan alat pemadam kebakaran dan pengendalian emisi cerobong boiler.',
+        'Memetakan keempatnya secara terpadu mencegah temuan berulang di pabrik.',
+      ],
+      links: [
+        { href: '/jasa-riksa-uji-k3/', text: 'Koordinasi riksa uji boiler dan bejana tekan' },
+        { href: '/pengukuran-lingkungan-kerja/', text: 'Pengukuran kebisingan dan iklim kerja ruang boiler' },
+        { href: '/pelatihan-pppu-poippu/', text: 'Pelatihan PPPU & POIPPU pengendalian pencemaran udara cerobong' },
+      ],
+    },
+    {
+      id: 'lokasi', nav: 'Kota & in-house',
+      heading: 'Kelas Publik, In-House Pabrik, dan Jangkauan Wilayah',
+      paragraphs: [
+        'Bagi pabrik kelapa sawit dan industri pengolahan di Sumatra Utara serta Riau, kami memiliki halaman informasi khusus untuk koridor Medan dan Pekanbaru. Untuk grup pabrik atau kawasan industri di Jawa, Kalimantan, dan Sulawesi yang memiliki beberapa operator lintas shift, in-house training memungkinkan pembahasan langsung mengacu pada tipe boiler dan sistem water treatment pabrik Anda.',
+      ],
+      links: [
+        { href: '/pelatihan-operator-boiler-medan-pekanbaru/', text: 'Pelatihan Operator Boiler Medan dan Pekanbaru' },
+        { href: '/in-house-training-k3-jakarta-surabaya-balikpapan/', text: 'Layanan In-House Training K3' },
+        { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal Pelatihan K3 2027' },
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Pelatihan Operator Boiler',
+  faqs: [
+    { q: 'Bagaimana menentukan apakah operator kami butuh Kelas I atau Kelas II?', a: 'Lihat kapasitas uap pada nameplate dan dokumen izin boiler Anda. Jika kapasitasnya sampai dengan 10 ton/jam, cukup Operator Kelas II. Jika melebihi 10 ton/jam, wajib ada Operator Kelas I sesuai Permenaker 1/1988.' },
+    { q: 'Berapa jumlah operator boiler yang dibutuhkan dalam satu pabrik?', a: 'Bergantung pada jumlah boiler, kapasitas total, dan pola shift (misalnya 3 shift kerja 24 jam). Setiap shift aktif harus memiliki operator berlisensi yang bertugas penuh memantau boiler, dengan cadangan bila ada cuti atau sakit.' },
+    { q: 'Apakah operator thermal oil heater (boiler oli panas) juga perlu pelatihan?', a: 'Pengoperasian pemanas fluida termal memiliki risiko suhu tinggi dan kebakaran yang serius. Konsultasikan spesifikasi unit Anda untuk memastikan skema pembinaan dan riksa uji yang paling sesuai.' },
+    { q: 'Apakah boleh langsung mengikuti Operator Boiler Kelas I?', a: 'Permenaker 1/1988 mensyaratkan kualifikasi pendidikan dan pengalaman pelayanan pesawat uap tertentu untuk Kelas I. Kirimkan data pengalaman dan ijazah kandidat agar kami bantu verifikasi kelayakannya.' },
+    { q: 'Berapa lama masa berlaku SIO Operator Boiler?', a: 'Lisensi K3 Operator Pesawat Uap berlaku 5 tahun dan dapat diperpanjang sesuai ketentuan Kemnaker RI. Pantau jadwal perpanjangan jauh sebelum kedaluwarsa.' },
+    { q: 'Apakah materi membahas pengolahan air (water treatment) boiler?', a: 'Ya. Kualitas air umpan sangat menentukan keselamatan pipa dan efisiensi bahan bakar, sehingga analisis kesadahan, pH, kerak, korosi, dan teknik blowdown menjadi materi penting.' },
+    { q: 'Bisakah pelatihan operator boiler dilakukan secara in-house di pabrik kami?', a: 'Bisa, terutama bagi pabrik atau grup perusahaan yang memiliki beberapa operator lintas shift. Jadwal dapat diatur per gelombang agar produksi tetap aman berjalan.' },
+    { q: 'Siapa yang menerbitkan sertifikat dan lisensi Operator Boiler?', a: 'Pembinaan diselenggarakan bersama PJK3 mitra berlisensi Kemnaker RI, sedangkan sertifikat pembinaan dan Lisensi K3 (SIO) diterbitkan resmi oleh Kementerian Ketenagakerjaan RI.' },
+  ],
+  ctaHeading: 'Pastikan setiap shift boiler Anda dioperasikan personel berlisensi',
+  cta: 'Kirim kapasitas boiler (ton/jam), jumlah operator, dan lokasi pabrik Anda. Kami bantu verifikasi syarat kelas serta siapkan jadwal kelas publik atau penawaran in-house.',
+  related: [
+    { href: '/pelatihan-operator-boiler-medan-pekanbaru/', text: 'Operator Boiler Medan & Pekanbaru' },
+    { href: '/pelatihan-ahli-k3-pesawat-uap-bejana-tekan/', text: 'Ahli K3 Pesawat Uap & Bejana Tekan (PUBT)' },
+    { href: '/jasa-riksa-uji-k3/', text: 'Jasa Riksa Uji Boiler & Bejana Tekan' },
+    { href: '/pelatihan-pppu-poippu/', text: 'Pelatihan PPPU & POIPPU Emisi Udara' },
+    { href: '/pelatihan-k3-kebakaran/', text: 'Pelatihan K3 Penanggulangan Kebakaran' },
+    { href: '/cek-sertifikat-k3/', text: 'Cara Cek Keaslian Sertifikat K3' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal Pelatihan K3 2027' },
+    { href: '/pelatihan/', text: 'Katalog Pelatihan K3' },
+  ],
+  sources: [
+    { text: 'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja' },
+    { text: 'Undang-Undang Uap Tahun 1930 (Stoom Ordonnantie) dan Peraturan Uap Tahun 1930' },
+    { text: 'Peraturan Menteri Tenaga Kerja Nomor PER.01/MEN/1988 tentang Kualifikasi dan Syarat-Syarat Operator Pesawat Uap' },
+    { text: 'Peraturan Menteri Ketenagakerjaan Nomor 37 Tahun 2016 tentang K3 Bejana Tekanan dan Tangki Timbun' },
+  ],
+};
+---
+<ServiceLayout page={page} />

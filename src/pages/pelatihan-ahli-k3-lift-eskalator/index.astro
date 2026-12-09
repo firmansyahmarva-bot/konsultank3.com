@@ -1,0 +1,160 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'course',
+  title: 'Pelatihan Ahli K3 Lift dan Eskalator | Konsultan K3',
+  description: 'Pelatihan Ahli K3 Spesialis Elevator & Eskalator (Lift) serta Teknisi K3 sesuai Permenaker 6/2017. Kewenangan inspeksi gedung, silabus, syarat, dan SKP.',
+  canonical: '/pelatihan-ahli-k3-lift-eskalator/',
+  label: 'Ahli K3 Lift & Eskalator',
+  parent: { href: '/pelatihan/', label: 'Pelatihan' },
+  eyebrow: 'Sertifikasi Kemnaker RI / Transportasi Vertikal Gedung',
+  h1: 'Pelatihan Ahli K3 Spesialis Elevator dan Eskalator (Lift) Kemnaker RI',
+  intro: 'Keselamatan pengguna gedung perkantoran, hotel, rumah sakit, pusat perbelanjaan, apartemen, dan bandara bergantung pada keandalan lift dan eskalator. Permenaker Nomor 6 Tahun 2017 mengatur ketat kompetensi Teknisi serta Ahli K3 Spesialis Elevator dan Eskalator untuk memastikan setiap unit dipasang, dirawat, dan diriksa uji sesuai syarat keselamatan kerja.',
+  image: '/assets/images/pelatihan-k3-listrik-karawang-hero.jpg',
+  imageAlt: 'Ilustrasi ahli K3 memeriksa panel kontrol dan perangkat pengaman elevator gedung',
+  highlights: ['Permenaker 6/2017', 'Ahli K3 Spesialis & Teknisi Lift', 'Inspeksi rem, governor & safety gear'],
+  primaryCta: 'Tanya Jadwal Ahli K3 Lift',
+  presetMessage: 'Halo Kak, saya mau tanya jadwal, syarat, dan biaya pelatihan Ahli K3 Spesialis atau Teknisi Elevator & Eskalator (Lift) Kemnaker RI.',
+  brief: 'Sebutkan jalur yang dibutuhkan (Ahli K3 Spesialis atau Teknisi Elevator/Eskalator), jenis perusahaan (PJK3, kontraktor lift, atau pengelola gedung), dan jumlah peserta.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'apa', nav: 'Apa itu',
+      heading: 'Apa itu Pelatihan Ahli K3 Elevator dan Eskalator (Lift)',
+      paragraphs: [
+        'Ahli K3 Bidang Elevator dan Eskalator adalah tenaga teknis berkeahlian khusus berpenunjukan Kementerian Ketenagakerjaan RI yang berwenang melakukan pengawasan teknis, penelaahan dokumen desain, serta pemeriksaan dan pengujian (riksa uji) terhadap lift penumpang, lift barang, lift rumah sakit, lift pemadam kebakaran, eskalator, maupun travelator.',
+        'Kecelakaan lift dan eskalator — seperti sangkar anjlok akibat kegagalan tali baja dan safety gear, penumpang terjepit pintu karena sensor tidak berfungsi, ruang luncur tidak aman saat perawatan, atau rem eskalator gagal menahan beban penuh — berdampak langsung pada keselamatan publik dan reputasi pengelola gedung. Regulasi mewajibkan unit lift dan eskalator diperiksa secara berkala oleh personel yang memiliki kewenangan resmi.',
+        'Program ini relevan bagi engineer PJK3 pemeriksaan dan pengujian, perusahaan fabrikasi/pemasangan/pemeliharaan elevator dan eskalator (OEM maupun kontraktor maintenance), serta chief engineer atau building management gedung bertingkat.',
+      ],
+    },
+    {
+      id: 'jenjang', nav: 'Jenjang & peran',
+      heading: 'Jenjang / Jenis Pelatihan K3 Elevator dan Eskalator',
+      paragraphs: [
+        'Permenaker Nomor 6 Tahun 2017 membedakan secara tegas kompetensi antara personel pelaksana pemasangan/perawatan/operasi dan tenaga ahli yang berwenang melakukan pemeriksaan dan pengujian.',
+      ],
+      table: {
+        headers: ['Kualifikasi Personel', 'Lingkup Kewenangan', 'Target Peserta'],
+        rows: [
+          ['Operator K3 Elevator & Eskalator', 'Mengoperasikan dan memantau penggunaan harian serta respons awal kondisi darurat', 'Petugas operasional gedung, keamanan, building support'],
+          ['Teknisi K3 Pemasangan, Perawatan & Perbaikan', 'Melaksanakan instalasi, penyetelan, pemeliharaan preventif, dan perbaikan komponen lift/eskalator', 'Teknisi perusahaan vendor lift, teknisi engineering gedung'],
+          ['Ahli K3 Spesialis Elevator & Eskalator', 'Evaluasi perencanaan & pemasangan, pengawasan K3, serta riksa uji pertama, berkala, dan khusus', 'Inspector PJK3 riksa uji, QA/QC engineer vendor lift, senior building engineer'],
+        ],
+      },
+      paragraphsAfter: [],
+      list: [
+        'Selain kompetensi personel, gedung bertingkat juga wajib memastikan instalasi listrik dan sistem proteksi kebakaran (termasuk lift pemadam kebakaran dan mode operasi kebakaran) terintegrasi dengan baik.',
+      ],
+      links: [
+        { href: '/pelatihan-k3-listrik/', text: 'Pelatihan Teknisi & Ahli K3 Listrik' },
+        { href: '/pelatihan-k3-kebakaran/', text: 'Pelatihan K3 Penanggulangan Kebakaran' },
+      ],
+    },
+    {
+      id: 'hukum', nav: 'Dasar hukum',
+      heading: 'Dasar Hukum Pelatihan Ahli K3 Lift dan Eskalator',
+      paragraphs: [
+        'Pembinaan dilaksanakan bersama PJK3 mitra berlisensi Kemnaker RI. Sertifikat pembinaan, Lisensi K3 Teknisi, maupun SKP dan Kartu Kewenangan Ahli K3 diterbitkan oleh Kementerian Ketenagakerjaan RI.',
+      ],
+      list: [
+        'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja.',
+        'Peraturan Menteri Ketenagakerjaan Nomor 6 Tahun 2017 tentang Keselamatan dan Kesehatan Kerja Elevator dan Eskalator (menggantikan Permenaker 03/MEN/1999).',
+        'Peraturan Menteri Tenaga Kerja Nomor PER.02/MEN/1992 tentang Tata Cara Penunjukan, Kewajiban, dan Wewenang Ahli K3.',
+        'Peraturan Menteri Tenaga Kerja Nomor PER.04/MEN/1995 tentang Perusahaan Jasa K3 (PJK3).',
+        'Standar Nasional Indonesia (SNI) dan acuan teknis keselamatan elevator/eskalator yang relevan.',
+      ],
+    },
+    {
+      id: 'silabus', nav: 'Silabus',
+      heading: 'Silabus Pembelajaran Ahli K3 Elevator dan Eskalator',
+      paragraphs: [
+        'Materi mencakup konstruksi mekanis dan elektris lift-eskalator, perangkat pengaman kritis, prosedur pengujian beban dan kecepatan, hingga keselamatan saat perawatan dan evakuasi penumpang terjebak.',
+      ],
+      table: {
+        headers: ['Kelompok Materi', 'Pokok Bahasan Utama'],
+        rows: [
+          ['Regulasi K3 Elevator & Eskalator', 'UU 1/1970, Permenaker 6/2017, syarat ruang mesin/MRL, ruang luncur, pit, dan kewajiban riksa uji'],
+          ['Konstruksi & Sistem Penggerak Elevator', 'Traction lift (geared/gearless), MRL, lift hidrolik, motor, rem elektromagnetik, tali baja/belt penarik, counterweight, guide rail'],
+          ['Perangkat Pengaman Elevator', 'Overspeed governor, safety gear (blok rem darurat), buffer di pit, door interlock, sensor pintu, overload device, ARD, fireman switch'],
+          ['Konstruksi & Pengaman Eskalator / Travelator', 'Truss, step/pallet, rantai penggerak, comb plate, skirt guard, handrail entry switch, emergency stop, sensor kecepatan & beban'],
+          ['Kelistrikan & Sistem Kontrol', 'Panel kontrol, grounding, isolasi, proteksi arus lebih, pencahayaan darurat, interkom komunikasi dua arah'],
+          ['Keselamatan Perawatan & Evakuasi', 'Prosedur LOTO ruang mesin, bekerja di atas atap sangkar (car top), akses pit, dan prosedur penyelamatan penumpang terjebak'],
+          ['Metodologi Riksa Uji', 'Review dokumen desain & sertifikat komponen, pemeriksaan visual, uji fungsi safety devices, uji beban dinamis/statis, penyusunan laporan & seminar'],
+        ],
+      },
+    },
+    {
+      id: 'alur', nav: 'Alur & ujian',
+      heading: 'Alur Pelatihan, Ujian, dan Penunjukan SKP',
+      list: [
+        'Verifikasi pendidikan teknik dan pengalaman kerja sesuai jalur (Ahli K3 Spesialis atau Teknisi).',
+        'Pembinaan teori mengenai Permenaker 6/2017, mekanikal, elektrikal, perangkat pengaman, dan prosedur pengujian.',
+        'Praktik pemeriksaan dan pengujian lapangan pada unit elevator dan eskalator aktif.',
+        'Penyusunan laporan hasil pemeriksaan/pengujian dan seminar di hadapan tim evaluasi (khusus Calon Ahli K3).',
+        'Ujian akhir dan pemrosesan sertifikat pembinaan oleh Kementerian Ketenagakerjaan RI.',
+        'Pengajuan SKP dan Kartu Kewenangan Ahli K3 (atau Lisensi K3 Teknisi) melalui instansi sesuai prosedur.',
+      ],
+      paragraphs: [
+        'Durasi dan rincian jadwal mengikuti kurikulum resmi yang berlaku untuk jalur Ahli K3 maupun Teknisi.',
+      ],
+    },
+    {
+      id: 'syarat', nav: 'Persyaratan',
+      heading: 'Persyaratan Peserta Ahli K3 & Teknisi Elevator dan Eskalator',
+      table: {
+        headers: ['Persyaratan', 'Calon Ahli K3 Spesialis', 'Teknisi K3 Elevator & Eskalator'],
+        rows: [
+          ['Pendidikan minimal', 'S1/D4 Teknik Mesin, Teknik Elektro, atau relevan (atau D3 teknik dengan pengalaman sesuai Permenaker 2/1992)', 'SLTA / SMK Teknik (Mesin/Listrik/Otomasi) atau sederajat'],
+          ['Pengalaman kerja', 'Berpengalaman di bidang teknik/inspeksi sesuai ketentuan penunjukan Ahli K3', 'Berpengalaman membantu pemasangan/perawatan lift atau eskalator sesuai ketentuan Permenaker 6/2017'],
+          ['Dokumen administrasi', 'Surat tugas perusahaan/PJK3, CV, fotokopi ijazah, KTP, surat sehat, pas foto', 'Surat rekomendasi perusahaan, fotokopi ijazah, KTP, surat sehat, pas foto'],
+        ],
+      },
+      paragraphs: [
+        'Tim kami memeriksa kelengkapan syarat sebelum peserta didaftarkan ke kelas untuk mencegah penolakan saat penerbitan lisensi/SKP.',
+      ],
+    },
+    {
+      id: 'gedung', nav: 'Kepatuhan gedung',
+      heading: 'Paket Kepatuhan K3 Gedung Bertingkat bagi Pengelola Fasilitas',
+      paragraphs: [
+        'Bagi building management mal, hotel, rumah sakit, dan perkantoran, lift dan eskalator adalah satu dari beberapa sistem kritis yang diperiksa saat perizinan SLF maupun pengawasan ketenagakerjaan. Selain riksa uji lift & eskalator, pengelola gedung perlu memastikan riksa uji instalasi listrik, penyalur petir, genset, proteksi kebakaran, serta rencana evakuasi darurat tetap mutakhir.',
+      ],
+      links: [
+        { href: '/jasa-riksa-uji-k3/', text: 'Koordinasi riksa uji lift, eskalator, listrik, dan proteksi kebakaran' },
+        { href: '/fire-risk-assessment/', text: 'Fire risk assessment untuk gedung bertingkat' },
+        { href: '/emergency-response-plan/', text: 'Penyusunan emergency response plan gedung' },
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Ahli K3 Lift & Eskalator',
+  faqs: [
+    { q: 'Apakah gedung perkantoran atau mal wajib memiliki Ahli K3 Lift sendiri?', a: 'Gedung tidak selalu wajib mempekerjakan Ahli K3 Spesialis Lift internal bila riksa uji berkala dilaksanakan oleh PJK3 riksa uji berizin dan perawatan dikerjakan vendor berteknisi berlisensi. Namun memiliki teknisi K3 internal terlatih sangat membantu pengawasan harian dan respons darurat.' },
+    { q: 'Apa perbedaan jalur Ahli K3 Spesialis dengan Teknisi K3 Elevator & Eskalator?', a: 'Teknisi berwenang memasang, merawat, menyetel, dan memperbaiki unit. Ahli K3 Spesialis berwenang melakukan pengawasan teknis serta pemeriksaan dan pengujian (riksa uji) sesuai SKP Kemnaker RI.' },
+    { q: 'Seberapa sering lift dan eskalator harus diriksa uji?', a: 'Permenaker 6/2017 mewajibkan pemeriksaan dan pengujian pertama (sebelum dipakai), berkala (paling lambat 1 tahun sekali), khusus (setelah kecelakaan atau modifikasi), serta ulang. Detail teknis dikonfirmasi saat koordinasi riksa uji.' },
+    { q: 'Apakah lift rumah sakit (bed elevator) dan dumbwaiter termasuk objek Permenaker 6/2017?', a: 'Ya, elevator penumpang, elevator barang, elevator rumah sakit, elevator kebakaran, eskalator, dan travelator diatur ketentuannya dalam Permenaker 6/2017.' },
+    { q: 'Berapa lama masa berlaku SKP Ahli K3 dan Lisensi K3 Teknisi?', a: 'SKP Ahli K3 berlaku 3 tahun, sedangkan Lisensi K3 Teknisi berlaku 5 tahun dan keduanya dapat diperpanjang sebelum masa berlaku habis sesuai ketentuan Kemnaker.' },
+    { q: 'Apakah materi membahas lift tanpa ruang mesin (MRL)?', a: 'Ya, perkembangan teknologi seperti Machine Room-Less (MRL) elevator, sistem rem ganda, dan mekanisme rescue daruratnya dibahas sesuai standar keselamatan terkini.' },
+    { q: 'Bisakah perusahaan vendor pemeliharaan lift mengajukan kelas in-house?', a: 'Bisa, terutama untuk membekali rombongan teknisi pemeliharaan atau engineer QA/QC di perusahaan kontraktor lift dan pengelola properti besar.' },
+    { q: 'Bagaimana mengecek keaslian sertifikat dan SKP Ahli K3 Lift?', a: 'Verifikasi dilakukan melalui kanal resmi Kementerian Ketenagakerjaan RI dengan mencocokkan nama, nomor registrasi, bidang spesialis, perusahaan penunjukan, dan masa berlakunya. Lihat halaman Cek Sertifikat K3.' },
+  ],
+  ctaHeading: 'Pastikan keamanan setiap perjalanan vertikal di gedung Anda',
+  cta: 'Sebutkan jalur pembinaan (Ahli K3 Spesialis atau Teknisi), jumlah peserta, dan latar belakang pendidikannya. Kami kirimkan jadwal dan persyaratan lengkap.',
+  related: [
+    { href: '/pelatihan-k3-listrik/', text: 'Pelatihan Teknisi & Ahli K3 Listrik' },
+    { href: '/pelatihan-ahli-k3-pesawat-angkat-angkut/', text: 'Pelatihan Ahli K3 Pesawat Angkat & Angkut' },
+    { href: '/pelatihan-ahli-k3-pesawat-uap-bejana-tekan/', text: 'Pelatihan Ahli K3 PUBT' },
+    { href: '/jasa-riksa-uji-k3/', text: 'Jasa Riksa Uji Lift & Eskalator' },
+    { href: '/fire-risk-assessment/', text: 'Fire Risk Assessment Gedung' },
+    { href: '/cek-sertifikat-k3/', text: 'Cara Cek Sertifikat K3' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal Pelatihan K3 2027' },
+    { href: '/pelatihan/', text: 'Katalog Pelatihan K3' },
+  ],
+  sources: [
+    { text: 'Peraturan Menteri Ketenagakerjaan Nomor 6 Tahun 2017 tentang Keselamatan dan Kesehatan Kerja Elevator dan Eskalator' },
+    { text: 'Peraturan Menteri Tenaga Kerja Nomor PER.02/MEN/1992 tentang Penunjukan Ahli K3' },
+    { text: 'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja' },
+  ],
+};
+---
+<ServiceLayout page={page} />

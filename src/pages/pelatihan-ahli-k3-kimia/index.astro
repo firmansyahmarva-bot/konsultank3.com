@@ -1,0 +1,163 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'course',
+  title: 'Pelatihan Ahli K3 Kimia Kemnaker RI | Konsultan K3',
+  description: 'Pelatihan Ahli K3 Kimia dan Petugas K3 Kimia sesuai Kepmenaker 187/1999 untuk industri kimia, petrokimia, farmasi, dan manufaktur. Kelas publik dan in-house.',
+  canonical: '/pelatihan-ahli-k3-kimia/',
+  label: 'Ahli K3 Kimia',
+  parent: { href: '/pelatihan/', label: 'Pelatihan' },
+  eyebrow: 'Sertifikasi Kemnaker RI / Bahan Kimia Berbahaya',
+  h1: 'Pelatihan Ahli K3 Kimia dan Petugas K3 Kimia Sertifikasi Kemnaker RI',
+  intro: 'Perusahaan yang menggunakan, menyimpan, atau mengolah bahan kimia berbahaya dalam jumlah tertentu wajib memiliki personel K3 kimia yang kompeten. Program ini membekali peserta untuk mengidentifikasi bahaya bahan kimia, mengelola lembar data keselamatan, mengendalikan paparan, dan menyiapkan tanggap darurat sesuai Kepmenaker 187/1999.',
+  image: '/assets/images/pelatihan-ahli-k3-kimia-cilegon-hero.jpg',
+  imageAlt: 'Ilustrasi peserta pelatihan K3 kimia di area penyimpanan bahan kimia',
+  highlights: ['Kepmenaker 187/1999', 'Ahli dan Petugas K3 Kimia', 'Publik atau in-house'],
+  primaryCta: 'Tanya Jadwal Ahli K3 Kimia',
+  presetMessage: 'Halo Kak, saya mau tanya jadwal dan persyaratan pelatihan Ahli K3 Kimia Kemnaker.',
+  brief: 'Sebutkan jumlah peserta, latar pendidikan, jenis bahan kimia di tempat kerja, dan kota. Kami bantu menentukan jenjang yang tepat, Ahli atau Petugas K3 Kimia.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'apa', nav: 'Apa itu',
+      heading: 'Apa itu Ahli K3 Kimia dan mengapa perusahaan membutuhkannya',
+      paragraphs: [
+        'Ahli K3 Kimia adalah tenaga teknis berkeahlian khusus dari luar instansi ketenagakerjaan yang ditunjuk oleh Menteri Ketenagakerjaan untuk mengawasi ditaatinya ketentuan K3 terkait pengendalian bahan kimia berbahaya di tempat kerja. Dasarnya adalah Kepmenaker Nomor KEP.187/MEN/1999 tentang Pengendalian Bahan Kimia Berbahaya di Tempat Kerja.',
+        'Regulasi tersebut mengklasifikasikan perusahaan berdasarkan potensi bahaya, yaitu besar dan menengah, menurut jenis dan jumlah bahan kimia yang digunakan, disimpan, atau diolah. Perusahaan dengan potensi bahaya besar diwajibkan memiliki Ahli K3 Kimia, sedangkan perusahaan dengan potensi bahaya menengah diwajibkan memiliki Petugas K3 Kimia. Kewajiban lain mencakup penyediaan lembar data keselamatan bahan (LDKB atau SDS), label, daftar nama bahan kimia, serta dokumen pengendalian.',
+        'Bagi industri petrokimia di Cilegon, kawasan kimia di Gresik, pabrik farmasi, cat, tekstil, dan pengolahan logam, keberadaan personel K3 kimia yang kompeten adalah bukti utama kepatuhan dan fondasi pencegahan kebakaran, ledakan, serta keracunan.',
+      ],
+    },
+    {
+      id: 'jenjang', nav: 'Jenjang',
+      heading: 'Jenjang / Jenis Pelatihan K3 Kimia',
+      table: {
+        headers: ['Jenjang', 'Untuk perusahaan', 'Peran utama'],
+        rows: [
+          ['Petugas K3 Kimia', 'Potensi bahaya menengah', 'Melaksanakan pengendalian bahan kimia sehari-hari, memelihara SDS dan label, inspeksi penyimpanan'],
+          ['Ahli K3 Kimia', 'Potensi bahaya besar', 'Mengawasi penerapan pengendalian, menyusun dokumen pengendalian, memberi saran kepada pengurus, melaporkan kepada instansi'],
+        ],
+      },
+      paragraphs: [
+        'Penentuan potensi bahaya perusahaan dilakukan dengan membandingkan jenis dan kuantitas bahan kimia terhadap nilai ambang kuantitas dalam lampiran Kepmenaker 187/1999. Bila ragu, tim kami dapat membantu memetakan inventaris bahan kimia sebelum memilih jenjang.',
+      ],
+    },
+    {
+      id: 'hukum', nav: 'Dasar hukum',
+      heading: 'Dasar Hukum Pelatihan Ahli K3 Kimia',
+      list: [
+        'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja.',
+        'Keputusan Menteri Tenaga Kerja Nomor KEP.187/MEN/1999 tentang Pengendalian Bahan Kimia Berbahaya di Tempat Kerja.',
+        'Peraturan Menteri Ketenagakerjaan Nomor 5 Tahun 2018 tentang K3 Lingkungan Kerja, termasuk nilai ambang batas faktor kimia.',
+        'Ketentuan tentang Sistem Harmonisasi Global (GHS) untuk klasifikasi dan pelabelan bahan kimia.',
+        'Peraturan pelaksana tentang pembinaan dan penunjukan Ahli K3 yang berlaku.',
+      ],
+      paragraphs: [
+        'Pembinaan dilaksanakan bersama PJK3 mitra berlisensi Kemnaker RI. Sertifikat dan surat keputusan penunjukan diterbitkan oleh Kementerian Ketenagakerjaan setelah peserta dinyatakan lulus evaluasi.',
+      ],
+    },
+    {
+      id: 'silabus', nav: 'Silabus',
+      heading: 'Silabus Pembelajaran Ahli K3 Kimia',
+      paragraphs: [
+        'Materi mengikuti kurikulum resmi yang berlaku. Secara umum, materi mencakup kelompok berikut.',
+      ],
+      table: {
+        headers: ['Kelompok materi', 'Cakupan'],
+        rows: [
+          ['Kebijakan dan regulasi', 'UU 1/1970, Kepmenaker 187/1999, peraturan lingkungan kerja, dan regulasi terkait B3'],
+          ['Sifat dan bahaya bahan kimia', 'Mudah terbakar, mudah meledak, reaktif, oksidator, beracun, korosif'],
+          ['Klasifikasi dan komunikasi bahaya', 'GHS, label, simbol, dan lembar data keselamatan'],
+          ['Toksikologi industri', 'Jalur masuk ke tubuh, efek akut dan kronis, nilai ambang batas'],
+          ['Pengendalian', 'Penyimpanan, kompatibilitas bahan, ventilasi, sistem tertutup, APD'],
+          ['Identifikasi dan penilaian risiko', 'Penilaian paparan dan risiko proses kimia'],
+          ['Tanggap darurat', 'Kebakaran bahan kimia, tumpahan, kebocoran, dekontaminasi'],
+          ['Dokumen pengendalian', 'Daftar bahan kimia, dokumen pengendalian potensi bahaya besar atau menengah'],
+          ['Praktik dan studi kasus', 'Kunjungan, inspeksi, atau studi kasus fasilitas kimia'],
+        ],
+      },
+    },
+    {
+      id: 'alur', nav: 'Alur dan ujian',
+      heading: 'Alur Pelatihan dan Ujian',
+      list: [
+        'Pendaftaran dan verifikasi dokumen persyaratan peserta.',
+        'Pembinaan teori dan praktik sesuai kurikulum.',
+        'Evaluasi atau ujian oleh tim penguji sesuai ketentuan Kemnaker.',
+        'Penyusunan laporan atau tugas bila dipersyaratkan.',
+        'Pemrosesan sertifikat dan surat keputusan penunjukan oleh Kemnaker.',
+      ],
+      paragraphs: [
+        'Durasi pembinaan mengikuti kurikulum resmi yang berlaku dan diinformasikan saat pendaftaran. Waktu penerbitan dokumen bergantung pada proses di instansi penerbit.',
+      ],
+    },
+    {
+      id: 'syarat', nav: 'Persyaratan',
+      heading: 'Persyaratan Peserta',
+      list: [
+        'Pendidikan sesuai ketentuan jenjang; Ahli K3 Kimia umumnya mensyaratkan pendidikan tinggi, diutamakan bidang kimia, teknik kimia, farmasi, atau terkait.',
+        'Pengalaman kerja terkait sesuai ketentuan jenjang.',
+        'Surat penunjukan atau rekomendasi dari perusahaan.',
+        'Fotokopi ijazah, KTP, dan pas foto sesuai format yang diminta.',
+        'Surat keterangan sehat bila dipersyaratkan.',
+      ],
+      paragraphs: [
+        'Persyaratan detail dapat berubah mengikuti ketentuan terbaru. Konfirmasikan kelengkapan dokumen sebelum pendaftaran agar peserta tidak tertunda saat verifikasi.',
+      ],
+    },
+    {
+      id: 'lokasi', nav: 'Lokasi dan format',
+      heading: 'Kelas publik, in-house, dan pilihan kota',
+      paragraphs: [
+        'Untuk peserta dari klaster petrokimia Banten, tersedia halaman khusus kelas di Cilegon dan Serang. Perusahaan dengan banyak peserta dapat memilih in-house training agar studi kasus memakai bahan kimia dan proses di lokasi sendiri.',
+      ],
+      links: [
+        { href: '/pelatihan-ahli-k3-kimia-cilegon-serang/', text: 'Pelatihan Ahli K3 Kimia di Cilegon dan Serang' },
+        { href: '/in-house-training-k3-jakarta-surabaya-balikpapan/', text: 'In-house training K3 di lokasi perusahaan' },
+        { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal pelatihan K3 2027' },
+      ],
+    },
+    {
+      id: 'lanjutan', nav: 'Setelah pelatihan',
+      heading: 'Setelah menjadi Ahli K3 Kimia: tugas dan pelaporan',
+      paragraphs: [
+        'Ahli K3 Kimia yang ditunjuk berperan aktif menjaga pengendalian bahan kimia di perusahaan, termasuk memastikan SDS dan label mutakhir, mengawasi penyimpanan dan penanganan, mengevaluasi paparan, serta memberi saran kepada pengurus. Pelaporan berkala kepada instansi ketenagakerjaan dilakukan sesuai ketentuan.',
+        'Kompetensi ini sangat terkait dengan pengukuran lingkungan kerja untuk faktor kimia dan dengan rencana tanggap darurat tumpahan atau kebocoran bahan berbahaya.',
+      ],
+      links: [
+        { href: '/pengukuran-lingkungan-kerja/', text: 'Pengukuran faktor kimia di lingkungan kerja' },
+        { href: '/emergency-response-plan/', text: 'Emergency response plan untuk tumpahan B3' },
+        { href: '/pelatihan-spill-response-b3-oil-spill-drill/', text: 'Pelatihan spill response B3' },
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Pelatihan Ahli K3 Kimia',
+  faqs: [
+    { q: 'Apa beda Ahli K3 Kimia dan Petugas K3 Kimia?', a: 'Ahli K3 Kimia diwajibkan bagi perusahaan berpotensi bahaya besar dan memiliki kewenangan pengawasan yang lebih luas. Petugas K3 Kimia diwajibkan bagi perusahaan berpotensi bahaya menengah dan berfokus pada pelaksanaan pengendalian sehari-hari.' },
+    { q: 'Bagaimana mengetahui perusahaan kami berpotensi bahaya besar atau menengah?', a: 'Bandingkan jenis dan jumlah bahan kimia yang digunakan, disimpan, atau diolah dengan nilai ambang kuantitas dalam lampiran Kepmenaker 187/1999. Inventaris bahan kimia yang akurat adalah langkah pertama.' },
+    { q: 'Apakah lulusan non-kimia bisa ikut?', a: 'Persyaratan pendidikan mengikuti ketentuan jenjang yang berlaku. Konfirmasikan latar pendidikan peserta sebelum pendaftaran agar dapat dipastikan kelayakannya.' },
+    { q: 'Siapa yang menerbitkan sertifikat?', a: 'Sertifikat dan penunjukan Ahli K3 Kimia diterbitkan oleh Kementerian Ketenagakerjaan RI. Pembinaan diselenggarakan oleh PJK3 berlisensi.' },
+    { q: 'Apakah pelatihan bisa dilakukan in-house?', a: 'Bisa, dengan jumlah peserta yang memadai dan sesuai ketentuan penyelenggaraan pembinaan. Studi kasus dapat memakai bahan kimia dan proses di lokasi perusahaan.' },
+    { q: 'Apakah ada kewajiban pelaporan setelah ditunjuk?', a: 'Ya. Ahli K3 Kimia memiliki kewajiban pelaporan sesuai ketentuan kepada instansi ketenagakerjaan, di samping tugas pengawasan internal.' },
+    { q: 'Apakah kompetensi ini terkait dengan SMK3?', a: 'Sangat terkait. Pengelolaan bahan kimia berbahaya merupakan salah satu elemen audit SMK3, dan Ahli K3 Kimia membantu menyiapkan bukti pengendaliannya.' },
+    { q: 'Bagaimana mendapatkan jadwal kelas terbaru?', a: 'Hubungi kami melalui WhatsApp atau isi formulir permintaan penawaran. Jadwal batch dibuka per kota sesuai jumlah peminat dan jadwal evaluasi.' },
+  ],
+  ctaHeading: 'Penuhi kewajiban personel K3 kimia perusahaan Anda',
+  cta: 'Sebutkan jumlah peserta, latar pendidikan, dan kota. Kami bantu memastikan jenjang yang tepat, persyaratan dokumen, dan jadwal kelas terdekat.',
+  related: [
+    { href: '/pelatihan-ahli-k3-kimia-cilegon-serang/', text: 'Ahli K3 Kimia Cilegon dan Serang' },
+    { href: '/pelatihan-ahli-k3-umum/', text: 'Pelatihan Ahli K3 Umum' },
+    { href: '/pelatihan-higiene-industri-muda-himu-bnsp/', text: 'Pelatihan Higiene Industri' },
+    { href: '/pelatihan-k3-laboratorium-bnsp/', text: 'Pelatihan K3 Laboratorium' },
+    { href: '/pengukuran-lingkungan-kerja/', text: 'Pengukuran lingkungan kerja' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal pelatihan 2027' },
+    { href: '/pelatihan/', text: 'Katalog pelatihan' },
+  ],
+  sources: [
+    { text: 'Keputusan Menteri Tenaga Kerja Nomor KEP.187/MEN/1999 tentang Pengendalian Bahan Kimia Berbahaya di Tempat Kerja' },
+    { text: 'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja' },
+    { text: 'Peraturan Menteri Ketenagakerjaan Nomor 5 Tahun 2018 tentang K3 Lingkungan Kerja' },
+  ],
+};
+---
+<ServiceLayout page={page} />

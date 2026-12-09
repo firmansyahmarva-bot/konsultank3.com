@@ -1,0 +1,114 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'hub',
+  title: 'Pelatihan K3 per Kota di Indonesia | Konsultan K3',
+  description: 'Pelatihan dan sertifikasi K3 di kota Anda: Jabodetabek, Cikarang, Cilegon, Semarang, Surabaya, Batam, Medan, Balikpapan, Samarinda, dan Makassar.',
+  canonical: '/lokasi/',
+  label: 'Lokasi',
+  eyebrow: 'Jangkauan layanan seluruh Indonesia',
+  h1: 'Pelatihan dan Konsultasi K3 di Kota dan Kawasan Industri Indonesia',
+  intro: 'Kelas publik, in-house training, dan pekerjaan konsultasi kami menjangkau kawasan industri utama di Jawa, Sumatra, Kalimantan, dan Sulawesi. Pilih wilayah Anda untuk melihat program yang tersedia beserta informasi pelaksanaan lokal.',
+  highlights: ['Kelas publik & in-house', 'Kawasan industri utama', 'Koordinasi site terpencil'],
+  primaryCta: 'Tanya Program di Kota Saya',
+  presetMessage: 'Halo Kak, saya mau tanya program pelatihan K3 yang tersedia di kota kami.',
+  brief: 'Sebutkan kota atau kawasan industri, program yang dibutuhkan, dan jumlah peserta. Bila kelas publik belum dibuka di kota Anda, in-house training bisa menjadi pilihan.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'jabodetabek', nav: 'Jabodetabek & Banten',
+      heading: 'Jakarta, Tangerang, Bekasi, Cikarang, Karawang, dan Cilegon',
+      paragraphs: [
+        'Koridor industri terpadat di Indonesia, mulai dari kawasan manufaktur Cikarang dan Karawang hingga klaster kimia dan baja di Cilegon. Kebutuhan tertinggi meliputi K3 listrik, forklift, kebakaran, Ahli K3 Umum, dan pengelolaan lingkungan.',
+      ],
+      cards: [
+        { href: '/pelatihan-ahli-k3-kebakaran-jakarta/', tag: 'Jakarta', title: 'Ahli K3 Kebakaran Jakarta', desc: 'Kompetensi penanggulangan kebakaran gedung dan industri.' },
+        { href: '/pelatihan-k3-listrik-karawang-cikarang-bekasi/', tag: 'Karawang · Cikarang · Bekasi', title: 'K3 Listrik', desc: 'Teknisi dan Ahli K3 Listrik untuk kawasan industri.' },
+        { href: '/pelatihan-sio-forklift-bekasi/', tag: 'Bekasi', title: 'SIO Forklift Bekasi', desc: 'Lisensi operator forklift untuk gudang dan pabrik.' },
+        { href: '/pelatihan-pppu-tangerang-bekasi-jakarta/', tag: 'Tangerang · Bekasi · Jakarta', title: 'PPPU & POIPPU', desc: 'Pengendalian pencemaran udara.' },
+        { href: '/lpk-k3-tangerang/', tag: 'Tangerang', title: 'LPK K3 Tangerang', desc: 'Pusat pembinaan K3 kawasan Tangerang Raya.' },
+        { href: '/pelatihan-ahli-k3-kimia-cilegon-serang/', tag: 'Cilegon · Serang', title: 'Ahli K3 Kimia', desc: 'Pengendalian bahan kimia untuk klaster petrokimia.' },
+        { href: '/pelatihan-k3-ketinggian-palembang-jakarta/', tag: 'Jakarta · Palembang', title: 'K3 Bekerja di Ketinggian', desc: 'Kompetensi kerja di ketinggian dan akses tali.' },
+      ],
+    },
+    {
+      id: 'jawa', nav: 'Jawa Barat, Tengah & Timur',
+      heading: 'Bandung, Semarang, Yogyakarta, Surabaya, Gresik, Sidoarjo, dan Pasuruan',
+      paragraphs: [
+        'Jawa Tengah dan Jawa Timur menjadi tujuan relokasi pabrik padat karya serta lokasi industri berat dan pelabuhan. Program yang paling diminati meliputi Ahli K3 Umum, auditor SMK3, crane dan rigger, P3K, serta higiene industri.',
+      ],
+      cards: [
+        { href: '/pelatihan-ahli-k3-umum-semarang/', tag: 'Semarang', title: 'Ahli K3 Umum Semarang', desc: 'Kompetensi inti untuk P2K3 di Jawa Tengah.' },
+        { href: '/pelatihan-petugas-p3k-semarang-kendal-batang/', tag: 'Semarang · Kendal · Batang', title: 'Petugas P3K', desc: 'Petugas P3K untuk kawasan industri baru.' },
+        { href: '/pelatihan-k3-laboratorium-yogyakarta-semarang/', tag: 'Yogyakarta · Semarang', title: 'K3 Laboratorium', desc: 'Keselamatan laboratorium pendidikan dan industri.' },
+        { href: '/pelatihan-k3-rumah-sakit-bandung-jakarta/', tag: 'Bandung · Jakarta', title: 'K3 Rumah Sakit', desc: 'Program K3RS untuk fasilitas kesehatan.' },
+        { href: '/pelatihan-auditor-smk3-surabaya-sidoarjo-gresik/', tag: 'Surabaya · Sidoarjo · Gresik', title: 'Auditor SMK3', desc: 'Auditor SMK3 untuk Jawa Timur.' },
+        { href: '/pelatihan-operator-crane-rigger-gresik-surabaya/', tag: 'Gresik · Surabaya', title: 'Operator Crane & Rigger', desc: 'Pesawat angkat untuk pelabuhan dan smelter.' },
+        { href: '/pelatihan-popal-sidoarjo-surabaya-gresik/', tag: 'Sidoarjo · Surabaya · Gresik', title: 'POPAL', desc: 'Operator pengolahan air limbah.' },
+        { href: '/pelatihan-higiene-industri-pasuruan-sidoarjo/', tag: 'Pasuruan · Sidoarjo', title: 'Higiene Industri', desc: 'Pengukuran dan pengendalian lingkungan kerja.' },
+      ],
+    },
+    {
+      id: 'sumatra', nav: 'Sumatra & Kepri',
+      heading: 'Medan, Pekanbaru, Dumai, Palembang, dan Batam',
+      paragraphs: [
+        'Wilayah dengan konsentrasi industri kelapa sawit, migas, galangan kapal, dan manufaktur elektronik. Kebutuhan dominan meliputi operator boiler, ruang terbatas, respons tumpahan minyak, dan kerja di ketinggian.',
+      ],
+      cards: [
+        { href: '/pelatihan-operator-boiler-medan-pekanbaru/', tag: 'Medan · Pekanbaru', title: 'Operator Boiler', desc: 'Operator pesawat uap untuk pabrik kelapa sawit dan industri.' },
+        { href: '/pelatihan-oil-spill-response-pekanbaru-dumai/', tag: 'Pekanbaru · Dumai', title: 'Oil Spill Response', desc: 'Respons tumpahan minyak untuk kilang dan terminal.' },
+        { href: '/pelatihan-k3-ruang-terbatas-batam/', tag: 'Batam', title: 'K3 Ruang Terbatas Batam', desc: 'Untuk galangan kapal dan fasilitas offshore.' },
+      ],
+    },
+    {
+      id: 'kalimantan-sulawesi', nav: 'Kalimantan & Sulawesi',
+      heading: 'Balikpapan, Samarinda, Makassar, Kendari, dan Morowali',
+      paragraphs: [
+        'Pusat pertambangan batubara, migas, nikel, dan pembangunan infrastruktur, termasuk wilayah sekitar Ibu Kota Nusantara. Kebutuhan utama meliputi POP pertambangan, H2S, operator alat berat, dan Ahli K3 Konstruksi.',
+      ],
+      cards: [
+        { href: '/pelatihan-h2s-balikpapan/', tag: 'Balikpapan', title: 'Pelatihan H2S Balikpapan', desc: 'Keselamatan gas beracun untuk sektor migas.' },
+        { href: '/pelatihan-pop-pertambangan-samarinda/', tag: 'Samarinda', title: 'POP Pertambangan Samarinda', desc: 'Pengawas operasional untuk tambang Kalimantan Timur.' },
+        { href: '/pelatihan-ahli-k3-konstruksi-makassar-balikpapan/', tag: 'Makassar · Balikpapan', title: 'Ahli K3 Konstruksi', desc: 'Untuk proyek infrastruktur dan gedung.' },
+        { href: '/pelatihan-sio-alat-berat-kendari-morowali/', tag: 'Kendari · Morowali', title: 'SIO Alat Berat', desc: 'Operator alat berat untuk tambang dan smelter nikel.' },
+        { href: '/in-house-training-k3-jakarta-surabaya-balikpapan/', tag: 'Multi-kota', title: 'In-House Training', desc: 'Pelatihan di lokasi perusahaan Anda.' },
+      ],
+    },
+    {
+      id: 'kota-lain', nav: 'Kota lain',
+      heading: 'Kota Anda belum tercantum?',
+      paragraphs: [
+        'Daftar di atas adalah halaman kota yang sudah memiliki informasi pelaksanaan lokal. Untuk kota lain, program tetap dapat diselenggarakan melalui in-house training di lokasi perusahaan atau dengan mengirim peserta ke kelas publik terdekat. Kelas daring atau blended juga tersedia untuk beberapa skema, sepanjang ketentuan skema sertifikasi mengizinkannya.',
+        'Untuk in-house training, kami memperhitungkan jumlah peserta, ketersediaan ruang kelas dan area praktik, peralatan yang diperlukan untuk praktik, serta jadwal ujian atau asesmen. Rincian biaya perjalanan tim dicantumkan terpisah dalam penawaran.',
+      ],
+      table: {
+        headers: ['Pilihan', 'Cocok untuk', 'Catatan'],
+        rows: [
+          ['Kelas publik di kota terdekat', 'Peserta sedikit atau individu', 'Jadwal mengikuti batch yang dibuka'],
+          ['In-house di lokasi perusahaan', 'Peserta banyak dari satu perusahaan', 'Jadwal fleksibel, materi bisa memakai kasus dari lokasi Anda'],
+          ['Blended atau daring', 'Peserta tersebar di beberapa site', 'Hanya untuk skema yang mengizinkan; ujian mengikuti ketentuan'],
+        ],
+      },
+    },
+  ],
+  faqs: [
+    { q: 'Apakah kelas publik tersedia setiap bulan di semua kota?', a: 'Tidak selalu. Batch dibuka sesuai jumlah peminat dan jadwal ujian atau asesmen per kota. Konfirmasikan jadwal terbaru melalui WhatsApp atau halaman jadwal pelatihan.' },
+    { q: 'Berapa minimal peserta untuk in-house training?', a: 'Jumlah minimal bergantung pada program dan lokasi. In-house umumnya lebih ekonomis bila peserta dari satu perusahaan cukup banyak. Sampaikan perkiraan jumlah peserta untuk mendapatkan perbandingan biaya.' },
+    { q: 'Apakah sertifikat dari kelas di daerah sama dengan di Jakarta?', a: 'Ya. Sertifikat dan lisensi resmi diterbitkan oleh Kemnaker RI atau BNSP sesuai skema, tidak bergantung pada kota pelaksanaan.' },
+    { q: 'Bisakah tim konsultan datang ke site tambang atau proyek terpencil?', a: 'Bisa, dengan perencanaan akses, izin masuk site, induksi keselamatan, dan logistik yang disepakati sebelumnya.' },
+    { q: 'Apakah ada kantor perwakilan di kota saya?', a: 'Koordinasi layanan dilakukan terpusat melalui WhatsApp dan email, dengan pelaksanaan di lokasi pelatihan atau site klien. Hubungi kami untuk memastikan pengaturan pelaksanaan di kota Anda.' },
+  ],
+  ctaHeading: 'Butuh pelatihan di kota Anda?',
+  cta: 'Sebutkan kota, program, dan jumlah peserta. Kami informasikan jadwal kelas publik terdekat atau menyusun penawaran in-house.',
+  related: [
+    { href: '/pelatihan/', text: 'Katalog semua pelatihan' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal pelatihan K3 2027' },
+    { href: '/industri/', text: 'Solusi K3 per industri' },
+    { href: '/layanan/', text: 'Layanan konsultasi' },
+    { href: '/biaya-pelatihan-k3/', text: 'Komponen biaya pelatihan' },
+    { href: '/minta-penawaran/', text: 'Minta penawaran' },
+  ],
+};
+---
+<ServiceLayout page={page} />

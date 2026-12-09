@@ -1,0 +1,152 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'info',
+  title: 'Biaya Pelatihan & Sertifikasi K3 Kemnaker | Konsultan K3',
+  description: 'Panduan komponen biaya pelatihan & sertifikasi K3 Kemnaker RI dan BNSP: beda publik vs in-house, faktor penentu, cara membandingkan penawaran, dan alur PO.',
+  canonical: '/biaya-pelatihan-k3/',
+  label: 'Biaya Pelatihan K3',
+  eyebrow: 'Panduan Anggaran HRD, Procurement & Peserta',
+  h1: 'Panduan Biaya Pelatihan dan Sertifikasi K3 (Kemnaker RI & BNSP)',
+  intro: 'Biaya pelatihan K3 di Indonesia sangat bervariasi antar program, jenjang, kota, serta format kelas. Halaman ini menguraikan secara transparan komponen pembentuk biaya, cara menghitung efisiensi kelas publik vs in-house, hal yang wajib diperiksa procurement agar perbandingan antar vendor adil, serta tanda bahaya penawaran yang terlalu murah.',
+  image: '/assets/images/smk3-audit.jpg',
+  imageAlt: 'Ilustrasi tim pengadaan dan HRD meninjau rincian anggaran pelatihan K3',
+  highlights: ['Rincian komponen biaya transparan', 'Checklist perbandingan vendor', 'Alur penawaran & PO korporasi'],
+  primaryCta: 'Minta Rincian Biaya Program',
+  presetMessage: 'Halo Kak, saya mau minta rincian biaya pelatihan & sertifikasi K3 untuk program yang kami butuhkan.',
+  brief: 'Sebutkan nama program, skema (Kemnaker/BNSP), jumlah peserta, kota pelaksanaan, dan apakah butuh publik atau in-house. Kami kirimkan penawaran tertulis.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'komponen', nav: 'Komponen biaya',
+      heading: 'Apa Saja yang Membentuk Biaya Pelatihan dan Sertifikasi K3',
+      paragraphs: [
+        'Banyak peserta maupun tim pengadaan mengira biaya pelatihan K3 hanya membayar ruang kelas dan narasumber. Padahal pada program resmi berlisensi Kemnaker RI maupun BNSP, struktur biayanya terdiri dari beberapa pos yang berbeda tergantung skema, tingkat bahaya praktik, dan jenis dokumen resmi yang diterbitkan.',
+        'Kami tidak mencantumkan angka tarif pukul rata di halaman ini karena biaya aktual dipengaruhi oleh skema yang dipilih, jumlah peserta, kota pelaksanaan, kebutuhan alat praktik, dan kebijakan biaya resmi pada periode berjalan. Sebaliknya, setiap permintaan penawaran dijawab dengan rincian tertulis sesuai kebutuhan nyata Anda.',
+      ],
+      table: {
+        headers: ['Komponen Biaya', 'Penjelasan', 'Dampak ke Total Anggaran'],
+        rows: [
+          ['Pembinaan & Instruktur', 'Honorarium narasumber/praktisi sesuai kurikulum & jumlah hari efektif', 'Makin panjang durasi (mis. Ahli K3 Umum & spesialis), porsi ini makin besar'],
+          ['Evaluasi / Asesmen & Penerbitan Dokumen', 'Proses ujian penguji Kemnaker atau uji kompetensi asesor LSP BNSP serta penerbitan sertifikat/lisensi/SKP', 'Komponen wajib pada jalur sertifikasi resmi; pastikan sudah masuk dalam penawaran'],
+          ['Fasilitas Praktik & Peralatan', 'Sewa area praktik, alat pemadam api, SCBA, gas detector, harness ketinggian, atau unit forklift/crane/boiler', 'Program praktik berat (kebakaran, ketinggian, confined space, SIO alat) memiliki pos alat lebih tinggi'],
+          ['Ruang Kelas, Modul & Konsumsi', 'Venue pelatihan, modul cetak/digital, perlengkapan peserta, makan siang & rehat kopi (untuk kelas tatap muka)', 'Lebih rendah pada format daring/blended yang diizinkan skema'],
+          ['Mobilisasi & Akomodasi Tim (In-House)', 'Transportasi, penginapan instruktur/penguji, dan pengiriman alat praktik ke lokasi perusahaan luar kota', 'Umumnya dirinci terpisah pada penawaran in-house agar transparan'],
+        ],
+      },
+    },
+    {
+      id: 'kategori', nav: 'Faktor per kategori',
+      heading: 'Perbedaan Karakteristik Biaya Berdasarkan Kategori Program',
+      paragraphs: [
+        'Saat menyusun anggaran pelatihan tahunan 2027, HRD dapat mengelompokkan program K3 ke dalam empat klaster biaya berikut agar estimasi pos anggarannya lebih terstruktur.',
+      ],
+      table: {
+        headers: ['Kategori Program', 'Contoh Program', 'Faktor Penentu Utama'],
+        rows: [
+          ['Pembinaan Ahli K3 & Auditor (Durasi Panjang)', 'Ahli K3 Umum, Auditor SMK3, Ahli K3 Spesialis (PAA, PUBT, Listrik, Kimia, Kebakaran A, Lift)', 'Durasi belajar panjang, materi teknis mendalam, praktik/observasi lapangan, proses penunjukan SKP'],
+          ['Operator & Petugas Teknis Kemnaker', 'SIO Forklift, Crane & Rigger, Boiler, K3 Ketinggian, Ruang Terbatas, Kebakaran D–B, P3K', 'Kelas/kapasitas unit, kebutuhan peralatan praktik & keselamatan, uji praktik lapangan'],
+          ['Sertifikasi Kompetensi BNSP', 'POP Pertambangan, Ahli K3 Konstruksi, HIMU, H2S, K3RS, K3 Lab, PPPA/POPAL, PPPU/POIPPU', 'Biaya pembinaan + biaya uji kompetensi (TUK & asesor LSP berlisensi BNSP)'],
+          ['Pelatihan Teknis Korporat & Audit ISO', 'Internal/Lead Auditor ISO 45001, RCA/SCAT, Spill Response Drill, HIRADC, Safety Leadership', 'Jumlah hari, tingkat kustomisasi studi kasus, serta skema terakreditasi atau non-akreditasi'],
+        ],
+      },
+    },
+    {
+      id: 'publik-vs-inhouse', nav: 'Publik vs In-House',
+      heading: 'Kapan Kelas Publik Lebih Hemat dan Kapan In-House Lebih Efisien',
+      paragraphs: [
+        'Kesalahan umum dalam menghitung anggaran adalah hanya membandingkan biaya per orang pada brosur tanpa menghitung biaya tidak langsung seperti tiket pesawat, hotel, uang harian perjalanan dinas peserta, serta hilangnya jam kerja saat peserta meninggalkan pabrik.',
+      ],
+      table: {
+        headers: ['Pertimbangan', 'Pilih Kelas Publik', 'Pilih In-House Training'],
+        rows: [
+          ['Jumlah peserta', '1 sampai beberapa orang dalam satu periode', 'Rombongan peserta dari satu perusahaan/grup (umumnya mulai ±10–15 orang ke atas, tergantung program)'],
+          ['Biaya perjalanan & hotel', 'Ditanggung untuk setiap peserta yang dikirim ke kota kelas', 'Hanya mobilisasi instruktur/penguji; seluruh peserta tetap di lokasi kerja'],
+          ['Relevansi praktik', 'Studi kasus umum lintas industri', 'Bisa langsung memakai peralatan, prosedur, dan risiko nyata di lokasi Anda'],
+          ['Kontrol jadwal', 'Mengikuti tanggal gelombang yang dibuka penyelenggara', 'Bisa disesuaikan jadwal shift, shutdown, atau sebelum audit'],
+          ['Alat & ruang kelas', 'Disediakan penuh oleh penyelenggara', 'Perusahaan dapat memanfaatkan ruang meeting dan unit alat sendiri yang laik pakai'],
+        ],
+      },
+      links: [
+        { href: '/in-house-training-k3-jakarta-surabaya-balikpapan/', text: 'Pelajari skema In-House Training K3 perusahaan' },
+        { href: '/jadwal-pelatihan-k3-2027/', text: 'Lihat daftar program dan perencanaan jadwal 2027' },
+      ],
+    },
+    {
+      id: 'bandingkan', nav: 'Checklist procurement',
+      heading: 'Cara Membandingkan Penawaran Pelatihan K3 Secara Adil (Checklist Procurement)',
+      paragraphs: [
+        'Saat meminta penawaran dari beberapa penyelenggara, harga termurah belum tentu total biayanya paling rendah bila ada komponen penting yang dipisahkan di belakang. Minta setiap calon vendor menjawab delapan pertanyaan ini secara tertulis:',
+      ],
+      list: [
+        'Siapa badan penyelenggara resmi (PJK3 berlisensi Kemnaker RI atau LSP berlisensi BNSP) yang menyelenggarakan kelas dan memproses sertifikat?',
+        'Apakah harga sudah termasuk biaya evaluasi/uji kompetensi dan penerbitan sertifikat, Lisensi K3 (SIO), atau SKP — atau hanya biaya pelatihan tanpa sertifikasi resmi?',
+        'Apakah harga sudah mencakup PPN atau belum (exclude/include pajak), dan apakah tersedia faktur pajak resmi?',
+        'Apa format kelasnya: tatap muka penuh, blended, atau daring, dan bagaimana pelaksanaan sesi praktiknya?',
+        'Apakah peralatan praktik keselamatan (harness, SCBA, APAR, alat ukur, atau unit alat) sudah termasuk atau harus disiapkan perusahaan?',
+        'Apa saja yang termasuk untuk peserta (modul, konsumsi, sertifikat sementara/surat keterangan proses bila diperlukan)?',
+        'Bagaimana kebijakan bila peserta berhalangan hadir, mengganti nama peserta, atau perlu ujian ulang (re-asesmen)?',
+        'Berapa estimasi waktu penerbitan sertifikat dan lisensi setelah lulus, serta siapa penanggung jawab tindak lanjutnya?',
+      ],
+    },
+    {
+      id: 'red-flags', nav: 'Waspada tarif miring',
+      heading: 'Tanda Bahaya Penawaran Pelatihan K3 yang Terlalu Murah',
+      paragraphs: [
+        'Di lapangan masih ditemukan penawaran sertifikat K3 dengan harga jauh di bawah kewajaran atau janji "terima beres tanpa ikut kelas". Risiko memilih penawaran semacam ini sangat mahal: sertifikat ditolak saat verifikasi audit SMK3 atau CSMS, pekerja tidak memiliki keterampilan keselamatan nyata di lapangan, hingga potensi sanksi hukum atas dokumen tidak sah.',
+      ],
+      list: [
+        'Menjanjikan sertifikat atau SIO terbit instan tanpa mengikuti pembinaan dan ujian resmi.',
+        'Tidak mau menyebutkan nama PJK3 berlisensi Kemnaker RI atau LSP berlisensi BNSP yang menerbitkan skema.',
+        'Harga tampak murah di awal, tetapi di akhir muncul tagihan tambahan untuk biaya ujian, biaya cetak kartu, atau biaya pengiriman.',
+        'Tidak ada verifikasi syarat pendidikan dan pengalaman peserta sesuai regulasi (padahal syarat ini diperiksa saat penerbitan resmi).',
+        'Menawarkan skema non-resmi (hanya sertifikat kehadiran internal) saat perusahaan sebenarnya membutuhkan Lisensi K3 Kemnaker atau Sertifikat Kompetensi BNSP.',
+      ],
+      links: [
+        { href: '/cek-sertifikat-k3/', text: 'Baca panduan memverifikasi keaslian sertifikat dan PJK3 resmi' },
+      ],
+    },
+    {
+      id: 'alur-po', nav: 'Administrasi & PO',
+      heading: 'Alur Administrasi, Penawaran Tertulis, dan PO Perusahaan',
+      paragraphs: [
+        'Kami memahami tata kelola pengadaan perusahaan BUMN, swasta nasional, maupun multinasional. Seluruh transaksi korporat didukung dokumen administrasi yang rapi sejak tahap penawaran hingga pelaporan akhir.',
+      ],
+      table: {
+        headers: ['Tahap', 'Dokumen & Aktivitas'],
+        rows: [
+          ['1. Permintaan penawaran', 'HRD/HSE mengirimkan nama program, jumlah peserta, kota, dan target waktu'],
+          ['2. Penawaran tertulis', 'Rincian ruang lingkup, format kelas, persyaratan peserta, hal yang termasuk & di luar lingkup, serta syarat pembayaran'],
+          ['3. Konfirmasi & PO / SPK', 'Perusahaan menerbitkan Purchase Order (PO) atau surat konfirmasi keikutsertaan dan menyerahkan berkas peserta'],
+          ['4. Pelaksanaan & invoice', 'Pelaksanaan pelatihan/asesmen disertai daftar hadir, dokumentasi kegiatan, dan penagihan sesuai termin yang disepakati'],
+          ['5. Serah terima sertifikat', 'Penyerahan sertifikat dan Lisensi K3/BNSP setelah terbit dari instansi penerbit'],
+        ],
+      },
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Biaya Pelatihan K3',
+  faqs: [
+    { q: 'Mengapa harga pelatihan K3 tidak dicantumkan langsung dalam angka Rupiah?', a: 'Biaya dipengaruhi oleh skema (Kemnaker vs BNSP), jenjang kelas, format (publik, blended, atau in-house), kota pelaksanaan, jumlah peserta, serta kebutuhan peralatan praktik. Memberikan rincian tertulis sesuai kebutuhan Anda mencegah salah paham soal item yang termasuk dan tidak termasuk.' },
+    { q: 'Apakah ada potongan biaya bila perusahaan mengirim banyak peserta?', a: 'Untuk pengiriman beberapa peserta sekaligus di kelas publik maupun pelaksanaan in-house, struktur biaya per peserta umumnya lebih efisien dibanding pendaftaran satuan. Sampaikan jumlah peserta Anda untuk perbandingan tertulis.' },
+    { q: 'Apakah biaya perpanjangan SIO atau SKP berbeda dengan pembuatan baru?', a: 'Ya. Perpanjangan Lisensi K3/SIO dan perpanjangan SKP Ahli K3 yang masih dalam batas ketentuan memiliki prosedur dan komponen biaya tersendiri dibanding pembinaan baru dari awal. Konfirmasikan masa berlaku dokumen lama Anda terlebih dahulu.' },
+    { q: 'Apakah peserta individu (fresh graduate / pencari kerja) bisa ikut kelas publik?', a: 'Bisa pada program-program yang terbuka bagi individu sesuai persyaratan regulasi (misalnya Ahli K3 Umum, Hiperkes, atau skema BNSP tertentu). Tanyakan skema pembayaran dan syarat berkasnya via WhatsApp.' },
+    { q: 'Apakah biaya pelatihan sudah termasuk biaya penginapan peserta?', a: 'Pada kelas publik reguler, biaya umumnya mencakup pembinaan, modul, konsumsi selama jam kelas, dan sertifikasi, sedangkan penginapan serta transportasi peserta di luar paket (kecuali disebutkan khusus pada penawaran).' },
+    { q: 'Bagaimana bila peserta tidak lulus ujian pertama?', a: 'Ketentuan ujian ulang atau asesmen ulang mengikuti aturan masing-masing PJK3/LSP dan tercantum jelas pada penawaran sebelum pendaftaran dikonfirmasi.' },
+    { q: 'Apakah bisa menggabungkan anggaran konsultasi (mis. SMK3) dengan pelatihan dalam satu proposal?', a: 'Bisa. Banyak perusahaan menyatukan pendampingan sistem (SMK3/ISO 45001) dengan pembinaan personel (Ahli K3 Umum, Auditor, P3K, Kebakaran) dalam satu proposal bertahap yang dipisahkan per pos agar mudah dievaluasi.' },
+    { q: 'Berapa lama saya mendapatkan penawaran tertulis setelah menghubungi tim?', a: 'Sampaikan program, jumlah peserta, dan kota melalui formulir Minta Penawaran atau WhatsApp agar tim kami segera menyiapkan rincian resmi untuk proses persetujuan internal Anda.' },
+  ],
+  ctaHeading: 'Dapatkan rincian biaya tertulis yang siap dibandingkan procurement',
+  cta: 'Isi kebutuhan program, jumlah peserta, dan kota Anda. Kami siapkan penawaran jelas tanpa biaya tersembunyi untuk kelas publik maupun in-house.',
+  related: [
+    { href: '/minta-penawaran/', text: 'Form Permintaan Penawaran Tertulis' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal Pelatihan K3 2027' },
+    { href: '/in-house-training-k3-jakarta-surabaya-balikpapan/', text: 'Skema In-House Training K3' },
+    { href: '/cek-sertifikat-k3/', text: 'Cara Cek Keaslian Sertifikat K3' },
+    { href: '/pelatihan/', text: 'Katalog Pelatihan K3' },
+    { href: '/layanan/', text: 'Layanan Konsultasi K3' },
+    { href: '/faq/', text: 'FAQ Lengkap K3' },
+  ],
+};
+---
+<ServiceLayout page={page} />

@@ -1,0 +1,117 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'hub',
+  title: 'Layanan Konsultan K3, SMK3 & ISO 45001 | Konsultan K3',
+  description: 'Katalog layanan konsultan K3 untuk perusahaan: SMK3, ISO 45001, riksa uji, pengukuran lingkungan kerja, HAZOP, CSMS, SMKK, dan audit kepatuhan.',
+  canonical: '/layanan/',
+  label: 'Layanan',
+  eyebrow: 'Konsultasi, audit & kajian teknis K3',
+  h1: 'Layanan Konsultan K3 untuk Perusahaan di Seluruh Indonesia',
+  intro: 'Satu mitra untuk kebutuhan kepatuhan dan sistem keselamatan kerja perusahaan Anda: penerapan SMK3 dan ISO 45001, riksa uji peralatan, pengukuran lingkungan kerja, kajian risiko proses, hingga program kontraktor dan budaya keselamatan. Pilih layanan sesuai masalah yang sedang Anda hadapi.',
+  image: '/assets/images/smk3-audit.jpg',
+  imageAlt: 'Ilustrasi konsultan K3 meninjau dokumen audit sistem manajemen',
+  highlights: ['Bersama PJK3 mitra berlisensi Kemnaker RI', 'Deliverable siap diaudit', 'Melayani seluruh Indonesia'],
+  primaryCta: 'Diskusikan Kebutuhan Perusahaan',
+  presetMessage: 'Halo Kak, saya mau diskusi layanan konsultasi K3 untuk perusahaan kami.',
+  brief: 'Sebutkan industri, jumlah pekerja, lokasi, dan pemicu kebutuhan (audit, temuan, tender, atau insiden). Kami arahkan ke layanan dan tahapan yang paling tepat.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'sistem-manajemen', nav: 'Sistem manajemen',
+      heading: 'Sistem manajemen K3 dan sertifikasi',
+      paragraphs: [
+        'Untuk perusahaan yang wajib menerapkan SMK3 sesuai PP 50/2012, yang dituntut klien internasional memiliki ISO 45001, atau yang ingin mengintegrasikan beberapa standar menjadi satu sistem yang benar-benar dipakai di lapangan. Fokus kami adalah bukti penerapan, bukan tumpukan dokumen.',
+      ],
+      cards: [
+        { href: '/jasa-konsultan-smk3/', tag: 'PP 50/2012', title: 'Jasa Konsultan SMK3', desc: 'Pendampingan penerapan hingga audit eksternal tingkat awal, transisi, dan lanjutan.' },
+        { href: '/konsultan-iso-45001/', tag: 'ISO 45001:2018', title: 'Konsultan ISO 45001', desc: 'Gap analysis, dokumentasi, audit internal, dan kesiapan audit badan sertifikasi.' },
+        { href: '/konsultan-iso-14001-iso-9001/', tag: 'ISO 14001 / 9001', title: 'Konsultan ISO 14001 & ISO 9001', desc: 'Sistem manajemen lingkungan dan mutu yang terintegrasi dengan K3.' },
+        { href: '/konsultasi-integrated-management-system/', tag: 'IMS', title: 'Integrated Management System', desc: 'Satu kerangka untuk SMK3, ISO 45001, 14001, dan 9001.' },
+        { href: '/panduan-penerapan-smk3/', tag: 'Panduan', title: 'Panduan Penerapan SMK3', desc: 'Referensi lengkap 166 kriteria dan tahapan penerapan.' },
+        { href: '/pendampingan-smkp-minerba/', tag: 'Minerba', title: 'Pendampingan SMKP Minerba', desc: 'Sistem manajemen keselamatan pertambangan untuk pemegang izin dan kontraktor.' },
+      ],
+    },
+    {
+      id: 'kepatuhan', nav: 'Kepatuhan regulasi',
+      heading: 'Kepatuhan regulasi, perizinan, dan kelembagaan K3',
+      paragraphs: [
+        'Temuan pengawas ketenagakerjaan atau auditor klien sering berawal dari hal administratif: P2K3 belum disahkan, alat belum diriksa uji, operator belum memiliki SIO, atau pengukuran lingkungan kerja belum dilakukan. Layanan berikut menutup celah tersebut secara terukur.',
+      ],
+      cards: [
+        { href: '/audit-kepatuhan-regulasi-k3/', tag: 'Legal register', title: 'Audit Kepatuhan Regulasi K3', desc: 'Pemetaan kewajiban hukum dan status pemenuhannya per lokasi.' },
+        { href: '/jasa-riksa-uji-k3/', tag: 'PJK3 riksa uji', title: 'Jasa Riksa Uji K3', desc: 'Pesawat angkat angkut, PUBT, listrik, penyalur petir, lift, dan proteksi kebakaran.' },
+        { href: '/pengukuran-lingkungan-kerja/', tag: 'Permenaker 5/2018', title: 'Pengukuran Lingkungan Kerja', desc: 'Kebisingan, iklim kerja, pencahayaan, debu, dan bahan kimia.' },
+        { href: '/jasa-pengesahan-p2k3-lisensi-p3k/', tag: 'Disnaker', title: 'Pengesahan P2K3 & Lisensi P3K', desc: 'Pengurusan kelembagaan K3 dan petugas P3K tempat kerja.' },
+        { href: '/smkk-konstruksi/', tag: 'Permen PUPR 10/2021', title: 'SMKK Konstruksi', desc: 'RKK, RMPK, dan sistem keselamatan konstruksi untuk tender dan proyek.' },
+        { href: '/contractor-safety-management-system-csms/', tag: 'Vendor', title: 'CSMS Kontraktor', desc: 'Prakualifikasi, seleksi, dan pengawasan keselamatan kontraktor.' },
+      ],
+    },
+    {
+      id: 'kajian-risiko', nav: 'Kajian risiko',
+      heading: 'Kajian risiko dan engineering keselamatan',
+      paragraphs: [
+        'Untuk keputusan desain, modifikasi fasilitas, dan pengendalian pekerjaan berisiko tinggi. Setiap kajian menghasilkan rekomendasi dengan pemilik tindakan, tenggat, dan bukti penutupan.',
+      ],
+      cards: [
+        { href: '/penyusunan-hiradc-jsa/', tag: 'Risk register', title: 'Penyusunan HIRADC & JSA', desc: 'Identifikasi bahaya, penilaian risiko, dan pengendalian per aktivitas.' },
+        { href: '/jasa-konsultasi-hazop/', tag: 'IEC 61882', title: 'Studi HAZOP / HAZID', desc: 'Fasilitasi workshop dan action register keselamatan proses.' },
+        { href: '/fire-risk-assessment/', tag: 'Kebakaran', title: 'Fire Risk Assessment', desc: 'Kajian risiko dan kecukupan proteksi kebakaran.' },
+        { href: '/emergency-response-plan/', tag: 'Tanggap darurat', title: 'Emergency Response Plan', desc: 'Prosedur, struktur tim, dan simulasi keadaan darurat.' },
+        { href: '/management-of-change-k3/', tag: 'MOC', title: 'Management of Change', desc: 'Kendali perubahan proses, peralatan, dan organisasi.' },
+        { href: '/penilaian-risiko-ergonomi/', tag: 'Ergonomi', title: 'Penilaian Risiko Ergonomi', desc: 'Asesmen stasiun kerja dan beban manual handling.' },
+      ],
+    },
+    {
+      id: 'budaya', nav: 'Budaya & kepemimpinan',
+      heading: 'Budaya keselamatan dan kepemimpinan',
+      paragraphs: [
+        'Sistem yang baik tetap gagal bila kepemimpinan dan perilaku tidak mendukung. Layanan berikut membantu direksi dan manajer lini menjadikan K3 bagian dari cara perusahaan bekerja.',
+      ],
+      cards: [
+        { href: '/safety-culture-assessment/', tag: 'Maturity', title: 'Safety Culture Assessment', desc: 'Pengukuran budaya keselamatan dan peta jalan perbaikan.' },
+        { href: '/executive-safety-leadership/', tag: 'Direksi', title: 'Executive Safety Leadership', desc: 'Workshop tata kelola K3 untuk pimpinan.' },
+        { href: '/program-pengendalian-kebisingan/', tag: 'Program', title: 'Program Pengendalian Kebisingan', desc: 'Pemetaan kebisingan dan program konservasi pendengaran.' },
+        { href: '/in-house-training-k3-jakarta-surabaya-balikpapan/', tag: 'Pelatihan', title: 'In-House Training K3', desc: 'Program pelatihan di lokasi perusahaan Anda.' },
+      ],
+    },
+    {
+      id: 'cara-kerja', nav: 'Cara kerja',
+      heading: 'Cara kami bekerja dengan tim HSE dan procurement',
+      paragraphs: [
+        'Setiap pekerjaan dimulai dari pertanyaan bisnis yang jelas: audit apa yang akan dihadapi, temuan apa yang harus ditutup, atau keputusan apa yang perlu diambil manajemen. Dari situ ruang lingkup, deliverable, dan kriteria penerimaan disusun sehingga penawaran dapat dibandingkan secara adil oleh tim pengadaan.',
+        'Pekerjaan yang membutuhkan lisensi khusus, seperti riksa uji atau pembinaan sertifikasi, diselenggarakan bersama PJK3 mitra berlisensi Kemnaker RI dan lembaga sertifikasi yang berwenang. Sertifikat, suket, dan lisensi resmi tetap diterbitkan oleh instansi yang berwenang.',
+      ],
+      table: {
+        headers: ['Tahap', 'Yang dilakukan', 'Hasil untuk perusahaan'],
+        rows: [
+          ['Diskusi awal', 'Memahami pemicu kebutuhan, lokasi, jumlah pekerja, dan target waktu.', 'Rekomendasi layanan dan prioritas.'],
+          ['Penawaran', 'Menyusun ruang lingkup, metode, jadwal, deliverable, dan asumsi.', 'Dokumen penawaran untuk persetujuan internal.'],
+          ['Pelaksanaan', 'Kunjungan lapangan, workshop, penyusunan dokumen, pengukuran, atau audit.', 'Laporan dan dokumen kerja sesuai kontrak.'],
+          ['Tindak lanjut', 'Verifikasi penutupan temuan dan pendampingan audit eksternal bila disepakati.', 'Bukti perbaikan yang siap diperiksa.'],
+        ],
+      },
+    },
+  ],
+  faqs: [
+    { q: 'Apakah layanan tersedia di luar Jawa?', a: 'Ya. Pekerjaan dapat dilakukan di kawasan industri, tambang, dan proyek di seluruh Indonesia. Biaya perjalanan dan akomodasi tim dihitung terpisah sesuai lokasi dan durasi kunjungan, dan dicantumkan transparan dalam penawaran.' },
+    { q: 'Bagaimana memilih antara SMK3 dan ISO 45001?', a: 'SMK3 adalah kewajiban hukum berdasarkan PP 50/2012 bagi perusahaan dengan kriteria tertentu, sedangkan ISO 45001 adalah standar internasional yang bersifat sukarela namun sering diminta klien atau induk perusahaan. Keduanya dapat diterapkan dalam satu sistem terintegrasi agar tidak terjadi duplikasi dokumen.' },
+    { q: 'Apakah bisa memulai dari gap analysis saja?', a: 'Bisa. Gap analysis adalah titik masuk yang baik untuk mengetahui posisi perusahaan terhadap persyaratan, memperkirakan upaya yang dibutuhkan, dan menyusun anggaran yang realistis sebelum memutuskan pendampingan penuh.' },
+    { q: 'Apa yang perlu disiapkan sebelum meminta penawaran?', a: 'Profil singkat perusahaan, lokasi dan jumlah pekerja, jenis kegiatan utama, standar atau regulasi yang ditargetkan, serta tenggat waktu, misalnya jadwal audit atau tender. Informasi ini cukup untuk penawaran awal yang kemudian dipertajam setelah diskusi.' },
+    { q: 'Apakah kerahasiaan dokumen perusahaan terjaga?', a: 'Dokumen sensitif seperti P&ID, laporan insiden, dan data karyawan dapat dibagikan setelah perjanjian kerahasiaan disepakati. Akses dibatasi pada personel yang terlibat dalam pekerjaan.' },
+    { q: 'Apakah tersedia layanan pelatihan sekaligus konsultasi?', a: 'Ya. Banyak perusahaan menggabungkan konsultasi sistem dengan pelatihan personel, misalnya penerapan SMK3 bersama pelatihan Ahli K3 Umum dan Auditor SMK3, agar kompetensi internal tumbuh seiring sistem diterapkan.' },
+  ],
+  ctaHeading: 'Belum yakin layanan mana yang Anda butuhkan?',
+  cta: 'Ceritakan situasinya, misalnya temuan audit, permintaan klien, atau rencana tender. Kami bantu memetakan prioritas dan menyusun penawaran bertahap yang sesuai anggaran.',
+  related: [
+    { href: '/pelatihan/', text: 'Katalog pelatihan & sertifikasi K3' },
+    { href: '/industri/', text: 'Solusi K3 per industri' },
+    { href: '/lokasi/', text: 'Layanan per kota dan wilayah' },
+    { href: '/minta-penawaran/', text: 'Form permintaan penawaran' },
+    { href: '/faq/', text: 'Pertanyaan umum' },
+    { href: '/cek-sertifikat-k3/', text: 'Cara cek keaslian sertifikat K3' },
+  ],
+};
+---
+<ServiceLayout page={page} />

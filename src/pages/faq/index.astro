@@ -1,0 +1,108 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'info',
+  title: 'FAQ Pelatihan dan Konsultasi K3 | Konsultan K3',
+  description: '24 tanya jawab lengkap seputar pelatihan K3, beda Kemnaker RI vs BNSP, syarat SIO dan SKP, perpanjangan lisensi, in-house training, serta konsultasi SMK3.',
+  canonical: '/faq/',
+  label: 'FAQ',
+  eyebrow: 'Pusat Jawaban K3 Indonesia',
+  h1: 'Pertanyaan yang Sering Diajukan (FAQ) Pelatihan, Sertifikasi & Konsultasi K3',
+  intro: 'Masih bingung membedakan sertifikat Kemnaker RI dan BNSP, syarat perpanjangan SIO/SKP, perbedaan SMK3 dengan ISO 45001, atau alur pengadaan in-house training? Kami merangkum 24 pertanyaan yang paling sering diajukan oleh HRD, HSE Manager, tim procurement, dan peserta individu di satu halaman.',
+  highlights: ['24 jawaban praktis & akurat', 'Kemnaker RI vs BNSP', 'Pelatihan, lisensi & konsultasi'],
+  primaryCta: 'Tanya Langsung via WhatsApp',
+  presetMessage: 'Halo Kak, saya ada pertanyaan soal pelatihan, sertifikasi, atau konsultasi K3 untuk perusahaan kami.',
+  brief: 'Tidak menemukan jawaban yang spesifik dengan kondisi perusahaan Anda? Kirimkan pertanyaan Anda langsung via WhatsApp atau formulir penawaran.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'topik-kemnaker-bnsp', nav: 'Kemnaker vs BNSP',
+      heading: 'Memilih Skema: Sertifikasi Kemnaker RI vs Sertifikasi BNSP',
+      paragraphs: [
+        'Salah satu pertanyaan terbanyak di dunia K3 Indonesia adalah kapan harus mengambil sertifikasi Kemnaker RI dan kapan mengambil BNSP. Secara ringkas, sertifikasi Kemnaker RI merujuk pada pemenuhan kewajiban norma hukum ketenagakerjaan (UU 1/1970 dan Permenaker) yang menghasilkan penunjukan (SKP) atau kewenangan operasional (Lisensi K3/SIO), sedangkan BNSP adalah pengakuan kompetensi profesi berbasis SKKNI melalui LSP terlisensi.',
+      ],
+      table: {
+        headers: ['Aspek', 'Sertifikasi Kemnaker RI', 'Sertifikasi Kompetensi BNSP'],
+        rows: [
+          ['Instansi penerbit', 'Kementerian Ketenagakerjaan RI (pembinaan via PJK3)', 'Badan Nasional Sertifikasi Profesi (asesmen via LSP berlisensi)'],
+          ['Fokus utama', 'Kepatuhan hukum ketenagakerjaan & kewenangan tugas/alat K3', 'Pengakuan kompetensi kerja profesi berbasis SKKNI'],
+          ['Contoh program utama', 'Ahli K3 Umum, Auditor SMK3, SIO Forklift/Crane/Boiler, K3 Listrik, Kebakaran, Ruang Terbatas, P3K, Kimia, Ketinggian, Ahli K3 Spesialis', 'POP Pertambangan, Ahli K3 Konstruksi, HIMU, H2S, K3RS, K3 Lab, PPPA/POPAL, PPPU/POIPPU'],
+          ['Masa berlaku dokumen', 'SKP Ahli K3 umumnya 3 tahun; Lisensi K3 (SIO/Teknisi/Petugas) umumnya 5 tahun', 'Sertifikat kompetensi umumnya 3 tahun'],
+        ],
+      },
+      links: [
+        { href: '/pelatihan/', text: 'Lihat seluruh katalog pelatihan Kemnaker & BNSP' },
+        { href: '/cek-sertifikat-k3/', text: 'Panduan cek keaslian sertifikat Kemnaker & BNSP' },
+      ],
+    },
+    {
+      id: 'topik-jadwal-biaya', nav: 'Jadwal, biaya & in-house',
+      heading: 'Pendaftaran, Jadwal 2027, Biaya, dan In-House Training',
+      paragraphs: [
+        'Baik peserta individu maupun perusahaan dapat mendaftar pada kelas publik yang dibuka secara berkala di berbagai kota. Untuk kebutuhan rombongan peserta dari satu lokasi atau grup perusahaan, in-house training memberikan fleksibilitas jadwal serta penyesuaian studi kasus terhadap risiko nyata di lapangan.',
+      ],
+      links: [
+        { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal & perencanaan pelatihan K3 2027' },
+        { href: '/biaya-pelatihan-k3/', text: 'Panduan komponen biaya & checklist perbandingan penawaran' },
+        { href: '/in-house-training-k3-jakarta-surabaya-balikpapan/', text: 'Layanan In-House Training K3 seluruh Indonesia' },
+        { href: '/lokasi/', text: 'Cakupan kota dan kawasan industri' },
+      ],
+    },
+    {
+      id: 'topik-konsultasi', nav: 'Konsultasi & riksa uji',
+      heading: 'Konsultasi SMK3, ISO 45001, SMKK, Riksa Uji, dan Lingkungan Kerja',
+      paragraphs: [
+        'Selain pembinaan personel, perusahaan sering menghadapi kebutuhan sistem manajemen, pemeriksaan kelayakan alat (riksa uji), pengukuran lingkungan kerja, hingga kajian risiko proses seperti HAZOP dan fire risk assessment. Seluruh layanan konsultasi kami dirancang dengan ruang lingkup, deliverable, dan jadwal yang jelas untuk proses pengadaan korporat.',
+      ],
+      links: [
+        { href: '/layanan/', text: 'Katalog lengkap layanan konsultasi K3' },
+        { href: '/jasa-konsultan-smk3/', text: 'Jasa Konsultan SMK3 PP 50/2012' },
+        { href: '/konsultan-iso-45001/', text: 'Konsultan ISO 45001:2018' },
+        { href: '/jasa-riksa-uji-k3/', text: 'Koordinasi Jasa Riksa Uji K3' },
+        { href: '/pengukuran-lingkungan-kerja/', text: 'Jasa Pengukuran Lingkungan Kerja Permenaker 5/2018' },
+      ],
+    },
+  ],
+  faqHeading: 'Daftar 24 Pertanyaan yang Sering Diajukan (Lengkap)',
+  faqs: [
+    { q: '1. Apa perbedaan utama sertifikasi K3 Kemnaker RI dan BNSP?', a: 'Sertifikasi Kemnaker RI bertujuan memenuhi kewajiban norma hukum ketenagakerjaan sesuai UU 1/1970 dan Permenaker, menghasilkan Sertifikat Pembinaan, SKP Ahli K3, atau Lisensi K3 (SIO/Petugas/Teknisi). Sertifikasi BNSP adalah pengakuan kompetensi kerja berbasis SKKNI yang diuji oleh LSP berlisensi BNSP. Banyak posisi di industri membutuhkan salah satu atau keduanya sesuai regulasi sektor dan permintaan pemilik proyek.' },
+    { q: '2. Mana yang harus diambil lebih dulu oleh pemula atau fresh graduate di bidang HSE?', a: 'Bagi lulusan D3/S1 yang ingin meniti karier HSE lintas sektor di Indonesia, Ahli K3 Umum Kemnaker RI adalah fondasi paling luas dicari perusahaan karena dibutuhkan untuk kelembagaan P2K3 dan sistem K3. Setelah itu, kompetensi dapat dipertajam sesuai sektor tujuan, misalnya POP untuk tambang, Ahli K3 Konstruksi untuk proyek, atau H2S/Ruang Terbatas untuk migas.' },
+    { q: '3. Apakah sertifikat BNSP bisa menggantikan SIO Forklift/Crane atau SKP Ahli K3 Umum?', a: 'Tidak. Untuk pekerjaan dan peran yang secara tegas diwajibkan memiliki Lisensi K3 (SIO) atau SKP Kemnaker oleh peraturan menteri ketenagakerjaan — seperti sekretaris P2K3, operator forklift/crane/boiler, dan teknisi K3 listrik — perusahaan tetap wajib memenuhi lisensi Kemnaker RI.' },
+    { q: '4. Siapa yang menerbitkan sertifikat dari pelatihan di KonsultanK3.com?', a: 'Kami tidak menerbitkan lisensi negara sendiri. Seluruh program sertifikasi diselenggarakan bersama PJK3 mitra berlisensi Kemnaker RI dan/atau LSP berlisensi BNSP, sehingga sertifikat, Lisensi K3 (SIO), dan SKP resmi diterbitkan oleh Kementerian Ketenagakerjaan RI atau BNSP sesuai skema masing-masing.' },
+    { q: '5. Apakah peserta individu (bukan utusan perusahaan) boleh mendaftar?', a: 'Boleh pada program yang terbuka bagi peserta umum, misalnya Ahli K3 Umum, Hiperkes Dokter/Paramedis, dan berbagai skema BNSP selama memenuhi syarat pendidikan dan berkas. Untuk pengajuan SKP Ahli K3 (penunjukan aktif), penerbitan SKP dilakukan setelah peserta bekerja dan diajukan oleh perusahaan.' },
+    { q: '6. Dokumen apa saja yang umumnya diminta saat mendaftar pelatihan Kemnaker?', a: 'Umumnya meliputi fotokopi KTP, ijazah pendidikan terakhir sesuai ketentuan jenjang, pas foto formal, surat keterangan sehat dari dokter (wajib untuk operator alat dan pekerjaan berisiko tinggi seperti ketinggian/ruang terbatas), serta surat rekomendasi atau surat pengalaman kerja dari perusahaan bila dipersyaratkan.' },
+    { q: '7. Apakah lulusan SMA/SMK bisa mengikuti pelatihan K3?', a: 'Bisa, tetapi disesuaikan dengan skema. Lulusan SLTP/SMA/SMK dapat mengikuti pelatihan operator dan petugas teknis seperti SIO Forklift, Crane, Rigger, Boiler, Petugas P3K, Petugas Peran Kebakaran, K3 Ketinggian, Ruang Terbatas, dan Teknisi Listrik/Lift sesuai syarat masing-masing Permenaker. Adapun jalur Ahli K3 Umum dan Ahli K3 Spesialis mensyaratkan minimal D3/S1.' },
+    { q: '8. Apakah pelatihan K3 bisa diikuti secara online?', a: 'Sebagian program menyediakan format blended (teori secara daring interaktif dan praktik/evaluasi sesuai ketentuan) sepanjang diizinkan kebijakan Kemnaker atau LSP pada periode berjalan. Program yang menuntut keterampilan fisik langsung seperti ketinggian, ruang terbatas, pemadaman api, dan operator alat berat tetap memerlukan sesi praktik lapangan.' },
+    { q: '9. Berapa lama sertifikat dan Lisensi K3 terbit setelah lulus ujian?', a: 'Waktu penerbitan bergantung pada antrean verifikasi dan penandatanganan resmi di Kementerian Ketenagakerjaan RI atau BNSP setelah seluruh berkas dan laporan evaluasi dinyatakan lengkap. Karena itu, perusahaan disarankan mendaftar jauh sebelum tanggal audit atau mobilisasi proyek.' },
+    { q: '10. Berapa lama masa berlaku SIO, SKP Ahli K3, dan sertifikat BNSP?', a: 'Umumnya Lisensi K3 Operator/Petugas/Teknisi (SIO) berlaku 5 tahun, SKP Ahli K3 (Umum & Spesialis) berlaku 3 tahun, dan Sertifikat Kompetensi BNSP berlaku 3 tahun. Periksa tanggal berlaku pada dokumen masing-masing dan ajukan perpanjangan minimal 3 bulan sebelumnya.' },
+    { q: '11. Bagaimana cara memperpanjang SIO atau SKP Ahli K3 yang hampir habis?', a: 'Siapkan dokumen lisensi/SKP lama, surat keterangan bekerja aktif, laporan kegiatan (khusus SKP Ahli K3), surat keterangan sehat, dan berkas identitas terbaru, lalu ajukan proses perpanjangan sebelum kedaluwarsa. Jika sudah kedaluwarsa melewati batas ketentuan, instansi dapat mewajibkan evaluasi atau pembinaan ulang.' },
+    { q: '12. Bagaimana jika Ahli K3 Umum atau Spesialis pindah perusahaan?', a: 'Sertifikat pembinaan tetap menjadi milik pribadi personel, tetapi SKP dan Kartu Kewenangan melekat pada perusahaan lama. Perusahaan baru harus mengajukan permohonan SKP baru / mutasi penunjukan ke Kemnaker RI dengan melampirkan surat keterangan kerja dan berkas pendukung.' },
+    { q: '13. Bagaimana cara mengecek apakah sertifikat K3 karyawan atau kontraktor asli?', a: 'Lakukan pemindaian QR code resmi ke domain pemerintah berakhiran .go.id (kemnaker.go.id untuk dokumen Kemnaker atau bnsp.go.id untuk sertifikat BNSP), cocokkan nomor registrasi, bidang/kelas, masa berlaku, dan pastikan nama PJK3/LSP penerbit terdaftar resmi. Lihat panduan rinci di halaman Cek Sertifikat K3.' },
+    { q: '14. Berapa jumlah minimal peserta untuk mengadakan in-house training?', a: 'Jumlah minimal bergantung pada jenis program, ketentuan penyelenggaraan, dan lokasi. Secara biaya, in-house biasanya mulai jauh lebih efisien daripada mengirim ke kelas publik ketika perusahaan memiliki sekitar 10–15 peserta atau lebih untuk satu topik. Hubungi kami untuk simulasi perbandingan.' },
+    { q: '15. Apakah in-house training melayani lokasi pabrik, tambang, atau proyek di luar Jawa?', a: 'Ya. Tim kami melayani pelaksanaan di kawasan industri, site pertambangan, migas, dan proyek di seluruh Indonesia (Jawa, Sumatra, Kalimantan, Sulawesi, hingga Indonesia Timur) dengan perencanaan logistik dan mobilisasi yang dicantumkan transparan dalam penawaran.' },
+    { q: '16. Bagaimana alur pembayaran dan administrasi untuk perusahaan (B2B)?', a: 'Perusahaan menerima penawaran tertulis yang merinci lingkup dan syarat pembayaran. Setelah PO atau SPK diterbitkan dan peserta dikonfirmasi, penagihan dilakukan melalui invoice resmi sesuai termin yang disepakati beserta kelengkapan administrasi perpajakan yang berlaku.' },
+    { q: '17. Mengapa biaya pelatihan tidak dicantumkan tetap di website?', a: 'Tarif dipengaruhi jenis skema, jenjang, kota, jumlah peserta, kebutuhan alat praktik, dan format kelas (publik vs in-house). Penawaran tertulis yang disesuaikan kebutuhan Anda mencegah kesalahpahaman dan membantu procurement membandingkan vendor secara adil.' },
+    { q: '18. Perusahaan seperti apa yang wajib menerapkan SMK3 PP 50/2012?', a: 'Berdasarkan PP Nomor 50 Tahun 2012, setiap perusahaan yang mempekerjakan paling sedikit 100 orang atau memiliki tingkat potensi bahaya tinggi wajib menerapkan SMK3 dan melakukan penilaian audit sesuai tingkat penilaiannya (64, 122, atau 166 kriteria).' },
+    { q: '19. Apa perbedaan SMK3 PP 50/2012 dengan ISO 45001:2018?', a: 'SMK3 adalah kewajiban hukum nasional Indonesia berdasarkan PP 50/2012 dengan audit oleh lembaga audit SMK3 yang ditunjuk. ISO 45001 adalah standar internasional sukarela yang banyak diminta klien global dan diaudit oleh badan sertifikasi terakreditasi. Keduanya sangat kompatibel dan bisa diterapkan dalam satu sistem terintegrasi (IMS).' },
+    { q: '20. Apakah konsultan yang mendampingi juga yang menerbitkan sertifikat audit SMK3 atau ISO?', a: 'Tidak. Demi independensi, sertifikat audit SMK3 diterbitkan melalui mekanisme lembaga audit SMK3 yang ditunjuk, sedangkan sertifikat ISO diterbitkan oleh badan sertifikasi terakreditasi. Konsultan berperan membangun sistem, melatih tim, melakukan audit internal, dan mendampingi hingga temuan audit eksternal tertutup.' },
+    { q: '21. Peralatan apa saja yang wajib dilakukan riksa uji K3 berkala?', a: 'Meliputi pesawat angkat dan pesawat angkut (forklift, crane, hoist, alat berat), pesawat uap (boiler), bejana tekan dan tangki timbun (air receiver, tangki LPG/kimia), instalasi listrik dan penyalur petir, elevator dan eskalator, pesawat tenaga dan produksi (genset, mesin produksi), serta instalasi proteksi kebakaran. Layanan riksa uji dikoordinasikan bersama PJK3 mitra berizin.' },
+    { q: '22. Kapan perusahaan wajib melakukan pengukuran lingkungan kerja?', a: 'Sesuai Permenaker 5/2018, tempat kerja wajib diukur dan dikendalikan faktor fisika (kebisingan, iklim kerja, pencahayaan, getaran), kimia (debu, gas, uap pelarut), biologi, ergonomi, dan psikologinya secara berkala serta setiap kali terjadi perubahan proses atau tata letak.' },
+    { q: '23. Apa perbedaan SMKK Konstruksi (Permen PUPR 10/2021) dengan SMK3?', a: 'SMKK khusus mengatur penyelenggaraan jasa konstruksi (keselamatan keteknikan, K3, publik, dan lingkungan) dengan dokumen wajib seperti RKK pada tahap tender dan pelaksanaan. SMK3 adalah sistem manajemen K3 perusahaan secara umum. Kontraktor besar biasanya menerapkan keduanya secara selaras.' },
+    { q: '24. Bagaimana cara tercepat memulai konsultasi atau meminta penawaran?', a: 'Isi formulir singkat di halaman Minta Penawaran atau kirim pesan WhatsApp berisi kebutuhan Anda (program/layanan, jumlah peserta atau lokasi, kota, dan target waktu). Tim kami akan membantu memetakan prioritas dan menyiapkan penawaran tertulis.' },
+  ],
+  ctaHeading: 'Masih ada pertanyaan spesifik tentang regulasi atau kebutuhan tim Anda?',
+  cta: 'Sampaikan situasi perusahaan Anda — mulai dari persiapan audit, daftar alat yang perlu riksa uji, hingga rencana pelatihan 2027. Kami bantu jawab dengan jelas dan tanpa kewajiban.',
+  related: [
+    { href: '/minta-penawaran/', text: 'Form Permintaan Penawaran' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal Pelatihan K3 2027' },
+    { href: '/biaya-pelatihan-k3/', text: 'Panduan Biaya Pelatihan K3' },
+    { href: '/cek-sertifikat-k3/', text: 'Cara Cek Keaslian Sertifikat K3' },
+    { href: '/layanan/', text: 'Semua Layanan Konsultasi K3' },
+    { href: '/pelatihan/', text: 'Katalog Pelatihan K3' },
+    { href: '/industri/', text: 'Solusi K3 per Industri' },
+    { href: '/lokasi/', text: 'Layanan per Kota' },
+  ],
+};
+---
+<ServiceLayout page={page} />

@@ -1,0 +1,143 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'hub',
+  title: 'Solusi K3 per Industri di Indonesia | Konsultan K3',
+  description: 'Program pelatihan dan konsultasi K3 per sektor: migas, pertambangan, konstruksi, manufaktur, kimia, rumah sakit, pembangkit listrik, logistik, dan gedung.',
+  canonical: '/industri/',
+  label: 'Industri',
+  eyebrow: 'Solusi K3 per sektor industri',
+  h1: 'Solusi Pelatihan dan Konsultasi K3 Sesuai Risiko Industri Anda',
+  intro: 'Setiap sektor punya bahaya dominan, regulasi khusus, dan tuntutan pemilik proyek yang berbeda. Halaman ini memetakan kewajiban kompetensi dan layanan K3 yang paling sering dibutuhkan per industri, sehingga tim HSE dan HRD bisa menyusun rencana tahunan tanpa melewatkan kewajiban penting.',
+  image: '/assets/images/hero-safety-officer.jpg',
+  imageAlt: 'Ilustrasi petugas K3 di lingkungan industri',
+  highlights: ['Pemetaan kewajiban per sektor', 'Pelatihan + konsultasi terpadu', 'Kemnaker RI & BNSP'],
+  primaryCta: 'Konsultasi Kebutuhan Sektor Anda',
+  presetMessage: 'Halo Kak, saya mau konsultasi kebutuhan pelatihan dan sistem K3 sesuai industri perusahaan kami.',
+  brief: 'Sebutkan sektor, jenis kegiatan utama, jumlah pekerja, dan lokasi. Kami bantu menyusun daftar prioritas kompetensi dan layanan untuk tahun anggaran 2027.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'migas', nav: 'Migas & petrokimia',
+      heading: 'Minyak dan gas, kilang, serta petrokimia',
+      paragraphs: [
+        'Bahaya utama berasal dari pelepasan hidrokarbon, gas beracun H2S, kebakaran dan ledakan, ruang terbatas pada tangki dan vessel, serta pekerjaan panas. Pemilik kontrak umumnya mensyaratkan CSMS, kajian keselamatan proses, dan personel bersertifikat sebelum mobilisasi.',
+      ],
+      cards: [
+        { href: '/pelatihan-petugas-gas-beracun-h2s-bnsp/', tag: 'Pelatihan', title: 'Petugas Gas Beracun H2S', desc: 'Kompetensi deteksi dan respons gas H2S.' },
+        { href: '/pelatihan-k3-ruang-terbatas/', tag: 'Pelatihan', title: 'K3 Ruang Terbatas', desc: 'Masuk tangki, vessel, dan saluran secara aman.' },
+        { href: '/pelatihan-spill-response-b3-oil-spill-drill/', tag: 'Pelatihan', title: 'Spill Response & Oil Spill Drill', desc: 'Respons tumpahan minyak dan B3.' },
+        { href: '/jasa-konsultasi-hazop/', tag: 'Konsultasi', title: 'Studi HAZOP / HAZID', desc: 'Kajian risiko proses untuk desain dan modifikasi.' },
+        { href: '/contractor-safety-management-system-csms/', tag: 'Konsultasi', title: 'CSMS Kontraktor', desc: 'Prakualifikasi dan pengawasan vendor.' },
+        { href: '/emergency-response-plan/', tag: 'Konsultasi', title: 'Emergency Response Plan', desc: 'Prosedur dan drill keadaan darurat.' },
+      ],
+    },
+    {
+      id: 'tambang', nav: 'Tambang & smelter',
+      heading: 'Pertambangan mineral, batubara, dan smelter',
+      paragraphs: [
+        'Kegiatan tambang berada di bawah rezim keselamatan pertambangan Minerba dengan SMKP, kewajiban pengawas operasional, dan pengoperasian alat berat dalam jumlah besar. Kawasan smelter seperti di Sulawesi menambah risiko panas, logam cair, dan bahan kimia proses.',
+      ],
+      cards: [
+        { href: '/pelatihan-pop-pertambangan-bnsp/', tag: 'Pelatihan', title: 'POP Pertambangan', desc: 'Pengawas operasional pertama sesuai skema BNSP.' },
+        { href: '/pelatihan-sio-alat-berat-kendari-morowali/', tag: 'Pelatihan', title: 'SIO Alat Berat Kendari & Morowali', desc: 'Operator alat berat untuk kawasan tambang dan smelter.' },
+        { href: '/pendampingan-smkp-minerba/', tag: 'Konsultasi', title: 'Pendampingan SMKP Minerba', desc: 'Penerapan sistem manajemen keselamatan pertambangan.' },
+        { href: '/penyusunan-dokumen-smkp-kontraktor-tambang/', tag: 'Konsultasi', title: 'Dokumen SMKP Kontraktor', desc: 'Dokumen SMKP untuk kontraktor IUJP.' },
+        { href: '/pengukuran-lingkungan-kerja/', tag: 'Konsultasi', title: 'Pengukuran Lingkungan Kerja', desc: 'Debu, kebisingan, dan iklim kerja di area operasi.' },
+      ],
+    },
+    {
+      id: 'konstruksi', nav: 'Konstruksi',
+      heading: 'Konstruksi gedung, infrastruktur, dan EPC',
+      paragraphs: [
+        'Proyek konstruksi wajib menerapkan SMKK berdasarkan Permen PUPR 10/2021, termasuk RKK pada dokumen tender. Bahaya terbesar adalah jatuh dari ketinggian, runtuhnya struktur, alat angkat, dan listrik sementara.',
+      ],
+      cards: [
+        { href: '/smkk-konstruksi/', tag: 'Konsultasi', title: 'SMKK Konstruksi', desc: 'RKK, RMPK, dan sistem keselamatan proyek.' },
+        { href: '/pelatihan-ahli-k3-konstruksi-muda-madya/', tag: 'Pelatihan', title: 'Ahli K3 Konstruksi', desc: 'Jenjang muda dan madya skema BNSP.' },
+        { href: '/pelatihan-k3-ketinggian-tkbt/', tag: 'Pelatihan', title: 'K3 Bekerja di Ketinggian', desc: 'TKPK, TKBT 1, TKBT 2 sesuai Permenaker 9/2016.' },
+        { href: '/pelatihan-operator-crane-rigger/', tag: 'Pelatihan', title: 'Operator Crane & Rigger', desc: 'SIO pesawat angkat dan juru ikat.' },
+      ],
+    },
+    {
+      id: 'manufaktur', nav: 'Manufaktur & kimia',
+      heading: 'Manufaktur, kawasan industri, dan pabrik kimia',
+      paragraphs: [
+        'Pabrik di kawasan seperti Cikarang, Karawang, Cilegon, dan Gresik umumnya diaudit pengawas ketenagakerjaan dan klien global sekaligus. Kewajiban yang sering menjadi temuan: Ahli K3 Umum, P2K3, riksa uji pesawat angkat dan boiler, SIO operator, serta pengukuran lingkungan kerja.',
+      ],
+      cards: [
+        { href: '/pelatihan-ahli-k3-umum/', tag: 'Pelatihan', title: 'Ahli K3 Umum', desc: 'Kompetensi inti untuk P2K3 dan sistem K3.' },
+        { href: '/pelatihan-ahli-k3-kimia/', tag: 'Pelatihan', title: 'Ahli K3 Kimia', desc: 'Pengendalian bahan kimia berbahaya Kepmenaker 187/1999.' },
+        { href: '/pelatihan-sio-operator-forklift/', tag: 'Pelatihan', title: 'SIO Operator Forklift', desc: 'Lisensi operator pesawat angkat angkut.' },
+        { href: '/pelatihan-operator-boiler/', tag: 'Pelatihan', title: 'Operator Boiler', desc: 'Operator pesawat uap kelas I dan II.' },
+        { href: '/jasa-riksa-uji-k3/', tag: 'Konsultasi', title: 'Riksa Uji K3', desc: 'Pemeriksaan dan pengujian alat serta instalasi.' },
+        { href: '/jasa-konsultan-smk3/', tag: 'Konsultasi', title: 'Konsultan SMK3', desc: 'Penerapan dan audit SMK3 PP 50/2012.' },
+      ],
+    },
+    {
+      id: 'kesehatan', nav: 'Rumah sakit & lab',
+      heading: 'Rumah sakit, fasilitas kesehatan, dan laboratorium',
+      paragraphs: [
+        'Fasilitas kesehatan menghadapi risiko biologis, bahan kimia, radiasi, ergonomi perawat, serta keselamatan kebakaran bagi pasien yang sulit dievakuasi. Akreditasi rumah sakit menuntut program K3RS yang terdokumentasi.',
+      ],
+      cards: [
+        { href: '/pelatihan-k3-rumah-sakit-faskes-bnsp/', tag: 'Pelatihan', title: 'K3 Rumah Sakit & Faskes', desc: 'Kompetensi K3RS skema BNSP.' },
+        { href: '/pelatihan-k3-laboratorium-bnsp/', tag: 'Pelatihan', title: 'K3 Laboratorium', desc: 'Biosafety dan keselamatan bahan kimia lab.' },
+        { href: '/pelatihan-dokter-paramedis-hiperkes/', tag: 'Pelatihan', title: 'Hiperkes Dokter & Paramedis', desc: 'Kompetensi pelayanan kesehatan kerja perusahaan.' },
+        { href: '/penyakit-akibat-kerja/', tag: 'Panduan', title: 'Penyakit Akibat Kerja', desc: 'Pencegahan dan pelaporan PAK.' },
+      ],
+    },
+    {
+      id: 'energi', nav: 'Energi & gedung',
+      heading: 'Pembangkit listrik, utilitas, gedung, dan logistik',
+      paragraphs: [
+        'Pembangkit dan utilitas menuntut kompetensi K3 listrik dan pesawat uap. Gedung komersial, hotel, dan mal perlu memastikan lift, eskalator, dan sistem proteksi kebakaran diperiksa berkala. Gudang dan pusat logistik paling sering bermasalah pada forklift, rak penyimpanan, dan lalu lintas internal.',
+      ],
+      cards: [
+        { href: '/pelatihan-k3-listrik/', tag: 'Pelatihan', title: 'Teknisi & Ahli K3 Listrik', desc: 'Kompetensi Permenaker 12/2015.' },
+        { href: '/pelatihan-ahli-k3-pesawat-uap-bejana-tekan/', tag: 'Pelatihan', title: 'Ahli K3 PUBT', desc: 'Pengawasan boiler dan bejana tekan.' },
+        { href: '/pelatihan-ahli-k3-lift-eskalator/', tag: 'Pelatihan', title: 'Ahli K3 Lift & Eskalator', desc: 'Pengawasan elevator dan eskalator gedung.' },
+        { href: '/pelatihan-k3-kebakaran/', tag: 'Pelatihan', title: 'K3 Penanggulangan Kebakaran', desc: 'Petugas peran kebakaran hingga ahli K3 kebakaran.' },
+        { href: '/fire-risk-assessment/', tag: 'Konsultasi', title: 'Fire Risk Assessment', desc: 'Kajian kecukupan proteksi kebakaran gedung.' },
+      ],
+    },
+    {
+      id: 'kewajiban-umum', nav: 'Kewajiban lintas sektor',
+      heading: 'Kewajiban K3 yang berlaku hampir di semua sektor',
+      paragraphs: [
+        'Terlepas dari sektornya, beberapa kewajiban hampir selalu muncul dalam pemeriksaan. Gunakan tabel ini sebagai daftar periksa awal sebelum menyusun anggaran pelatihan dan konsultasi.',
+      ],
+      table: {
+        headers: ['Kewajiban', 'Dasar umum', 'Tindak lanjut'],
+        rows: [
+          ['Pembentukan dan pengesahan P2K3', 'UU 1/1970 dan peraturan pelaksanaannya', 'Ahli K3 Umum sebagai sekretaris, pengesahan ke Disnaker'],
+          ['Penerapan SMK3', 'PP 50/2012', 'Penerapan sistem dan audit sesuai kriteria perusahaan'],
+          ['Petugas P3K dan kotak P3K', 'Permenaker 15/2008', 'Pelatihan dan lisensi petugas P3K'],
+          ['Penanggulangan kebakaran', 'Kepmenaker 186/1999', 'Unit penanggulangan kebakaran dan petugas terlatih'],
+          ['Pengukuran lingkungan kerja', 'Permenaker 5/2018', 'Pengukuran berkala dan pengendalian'],
+          ['Riksa uji alat dan instalasi', 'Peraturan teknis per jenis alat', 'Pemeriksaan dan pengujian berkala oleh pihak berwenang'],
+        ],
+      },
+    },
+  ],
+  faqs: [
+    { q: 'Industri saya tidak tercantum, apakah tetap bisa dibantu?', a: 'Bisa. Kewajiban K3 dasar berlaku lintas sektor, dan kebutuhan khusus dapat dipetakan dari jenis kegiatan, peralatan, dan bahan yang digunakan. Kirim gambaran proses kerja Anda untuk analisis awal.' },
+    { q: 'Bagaimana menentukan prioritas bila anggaran terbatas?', a: 'Mulailah dari kewajiban yang paling berisiko menimbulkan kecelakaan serius dan temuan hukum: operator alat berisiko tinggi, riksa uji alat angkat dan boiler, petugas kebakaran dan P3K, serta Ahli K3 Umum untuk P2K3. Setelah itu lanjutkan ke sistem manajemen dan kajian risiko.' },
+    { q: 'Apakah pelatihan bisa disesuaikan dengan proses kerja kami?', a: 'Program in-house dapat memakai studi kasus, prosedur, dan peralatan dari lokasi Anda, sepanjang kurikulum wajib skema sertifikasi tetap terpenuhi.' },
+    { q: 'Apakah kontraktor kami juga bisa ikut?', a: 'Ya. Banyak pemilik fasilitas menyertakan kontraktor utama dalam pelatihan atau program CSMS agar standar keselamatan di lapangan seragam.' },
+    { q: 'Apakah layanan tersedia untuk lokasi terpencil?', a: 'Pekerjaan di site tambang, proyek, atau fasilitas lepas pantai dapat direncanakan dengan memperhitungkan akses, izin masuk, dan mobilisasi tim.' },
+  ],
+  ctaHeading: 'Susun rencana K3 2027 sesuai sektor Anda',
+  cta: 'Kirim sektor, lokasi, dan jumlah pekerja. Kami bantu menyusun daftar kewajiban kompetensi dan layanan yang bisa langsung dimasukkan ke anggaran tahunan.',
+  related: [
+    { href: '/layanan/', text: 'Semua layanan konsultasi K3' },
+    { href: '/pelatihan/', text: 'Katalog pelatihan K3' },
+    { href: '/lokasi/', text: 'Layanan per kota' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal pelatihan 2027' },
+    { href: '/audit-kepatuhan-regulasi-k3/', text: 'Audit kepatuhan regulasi K3' },
+    { href: '/minta-penawaran/', text: 'Minta penawaran' },
+  ],
+};
+---
+<ServiceLayout page={page} />

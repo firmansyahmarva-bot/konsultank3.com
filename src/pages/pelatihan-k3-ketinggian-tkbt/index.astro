@@ -1,0 +1,159 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'course',
+  title: 'Pelatihan K3 Bekerja di Ketinggian TKPK TKBT',
+  description: 'Pelatihan K3 bekerja di ketinggian sesuai Permenaker 9/2016: TKPK, TKBT tingkat 1 dan 2, akses tali, praktik fall arrest dan rescue. Kelas publik dan in-house.',
+  canonical: '/pelatihan-k3-ketinggian-tkbt/',
+  label: 'K3 Bekerja di Ketinggian',
+  parent: { href: '/pelatihan/', label: 'Pelatihan' },
+  eyebrow: 'Sertifikasi Kemnaker RI / Permenaker 9 Tahun 2016',
+  h1: 'Pelatihan K3 Bekerja di Ketinggian: TKPK, TKBT 1, dan TKBT 2',
+  intro: 'Jatuh dari ketinggian adalah salah satu penyebab utama kecelakaan kerja fatal di konstruksi, gedung, telekomunikasi, dan industri. Permenaker 9/2016 mewajibkan tenaga kerja yang bekerja di ketinggian memiliki kompetensi sesuai jenis pekerjaannya. Program ini membekali peserta dengan teori, praktik sistem pencegahan dan penahan jatuh, serta teknik penyelamatan.',
+  image: '/assets/images/pelatihan-k3-ketinggian-palembang-hero.jpg',
+  imageAlt: 'Ilustrasi peserta pelatihan bekerja di ketinggian menggunakan full body harness',
+  highlights: ['Permenaker 9/2016', 'Praktik fall arrest dan rescue', 'TKPK hingga TKBT 2'],
+  primaryCta: 'Tanya Jadwal Kelas Ketinggian',
+  presetMessage: 'Halo Kak, saya mau tanya jadwal dan persyaratan pelatihan K3 bekerja di ketinggian (TKPK/TKBT).',
+  brief: 'Sebutkan jenis pekerjaan di ketinggian, jumlah peserta, pengalaman mereka, dan kota. Kami bantu memilih jenjang yang sesuai.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'apa', nav: 'Apa itu',
+      heading: 'Apa itu pelatihan K3 bekerja di ketinggian',
+      paragraphs: [
+        'Pelatihan K3 bekerja di ketinggian adalah pembinaan kompetensi bagi tenaga kerja yang melakukan pekerjaan dengan potensi jatuh, misalnya di atap, menara, perancah, tangki, struktur baja, fasad gedung, atau tepi galian. Dasar hukumnya adalah Permenaker Nomor 9 Tahun 2016 tentang Keselamatan dan Kesehatan Kerja dalam Pekerjaan pada Ketinggian.',
+        'Regulasi ini mewajibkan pengusaha merencanakan pekerjaan, memastikan prosedur kerja aman, menyediakan peralatan pelindung jatuh yang layak, menyiapkan rencana penyelamatan, dan mempekerjakan tenaga kerja yang memiliki kompetensi sesuai jenis pekerjaannya. Pelatihan ini menjadi bukti kompetensi tersebut.',
+      ],
+    },
+    {
+      id: 'jenjang', nav: 'Jenjang',
+      heading: 'Jenjang / Jenis Pelatihan Bekerja di Ketinggian',
+      paragraphs: [
+        'Permenaker 9/2016 membedakan kompetensi berdasarkan jenis akses dan tingkat tanggung jawab. Pemilihan jenjang mengikuti pekerjaan yang benar-benar dilakukan peserta.',
+      ],
+      table: {
+        headers: ['Jenjang', 'Gambaran pekerjaan', 'Fokus kompetensi'],
+        rows: [
+          ['Tenaga Kerja pada Ketinggian (TKPK)', 'Pekerjaan pada ketinggian dengan akses dan alat pelindung jatuh dasar', 'Penggunaan APD jatuh, inspeksi peralatan, prosedur kerja aman'],
+          ['Tenaga Kerja Bangunan Tinggi Tingkat 1 (TKBT 1)', 'Pekerjaan pada struktur bangunan tinggi dengan akses naik dan turun', 'Sistem penahan jatuh, perpindahan pada struktur, penyelamatan dasar'],
+          ['Tenaga Kerja Bangunan Tinggi Tingkat 2 (TKBT 2)', 'Memimpin atau mengawasi tim pada pekerjaan bangunan tinggi', 'Perencanaan, penilaian risiko, pemasangan angkur, rencana penyelamatan'],
+          ['Tenaga Kerja Akses Tali (bertingkat)', 'Pekerjaan dengan teknik akses tali, misalnya fasad dan inspeksi struktur', 'Teknik akses tali dan penyelamatan sesuai tingkat'],
+        ],
+      },
+    },
+    {
+      id: 'hukum', nav: 'Dasar hukum',
+      heading: 'Dasar Hukum Pelatihan Bekerja di Ketinggian',
+      list: [
+        'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja.',
+        'Peraturan Menteri Ketenagakerjaan Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian.',
+        'Peraturan Menteri Tenaga Kerja dan Transmigrasi Nomor 8 Tahun 2010 tentang Alat Pelindung Diri.',
+        'Permen PUPR Nomor 10 Tahun 2021 tentang SMKK untuk pekerjaan konstruksi.',
+      ],
+      paragraphs: [
+        'Pembinaan diselenggarakan bersama PJK3 mitra berlisensi Kemnaker RI. Sertifikat kompetensi dan kartu diterbitkan sesuai ketentuan Kementerian Ketenagakerjaan.',
+      ],
+    },
+    {
+      id: 'silabus', nav: 'Silabus',
+      heading: 'Silabus Pembelajaran',
+      paragraphs: [
+        'Porsi praktik pada pelatihan ini besar karena keterampilan memasang dan menggunakan peralatan tidak dapat dipelajari hanya dari kelas.',
+      ],
+      table: {
+        headers: ['Materi', 'Teori', 'Praktik'],
+        rows: [
+          ['Regulasi dan tanggung jawab', 'UU 1/1970 dan Permenaker 9/2016', 'Studi kasus kecelakaan jatuh'],
+          ['Identifikasi bahaya', 'Bahaya jatuh, benda jatuh, struktur, cuaca, listrik', 'Penilaian risiko lokasi'],
+          ['Hierarki pengendalian', 'Eliminasi, guardrail, platform, sistem penahan jatuh', 'Memilih sistem yang tepat'],
+          ['Peralatan pelindung jatuh', 'Full body harness, lanyard, shock absorber, self-retracting lifeline, angkur', 'Inspeksi dan pemakaian'],
+          ['Clearance jatuh dan suspension trauma', 'Perhitungan ruang bebas jatuh, bahaya tergantung lama', 'Simulasi'],
+          ['Teknik perpindahan', 'Tiga titik kontak, perpindahan dengan dua lanyard', 'Praktik pada struktur latihan'],
+          ['Penyelamatan', 'Rencana penyelamatan dan peralatan rescue', 'Simulasi evakuasi korban'],
+        ],
+      },
+    },
+    {
+      id: 'alur', nav: 'Alur dan ujian',
+      heading: 'Alur Pelatihan dan Ujian',
+      list: [
+        'Pendaftaran dan verifikasi dokumen serta kondisi kesehatan peserta.',
+        'Pembelajaran teori di kelas.',
+        'Praktik pada fasilitas latihan dengan pengawasan instruktur.',
+        'Ujian tertulis dan ujian praktik sesuai jenjang.',
+        'Pemrosesan sertifikat dan kartu kompetensi.',
+      ],
+      paragraphs: [
+        'Durasi mengikuti kurikulum jenjang yang dipilih. Jenjang yang lebih tinggi membutuhkan waktu dan praktik lebih banyak.',
+      ],
+    },
+    {
+      id: 'syarat', nav: 'Persyaratan',
+      heading: 'Persyaratan Peserta',
+      list: [
+        'Usia dan pendidikan sesuai ketentuan jenjang.',
+        'Sehat jasmani dan rohani, tidak takut ketinggian, dibuktikan dengan surat keterangan sehat dari dokter.',
+        'Untuk jenjang lanjutan, memiliki sertifikat jenjang sebelumnya dan pengalaman sesuai ketentuan.',
+        'Surat rekomendasi perusahaan.',
+        'Fotokopi KTP, ijazah, dan pas foto.',
+      ],
+      paragraphs: [
+        'Kondisi kesehatan sangat penting karena praktik melibatkan aktivitas fisik dan posisi tergantung. Peserta dengan kondisi medis tertentu sebaiknya berkonsultasi dengan dokter terlebih dahulu.',
+      ],
+    },
+    {
+      id: 'lokasi', nav: 'Lokasi',
+      heading: 'Pilihan kota dan in-house training',
+      paragraphs: [
+        'Untuk peserta di Sumatra Selatan dan Jabodetabek, tersedia halaman kelas di Palembang dan Jakarta. In-house training memungkinkan praktik pada struktur nyata di lokasi perusahaan, sepanjang angkur dan area praktik memenuhi syarat keselamatan.',
+      ],
+      links: [
+        { href: '/pelatihan-k3-ketinggian-palembang-jakarta/', text: 'Pelatihan K3 ketinggian di Palembang dan Jakarta' },
+        { href: '/in-house-training-k3-jakarta-surabaya-balikpapan/', text: 'In-house training K3' },
+        { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal pelatihan 2027' },
+      ],
+    },
+    {
+      id: 'program', nav: 'Program perusahaan',
+      heading: 'Pelatihan saja tidak cukup: program pekerjaan di ketinggian',
+      paragraphs: [
+        'Kecelakaan jatuh sering terjadi bukan karena pekerja tidak terlatih, tetapi karena tidak ada titik angkur yang layak, harness tidak diinspeksi, izin kerja diabaikan, atau tidak ada rencana penyelamatan. Perusahaan perlu melengkapi pelatihan dengan prosedur izin kerja di ketinggian, inspeksi peralatan berkala, dan rencana penyelamatan yang diuji.',
+      ],
+      links: [
+        { href: '/penyusunan-hiradc-jsa/', text: 'Penyusunan HIRADC dan JSA pekerjaan di ketinggian' },
+        { href: '/smkk-konstruksi/', text: 'SMKK konstruksi' },
+        { href: '/alat-pelindung-diri/', text: 'Standar pemilihan APD' },
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Pelatihan Bekerja di Ketinggian',
+  faqs: [
+    { q: 'Mulai ketinggian berapa pekerjaan dianggap bekerja di ketinggian?', a: 'Permenaker 9/2016 mendefinisikan pekerjaan pada ketinggian sebagai kegiatan atau aktivitas pekerjaan yang dilakukan oleh tenaga kerja pada tempat kerja di permukaan tanah atau perairan yang terdapat perbedaan ketinggian dan memiliki potensi jatuh. Fokusnya adalah potensi jatuh, bukan semata angka ketinggian.' },
+    { q: 'Jenjang mana yang cocok untuk pekerja proyek gedung?', a: 'Bergantung pada tugasnya. Pekerja yang bergerak pada struktur bangunan tinggi umumnya memerlukan TKBT 1, sedangkan pengawas atau pemimpin tim memerlukan TKBT 2. Konsultasikan uraian pekerjaannya untuk kepastian.' },
+    { q: 'Apakah peserta harus membawa harness sendiri?', a: 'Tidak wajib. Peralatan praktik umumnya disediakan penyelenggara. Untuk in-house, peserta dapat berlatih dengan peralatan perusahaan setelah dinyatakan layak pakai.' },
+    { q: 'Apakah sertifikat ini berlaku di semua perusahaan?', a: 'Sertifikat diterbitkan sesuai ketentuan Kemnaker dan berlaku nasional. Beberapa pemilik proyek dapat menambahkan persyaratan induksi atau pelatihan khusus lokasi.' },
+    { q: 'Apakah sertifikat perlu diperpanjang?', a: 'Masa berlaku dan ketentuan perpanjangan mengikuti regulasi yang berlaku untuk masing-masing jenjang. Simpan bukti sertifikat dan perhatikan tanggal kedaluwarsa agar tidak mengganggu mobilisasi proyek.' },
+    { q: 'Bagaimana dengan pekerja yang takut ketinggian?', a: 'Kondisi ini perlu diidentifikasi sebelum pelatihan. Pekerja dengan ketakutan berat tidak disarankan ditugaskan pada pekerjaan di ketinggian demi keselamatannya sendiri dan rekan kerja.' },
+    { q: 'Apakah tersedia pelatihan rescue khusus?', a: 'Materi penyelamatan menjadi bagian kurikulum. Untuk tim penyelamat khusus, pelatihan rescue lanjutan dapat dirancang sesuai skenario di lokasi perusahaan.' },
+    { q: 'Apakah in-house bisa dilakukan di site proyek?', a: 'Bisa, dengan syarat tersedia area praktik dan titik angkur yang aman serta memenuhi ketentuan penyelenggaraan. Tim akan menilai kelayakan lokasi sebelum pelaksanaan.' },
+  ],
+  ctaHeading: 'Lindungi pekerja Anda dari risiko jatuh',
+  cta: 'Sebutkan jenis pekerjaan, jumlah peserta, dan kota. Kami rekomendasikan jenjang yang tepat dan informasikan jadwal kelas atau opsi in-house.',
+  related: [
+    { href: '/pelatihan-k3-ketinggian-palembang-jakarta/', text: 'K3 ketinggian Palembang dan Jakarta' },
+    { href: '/pelatihan-ahli-k3-konstruksi-muda-madya/', text: 'Pelatihan Ahli K3 Konstruksi' },
+    { href: '/pelatihan-operator-crane-rigger/', text: 'Pelatihan operator crane dan rigger' },
+    { href: '/pelatihan-k3-ruang-terbatas/', text: 'Pelatihan K3 ruang terbatas' },
+    { href: '/smkk-konstruksi/', text: 'SMKK konstruksi' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal pelatihan 2027' },
+    { href: '/pelatihan/', text: 'Katalog pelatihan' },
+  ],
+  sources: [
+    { text: 'Peraturan Menteri Ketenagakerjaan Nomor 9 Tahun 2016 tentang Keselamatan dan Kesehatan Kerja dalam Pekerjaan pada Ketinggian' },
+    { text: 'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja' },
+  ],
+};
+---
+<ServiceLayout page={page} />

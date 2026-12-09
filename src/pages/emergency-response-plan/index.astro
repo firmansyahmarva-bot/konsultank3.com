@@ -1,0 +1,154 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'service',
+  title: 'Jasa Penyusunan Emergency Response Plan | Konsultan K3',
+  description: 'Penyusunan emergency response plan (ERP): skenario darurat, struktur ERT, prosedur evakuasi, kebakaran, tumpahan B3, dan simulasi drill.',
+  canonical: '/emergency-response-plan/',
+  label: 'Emergency Response Plan',
+  parent: { href: '/layanan/', label: 'Layanan' },
+  eyebrow: 'Kesiapsiagaan dan tanggap darurat',
+  h1: 'Jasa Penyusunan Emergency Response Plan dan Simulasi Tanggap Darurat',
+  intro: 'Saat kebakaran, ledakan, tumpahan bahan kimia, atau bencana alam terjadi, tidak ada waktu untuk membaca prosedur yang tebal. Kami membantu menyusun emergency response plan yang ringkas, jelas peran dan alurnya, didukung sumber daya yang memadai, lalu mengujinya melalui simulasi yang realistis.',
+  serviceType: 'Penyusunan emergency response plan dan fasilitasi drill',
+  image: '/assets/images/fire-safety-apar.jpg',
+  imageAlt: 'Ilustrasi petugas tanggap darurat menyiapkan alat pemadam api ringan',
+  highlights: ['Skenario berbasis risiko', 'Struktur ERT yang jelas', 'Drill dan evaluasi'],
+  primaryCta: 'Diskusikan Rencana Tanggap Darurat',
+  presetMessage: 'Halo Kak, kami mau diskusi penyusunan emergency response plan dan simulasi tanggap darurat untuk lokasi kami.',
+  brief: 'Siapkan denah lokasi, jumlah pekerja per shift, bahan berbahaya yang disimpan, sarana proteksi kebakaran yang ada, dan riwayat kejadian darurat.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'kewajiban', nav: 'Kewajiban',
+      heading: 'Mengapa perusahaan membutuhkan emergency response plan',
+      paragraphs: [
+        'UU 1/1970 mewajibkan syarat keselamatan kerja untuk mencegah, mengurangi, dan memadamkan kebakaran, memberi kesempatan atau jalan menyelamatkan diri, dan memberi pertolongan pada kecelakaan. Kepmenaker 186/1999 mengatur unit penanggulangan kebakaran di tempat kerja, dan Permenaker 15/2008 mengatur pertolongan pertama pada kecelakaan. Kesiapsiagaan dan tanggap darurat juga merupakan elemen penting dalam SMK3 dan klausul 8.2 ISO 45001.',
+        'Emergency response plan (ERP) menyatukan semua kewajiban tersebut menjadi satu rencana yang menjawab pertanyaan praktis: keadaan darurat apa yang mungkin terjadi, siapa melakukan apa, bagaimana memberi tanda bahaya, ke mana orang dievakuasi, dan bagaimana berkoordinasi dengan pemadam kebakaran, rumah sakit, serta instansi terkait.',
+      ],
+    },
+    {
+      id: 'skenario', nav: 'Skenario',
+      heading: 'Skenario darurat yang disusun berdasarkan risiko',
+      paragraphs: [
+        'Skenario diturunkan dari identifikasi bahaya dan kondisi lokasi, bukan disalin dari template. Pabrik kimia, gedung perkantoran, dan site tambang memiliki skenario yang sangat berbeda.',
+      ],
+      table: {
+        headers: ['Skenario', 'Contoh pemicu', 'Fokus respons'],
+        rows: [
+          ['Kebakaran dan ledakan', 'Korsleting listrik, kebocoran gas, pekerjaan panas', 'Deteksi dini, pemadaman awal, evakuasi, isolasi sumber'],
+          ['Tumpahan atau kebocoran B3', 'Kerusakan wadah, kegagalan pipa, kecelakaan pengangkutan', 'Isolasi area, APD, penahanan tumpahan, dekontaminasi'],
+          ['Gas beracun', 'Pelepasan H2S, amonia, atau klorin', 'Alarm, evakuasi melawan arah angin, alat bantu pernapasan'],
+          ['Kecelakaan kerja serius', 'Jatuh dari ketinggian, terjepit mesin, tersengat listrik', 'Pertolongan pertama, penyelamatan, rujukan medis'],
+          ['Penyelamatan khusus', 'Korban di ruang terbatas atau tergantung pada harness', 'Tim penyelamat terlatih dan peralatan rescue'],
+          ['Bencana alam', 'Gempa bumi, banjir, tsunami di wilayah pesisir', 'Titik kumpul aman, komunikasi, kelangsungan usaha'],
+        ],
+      },
+    },
+    {
+      id: 'struktur', nav: 'Struktur ERT',
+      heading: 'Struktur organisasi tanggap darurat',
+      paragraphs: [
+        'Setiap peran harus terisi di semua shift, termasuk malam dan akhir pekan. Nama personel, cadangan, dan nomor kontak diperbarui secara berkala.',
+      ],
+      table: {
+        headers: ['Peran', 'Tanggung jawab', 'Kompetensi terkait'],
+        rows: [
+          ['Komandan atau koordinator darurat', 'Mengambil keputusan, mengaktifkan rencana, koordinasi eksternal', 'Ahli K3 kebakaran atau koordinator unit penanggulangan kebakaran'],
+          ['Regu pemadam kebakaran', 'Pemadaman awal dan isolasi sumber', 'Pelatihan regu penanggulangan kebakaran'],
+          ['Petugas evakuasi', 'Memandu evakuasi dan menghitung personel di titik kumpul', 'Pelatihan petugas peran kebakaran'],
+          ['Petugas P3K', 'Pertolongan pertama dan persiapan rujukan', 'Pelatihan dan lisensi petugas P3K'],
+          ['Tim penyelamat khusus', 'Penyelamatan di ruang terbatas atau ketinggian', 'Pelatihan rescue sesuai skenario'],
+          ['Komunikasi dan keamanan', 'Kontrol akses, panggilan bantuan, komunikasi internal', 'Pelatihan prosedur komunikasi darurat'],
+        ],
+      },
+      links: [
+        { href: '/pelatihan-k3-kebakaran/', text: 'Pelatihan K3 penanggulangan kebakaran kelas A sampai D' },
+        { href: '/pelatihan-petugas-p3k-kemnaker-bnsp/', text: 'Pelatihan petugas P3K' },
+        { href: '/pelatihan-k3-ruang-terbatas/', text: 'Pelatihan K3 ruang terbatas' },
+      ],
+    },
+    {
+      id: 'isi', nav: 'Isi dokumen',
+      heading: 'Isi emergency response plan yang kami susun',
+      list: [
+        'Identifikasi skenario darurat dan penilaian kebutuhan sumber daya.',
+        'Struktur organisasi tanggap darurat, uraian tugas, dan jadwal personel per shift.',
+        'Sistem tanda bahaya dan alur pelaporan keadaan darurat.',
+        'Prosedur respons per skenario dalam format ringkas yang mudah dipakai.',
+        'Peta evakuasi, jalur keluar, dan titik kumpul.',
+        'Daftar kontak darurat internal dan eksternal.',
+        'Inventaris dan jadwal pemeriksaan peralatan darurat.',
+        'Program pelatihan dan simulasi tahunan.',
+        'Prosedur pemulihan dan investigasi setelah kejadian.',
+      ],
+      paragraphs: [
+        'Prosedur untuk tiap skenario sebaiknya muat dalam satu atau dua halaman berupa alur langkah, sehingga dapat ditempel di lokasi kerja dan dipahami dalam situasi panik.',
+      ],
+    },
+    {
+      id: 'drill', nav: 'Simulasi',
+      heading: 'Simulasi dan drill: membuktikan rencana benar-benar bekerja',
+      paragraphs: [
+        'Rencana yang tidak pernah diuji hampir pasti gagal saat dibutuhkan. Simulasi dimulai dari latihan meja (tabletop) untuk menguji alur keputusan, lalu drill fungsional untuk tim tertentu, dan akhirnya simulasi skala penuh yang melibatkan seluruh pekerja dan bila memungkinkan pihak eksternal.',
+      ],
+      table: {
+        headers: ['Jenis latihan', 'Tujuan', 'Peserta'],
+        rows: [
+          ['Tabletop', 'Menguji alur keputusan dan komunikasi', 'Koordinator dan pimpinan tim'],
+          ['Drill fungsional', 'Melatih keterampilan tim tertentu, misalnya pemadaman atau rescue', 'Regu atau tim terkait'],
+          ['Simulasi skala penuh', 'Menguji seluruh rencana termasuk evakuasi', 'Seluruh pekerja dan pihak eksternal bila memungkinkan'],
+        ],
+      },
+      list: [
+        'Skenario dan tujuan latihan ditetapkan sebelumnya.',
+        'Observer mencatat waktu respons dan kendala.',
+        'Evaluasi setelah latihan menghasilkan daftar perbaikan dengan penanggung jawab.',
+        'Rencana diperbarui berdasarkan hasil evaluasi.',
+      ],
+    },
+    {
+      id: 'integrasi', nav: 'Integrasi',
+      heading: 'Integrasi dengan kajian risiko dan proteksi kebakaran',
+      paragraphs: [
+        'Kualitas ERP sangat bergantung pada kualitas identifikasi bahaya dan kecukupan sarana proteksi. Untuk fasilitas dengan risiko besar, ERP sebaiknya disusun setelah atau bersamaan dengan fire risk assessment dan kajian risiko proses agar skenario dan kebutuhan sumber daya realistis.',
+      ],
+      links: [
+        { href: '/fire-risk-assessment/', text: 'Fire risk assessment' },
+        { href: '/jasa-konsultasi-hazop/', text: 'Studi HAZOP' },
+        { href: '/pelatihan-spill-response-b3-oil-spill-drill/', text: 'Pelatihan spill response B3 dan oil spill drill' },
+        { href: '/jasa-riksa-uji-k3/', text: 'Riksa uji instalasi proteksi kebakaran' },
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Emergency Response Plan',
+  faqs: [
+    { q: 'Seberapa sering simulasi tanggap darurat harus dilakukan?', a: 'Frekuensi mengikuti peraturan yang berlaku, persyaratan sistem manajemen, dan tingkat risiko. Banyak perusahaan menjadwalkan simulasi evakuasi minimal sekali setahun ditambah drill fungsional yang lebih sering untuk tim tanggap darurat.' },
+    { q: 'Apakah ERP berbeda untuk setiap lokasi?', a: 'Ya. Kerangka dan kebijakan dapat sama di tingkat perusahaan, tetapi skenario, peta evakuasi, sumber daya, dan kontak darurat harus spesifik per lokasi.' },
+    { q: 'Berapa jumlah petugas tanggap darurat yang dibutuhkan?', a: 'Bergantung pada jumlah pekerja, klasifikasi risiko kebakaran, luas area, dan jumlah shift sesuai ketentuan Kepmenaker 186/1999 untuk unit penanggulangan kebakaran dan Permenaker 15/2008 untuk petugas P3K.' },
+    { q: 'Apakah simulasi bisa melibatkan pemadam kebakaran setempat?', a: 'Bisa, dengan koordinasi sebelumnya. Keterlibatan pihak eksternal membantu menguji komunikasi dan akses ke lokasi.' },
+    { q: 'Bagaimana dengan gedung bertingkat yang dihuni banyak tenant?', a: 'Pengelola gedung perlu menyusun rencana yang mengoordinasikan seluruh tenant, termasuk petugas lantai, jalur evakuasi bersama, dan komunikasi terpusat.' },
+    { q: 'Apakah ERP mencakup kelangsungan usaha?', a: 'ERP berfokus pada keselamatan jiwa dan pengendalian kejadian. Pemulihan operasi dan kelangsungan usaha dapat ditambahkan sebagai bagian lanjutan sesuai kebutuhan perusahaan.' },
+    { q: 'Apa yang dievaluasi setelah drill?', a: 'Waktu deteksi dan respons, efektivitas komunikasi, kelancaran evakuasi, akurasi penghitungan personel, kesiapan peralatan, dan kepatuhan terhadap prosedur. Hasilnya menjadi daftar perbaikan.' },
+    { q: 'Apakah ERP dibutuhkan untuk kantor?', a: 'Ya. Kantor tetap memerlukan rencana evakuasi kebakaran, pertolongan pertama, dan respons bencana alam, meskipun skenarionya lebih sederhana dibanding fasilitas industri.' },
+  ],
+  ctaHeading: 'Uji kesiapan darurat sebelum kejadian yang sebenarnya',
+  cta: 'Kirim denah, jumlah pekerja, dan bahan berbahaya yang ada di lokasi. Kami susun usulan ERP dan jadwal simulasi yang realistis.',
+  related: [
+    { href: '/pelatihan-k3-kebakaran/', text: 'Pelatihan K3 kebakaran' },
+    { href: '/pelatihan-ahli-k3-kebakaran-jakarta/', text: 'Ahli K3 kebakaran Jakarta' },
+    { href: '/fire-risk-assessment/', text: 'Fire risk assessment' },
+    { href: '/pelatihan-petugas-gas-beracun-h2s-bnsp/', text: 'Pelatihan petugas gas beracun H2S' },
+    { href: '/jasa-konsultan-smk3/', text: 'Konsultan SMK3' },
+    { href: '/layanan/', text: 'Semua layanan' },
+  ],
+  sources: [
+    { text: 'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja' },
+    { text: 'Keputusan Menteri Tenaga Kerja Nomor KEP.186/MEN/1999 tentang Unit Penanggulangan Kebakaran di Tempat Kerja' },
+    { text: 'Peraturan Menteri Tenaga Kerja dan Transmigrasi Nomor PER.15/MEN/VIII/2008 tentang Pertolongan Pertama pada Kecelakaan di Tempat Kerja' },
+    { text: 'ISO 45001:2018 klausul 8.2 Kesiapsiagaan dan tanggap darurat' },
+  ],
+};
+---
+<ServiceLayout page={page} />

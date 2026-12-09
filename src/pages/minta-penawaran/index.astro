@@ -1,0 +1,162 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { WA_NUMBER, WA_DISPLAY, waLink } from '../../data/contact.js';
+
+const title = 'Minta Penawaran Pelatihan & Konsultasi K3 | Konsultan K3';
+const description = 'Kirim kebutuhan pelatihan, sertifikasi, atau konsultasi K3 perusahaan Anda. Isi formulir singkat dan terima rekomendasi program serta penawaran tertulis.';
+const canonical = '/minta-penawaran/';
+const presetMessage = 'Halo Kak, saya mau minta penawaran pelatihan atau konsultasi K3 untuk perusahaan kami.';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: 'https://konsultank3.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Minta Penawaran', item: 'https://konsultank3.com/minta-penawaran/' },
+    ] },
+    { '@type': 'ContactPage', name: 'Minta Penawaran Pelatihan & Konsultasi K3', description, url: 'https://konsultank3.com/minta-penawaran/' },
+  ],
+};
+
+const needs = [
+  'Pelatihan publik (kirim peserta ke kelas terbuka)',
+  'In-house training di lokasi perusahaan',
+  'Sertifikasi kompetensi BNSP',
+  'Konsultasi SMK3 / ISO 45001 / ISO 14001 / ISO 9001',
+  'Riksa uji alat & instalasi',
+  'Pengukuran lingkungan kerja',
+  'Kajian risiko (HAZOP, HIRADC, FRA, ERP)',
+  'Lainnya',
+];
+
+const steps = [
+  ['1. Kirim kebutuhan', 'Isi formulir. Data Anda dirangkum menjadi satu pesan WhatsApp yang bisa Anda periksa dulu sebelum dikirim.'],
+  ['2. Klarifikasi singkat', 'Tim kami mengonfirmasi skema sertifikasi, jumlah peserta atau lokasi, persyaratan dokumen, dan target waktu.'],
+  ['3. Penawaran tertulis', 'Anda menerima rekomendasi program, ruang lingkup, jadwal indikatif, dan rincian biaya untuk proses persetujuan internal.'],
+  ['4. Pelaksanaan', 'Setelah PO atau persetujuan, jadwal dikunci dan persyaratan peserta atau dokumen kerja dikumpulkan.'],
+];
+---
+<BaseLayout title={title} description={description} canonical={canonical} schema={schema} presetMessage={presetMessage}>
+  <header class="bg-slate-950 text-white border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+      <nav aria-label="Breadcrumb" class="flex flex-wrap gap-2 text-sm text-slate-300 mb-8">
+        <a href="/" class="hover:text-amber-400">Beranda</a><span aria-hidden="true">/</span><span aria-current="page">Minta Penawaran</span>
+      </nav>
+      <p class="text-emerald-400 text-xs font-bold uppercase tracking-widest mb-4">Untuk HRD, HSE &amp; Procurement</p>
+      <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight max-w-4xl">Minta Penawaran Pelatihan, Sertifikasi &amp; Konsultasi K3</h1>
+      <p class="text-slate-300 text-lg leading-relaxed max-w-3xl mt-5">Ceritakan kebutuhan perusahaan Anda dalam dua menit. Kami membantu memilih skema yang tepat, Kemnaker RI atau BNSP, publik atau in-house, lalu menyiapkan penawaran tertulis yang siap dibandingkan oleh tim pengadaan.</p>
+    </div>
+  </header>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 grid lg:grid-cols-12 gap-10 items-start">
+    <section class="lg:col-span-8 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm" aria-labelledby="form-heading">
+      <h2 id="form-heading" class="font-serif text-2xl font-bold text-slate-900 mb-2">Formulir kebutuhan</h2>
+      <p class="text-sm text-slate-600 mb-6">Kolom bertanda * wajib diisi. Setelah klik kirim, WhatsApp terbuka dengan pesan yang sudah terisi.</p>
+      <form id="rfq-form" data-wa-base={`https://wa.me/${WA_NUMBER}`} class="grid sm:grid-cols-2 gap-5" novalidate>
+        <label class="block text-sm font-semibold text-slate-800">Nama lengkap *
+          <input name="nama" required autocomplete="name" class="mt-1.5 w-full rounded-xl border border-slate-300 px-4 py-3 font-normal focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+        </label>
+        <label class="block text-sm font-semibold text-slate-800">Perusahaan / instansi *
+          <input name="perusahaan" required autocomplete="organization" class="mt-1.5 w-full rounded-xl border border-slate-300 px-4 py-3 font-normal focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+        </label>
+        <label class="block text-sm font-semibold text-slate-800">Jabatan
+          <input name="jabatan" autocomplete="organization-title" class="mt-1.5 w-full rounded-xl border border-slate-300 px-4 py-3 font-normal focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+        </label>
+        <label class="block text-sm font-semibold text-slate-800">Email kantor
+          <input name="email" type="email" autocomplete="email" class="mt-1.5 w-full rounded-xl border border-slate-300 px-4 py-3 font-normal focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+        </label>
+        <label class="block text-sm font-semibold text-slate-800 sm:col-span-2">Jenis kebutuhan *
+          <select name="kebutuhan" required class="mt-1.5 w-full rounded-xl border border-slate-300 px-4 py-3 font-normal bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+            <option value="">Pilih kebutuhan</option>
+            {needs.map((n) => <option value={n}>{n}</option>)}
+          </select>
+        </label>
+        <label class="block text-sm font-semibold text-slate-800 sm:col-span-2">Program / layanan yang diminati
+          <input name="program" placeholder="Contoh: Ahli K3 Umum, SIO Forklift, Konsultan SMK3" class="mt-1.5 w-full rounded-xl border border-slate-300 px-4 py-3 font-normal focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+        </label>
+        <label class="block text-sm font-semibold text-slate-800">Jumlah peserta / lokasi
+          <input name="jumlah" inputmode="numeric" placeholder="Contoh: 20 peserta" class="mt-1.5 w-full rounded-xl border border-slate-300 px-4 py-3 font-normal focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+        </label>
+        <label class="block text-sm font-semibold text-slate-800">Kota pelaksanaan *
+          <input name="kota" required placeholder="Contoh: Cikarang" class="mt-1.5 w-full rounded-xl border border-slate-300 px-4 py-3 font-normal focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+        </label>
+        <label class="block text-sm font-semibold text-slate-800 sm:col-span-2">Target waktu
+          <select name="waktu" class="mt-1.5 w-full rounded-xl border border-slate-300 px-4 py-3 font-normal bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+            <option value="">Belum ditentukan</option>
+            <option>Secepatnya (bulan ini)</option>
+            <option>1 sampai 3 bulan ke depan</option>
+            <option>Kuartal berikutnya</option>
+            <option>Perencanaan anggaran tahunan 2027</option>
+          </select>
+        </label>
+        <label class="block text-sm font-semibold text-slate-800 sm:col-span-2">Catatan tambahan
+          <textarea name="catatan" rows="4" placeholder="Persyaratan dari klien atau owner, temuan audit, kebutuhan bahasa laporan, dan sebagainya" class="mt-1.5 w-full rounded-xl border border-slate-300 px-4 py-3 font-normal focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+        </label>
+        <p id="rfq-error" class="sm:col-span-2 text-sm font-semibold text-red-700 hidden" role="alert">Mohon lengkapi nama, perusahaan, jenis kebutuhan, dan kota.</p>
+        <div class="sm:col-span-2 flex flex-wrap items-center gap-4">
+          <button type="submit" class="inline-flex rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white px-6 py-4 font-bold">Kirim via WhatsApp</button>
+          <span class="text-xs text-slate-500">Data hanya dipakai untuk menyiapkan penawaran. Lihat <a href="/kebijakan-privasi/" class="underline">kebijakan privasi</a>.</span>
+        </div>
+      </form>
+    </section>
+
+    <aside class="lg:col-span-4 space-y-6">
+      <div class="bg-white rounded-3xl border border-slate-200 p-6">
+        <h2 class="font-serif text-xl font-bold text-slate-900 mb-4">Alur setelah Anda mengirim</h2>
+        <ol class="space-y-4">
+          {steps.map(([h, p]) => <li><p class="font-bold text-slate-900 text-sm">{h}</p><p class="text-sm text-slate-600 leading-relaxed">{p}</p></li>)}
+        </ol>
+      </div>
+      <div class="bg-slate-950 text-white rounded-3xl p-6 space-y-3">
+        <h2 class="font-serif text-xl font-bold">Lebih suka langsung chat?</h2>
+        <p class="text-sm text-slate-300">Tim kami melayani pertanyaan program, persyaratan peserta, dan jadwal.</p>
+        <a href={waLink(presetMessage)} target="_blank" rel="noopener noreferrer" class="block text-center rounded-xl bg-emerald-600 hover:bg-emerald-500 px-4 py-3 font-bold">WhatsApp {WA_DISPLAY}</a>
+        <a href="mailto:info@konsultank3.com?subject=Permintaan%20Penawaran%20K3" class="block text-center rounded-xl border border-white/20 px-4 py-3 font-semibold hover:bg-white/10">info@konsultank3.com</a>
+      </div>
+      <div class="bg-white rounded-3xl border border-slate-200 p-6 text-sm space-y-2">
+        <h2 class="font-bold text-slate-900">Mungkin Anda perlu</h2>
+        <a href="/jadwal-pelatihan-k3-2027/" class="block text-emerald-800 underline underline-offset-4">Jadwal pelatihan K3 2027</a>
+        <a href="/biaya-pelatihan-k3/" class="block text-emerald-800 underline underline-offset-4">Komponen biaya pelatihan K3</a>
+        <a href="/layanan/" class="block text-emerald-800 underline underline-offset-4">Semua layanan konsultasi</a>
+        <a href="/pelatihan/" class="block text-emerald-800 underline underline-offset-4">Katalog pelatihan</a>
+        <a href="/faq/" class="block text-emerald-800 underline underline-offset-4">FAQ</a>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    const form = document.getElementById('rfq-form') as HTMLFormElement | null;
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const d = new FormData(form);
+        const v = (k: string) => String(d.get(k) || '').trim();
+        const err = document.getElementById('rfq-error');
+        if (!v('nama') || !v('perusahaan') || !v('kebutuhan') || !v('kota')) {
+          err?.classList.remove('hidden');
+          return;
+        }
+        err?.classList.add('hidden');
+        const lines = [
+          'Halo Kak, saya mau minta penawaran K3 untuk perusahaan kami.',
+          '',
+          'Nama: ' + v('nama') + (v('jabatan') ? ' (' + v('jabatan') + ')' : ''),
+          'Perusahaan: ' + v('perusahaan'),
+          v('email') ? 'Email: ' + v('email') : '',
+          'Kebutuhan: ' + v('kebutuhan'),
+          v('program') ? 'Program/layanan: ' + v('program') : '',
+          v('jumlah') ? 'Jumlah peserta/lokasi: ' + v('jumlah') : '',
+          'Kota: ' + v('kota'),
+          v('waktu') ? 'Target waktu: ' + v('waktu') : '',
+          v('catatan') ? 'Catatan: ' + v('catatan') : '',
+          '',
+          'Terima kasih 🙏',
+        ].filter((l, i, a) => l !== '' || (a[i - 1] !== '' && i > 0));
+        const w = window as any;
+        if (typeof w.gtag === 'function') w.gtag('event', 'generate_lead', { method: 'rfq_form', kebutuhan: v('kebutuhan') });
+        const base = form.dataset.waBase || '';
+        if (base) window.open(base + '?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+      });
+    }
+  </script>
+</BaseLayout>

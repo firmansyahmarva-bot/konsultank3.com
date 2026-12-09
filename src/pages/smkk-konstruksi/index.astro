@@ -1,0 +1,145 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'service',
+  title: 'Konsultan SMKK Konstruksi & RKK Tender | Konsultan K3',
+  description: 'Pendampingan SMKK konstruksi sesuai Permen PUPR 10/2021: penyusunan RKK untuk tender, RMPK, program keselamatan proyek, dan kompetensi personel K3 konstruksi.',
+  canonical: '/smkk-konstruksi/',
+  label: 'SMKK Konstruksi',
+  parent: { href: '/layanan/', label: 'Layanan' },
+  eyebrow: 'Sistem Manajemen Keselamatan Konstruksi',
+  h1: 'Konsultan SMKK Konstruksi: RKK Tender hingga Penerapan di Proyek',
+  intro: 'Sistem Manajemen Keselamatan Konstruksi (SMKK) wajib diterapkan dalam penyelenggaraan jasa konstruksi berdasarkan Permen PUPR 10/2021. Kami membantu kontraktor dan konsultan konstruksi menyusun Rencana Keselamatan Konstruksi (RKK) yang lolos evaluasi tender, lalu menerapkannya secara nyata di lapangan.',
+  serviceType: 'Konsultasi SMKK dan penyusunan RKK proyek konstruksi',
+  image: '/assets/images/pelatihan-ahli-k3-konstruksi-makassar-hero.jpg',
+  imageAlt: 'Ilustrasi tenaga K3 konstruksi meninjau pekerjaan di proyek gedung',
+  highlights: ['Permen PUPR 10/2021', 'RKK siap evaluasi tender', 'Penerapan di lapangan'],
+  primaryCta: 'Diskusikan RKK Proyek',
+  presetMessage: 'Halo Kak, kami mau diskusi penyusunan RKK dan penerapan SMKK untuk proyek konstruksi kami.',
+  brief: 'Sebutkan jenis dan nilai proyek, pemilik pekerjaan, tahap (tender atau pelaksanaan), lingkup pekerjaan berisiko tinggi, dan tenggat dokumen.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'dasar', nav: 'Dasar SMKK',
+      heading: 'Apa itu SMKK dan siapa yang wajib menerapkannya',
+      paragraphs: [
+        'SMKK adalah bagian dari sistem manajemen pelaksanaan pekerjaan konstruksi untuk menjamin terwujudnya keselamatan konstruksi, yang mencakup keselamatan keteknikan, keselamatan dan kesehatan kerja, keselamatan publik, dan keselamatan lingkungan. Kewajiban ini berakar pada UU 2/2017 tentang Jasa Konstruksi dan diatur teknis dalam Permen PUPR 10/2021 tentang Pedoman Sistem Manajemen Keselamatan Konstruksi.',
+        'Pengguna jasa dan penyedia jasa sama-sama memiliki peran. Pengguna jasa menetapkan persyaratan dan mengevaluasi dokumen, sedangkan penyedia jasa konstruksi menyusun dan melaksanakan RKK. Konsultan perencana dan pengawas juga memiliki kewajiban terkait identifikasi bahaya dan pengawasan penerapan.',
+      ],
+    },
+    {
+      id: 'dokumen', nav: 'Dokumen SMKK',
+      heading: 'Dokumen utama dalam penerapan SMKK',
+      paragraphs: [
+        'Dokumen SMKK harus konsisten satu sama lain. RKK yang disusun saat tender menjadi dasar RKK pelaksanaan setelah kontrak, kemudian diturunkan menjadi program, rencana kerja, dan rekaman di lapangan.',
+      ],
+      table: {
+        headers: ['Dokumen', 'Isi pokok', 'Kapan disusun'],
+        rows: [
+          ['Rencana Keselamatan Konstruksi (RKK)', 'Kepemimpinan dan partisipasi tenaga kerja, perencanaan keselamatan konstruksi, dukungan, operasi, serta evaluasi kinerja', 'Tender, lalu dimutakhirkan saat pelaksanaan'],
+          ['Identifikasi bahaya dan penilaian risiko', 'Bahaya per uraian pekerjaan, tingkat risiko, pengendalian', 'Bagian RKK, dimutakhirkan per tahap pekerjaan'],
+          ['Rencana Mutu Pekerjaan Konstruksi (RMPK)', 'Pengendalian mutu pekerjaan konstruksi', 'Pelaksanaan'],
+          ['Program keselamatan konstruksi', 'Jadwal inspeksi, pelatihan, induksi, rapat, dan drill', 'Pelaksanaan'],
+          ['Rekaman dan laporan', 'Laporan harian, mingguan, bulanan, insiden, dan evaluasi kinerja', 'Selama proyek berjalan'],
+        ],
+      },
+    },
+    {
+      id: 'tender', nav: 'RKK tender',
+      heading: 'Menyusun RKK yang lolos evaluasi tender',
+      paragraphs: [
+        'Pada tahap tender, RKK menjadi salah satu dokumen teknis yang dievaluasi. Kesalahan yang sering membuat penawaran gugur antara lain uraian pekerjaan tidak sesuai daftar kuantitas, identifikasi bahaya terlalu umum, pengendalian tidak sesuai hierarki, atau personel keselamatan konstruksi tidak sesuai persyaratan.',
+        'Kami membantu menyusun RKK berdasarkan dokumen pemilihan, gambar, spesifikasi teknis, dan metode pelaksanaan Anda. Setiap pekerjaan berisiko seperti galian, pekerjaan di ketinggian, pengangkatan, bekisting, dan pekerjaan dekat jaringan listrik dianalisis secara spesifik.',
+      ],
+      list: [
+        'Pemetaan persyaratan keselamatan konstruksi dalam dokumen pemilihan.',
+        'Identifikasi bahaya per uraian pekerjaan sesuai metode pelaksanaan.',
+        'Penilaian risiko dan pengendalian dengan hierarki yang benar.',
+        'Sasaran dan program keselamatan konstruksi yang terukur.',
+        'Struktur organisasi keselamatan konstruksi dan kualifikasi personel.',
+        'Rencana tanggap darurat proyek.',
+      ],
+    },
+    {
+      id: 'personel', nav: 'Personel K3',
+      heading: 'Personel keselamatan konstruksi dan kompetensinya',
+      paragraphs: [
+        'Kebutuhan personel keselamatan konstruksi ditentukan berdasarkan tingkat risiko proyek. Proyek berisiko tinggi umumnya membutuhkan Ahli K3 Konstruksi, sedangkan proyek berisiko lebih rendah dapat menggunakan Petugas Keselamatan Konstruksi sesuai ketentuan. Sertifikat kompetensi kerja personel harus masih berlaku saat evaluasi dan selama pelaksanaan.',
+      ],
+      table: {
+        headers: ['Peran', 'Tanggung jawab utama', 'Pengembangan kompetensi'],
+        rows: [
+          ['Ahli K3 Konstruksi', 'Memimpin unit keselamatan konstruksi, menyusun dan mengendalikan RKK', 'Sertifikasi Ahli K3 Konstruksi jenjang muda atau madya'],
+          ['Petugas Keselamatan Konstruksi', 'Inspeksi harian, induksi, dan pelaporan', 'Pelatihan dan sertifikasi petugas K3 konstruksi'],
+          ['Pengawas dan mandor', 'Memastikan pekerjaan sesuai prosedur dan izin kerja', 'Pelatihan pengawasan pekerjaan berisiko'],
+          ['Operator dan juru ikat', 'Pengoperasian alat angkat dan alat berat secara aman', 'SIO operator dan rigger'],
+        ],
+      },
+      links: [
+        { href: '/pelatihan-ahli-k3-konstruksi-muda-madya/', text: 'Pelatihan Ahli K3 Konstruksi muda dan madya' },
+        { href: '/pelatihan-k3-ketinggian-tkbt/', text: 'Pelatihan K3 bekerja di ketinggian' },
+        { href: '/pelatihan-operator-crane-rigger/', text: 'Pelatihan operator crane dan rigger' },
+      ],
+    },
+    {
+      id: 'penerapan', nav: 'Penerapan proyek',
+      heading: 'Pendampingan penerapan SMKK selama pelaksanaan',
+      paragraphs: [
+        'RKK yang baik di atas kertas belum tentu berjalan di lapangan. Pendampingan pelaksanaan memastikan dokumen diterjemahkan menjadi kegiatan nyata yang dapat dibuktikan kepada pengguna jasa dan pengawas.',
+      ],
+      table: {
+        headers: ['Kegiatan', 'Hasil'],
+        rows: [
+          ['Pemutakhiran RKK setelah kontrak', 'RKK pelaksanaan yang disetujui pengguna jasa'],
+          ['Sistem izin kerja', 'Izin kerja untuk pekerjaan panas, ketinggian, galian, ruang terbatas, dan pengangkatan'],
+          ['Induksi dan safety talk', 'Materi induksi proyek dan topik safety talk harian'],
+          ['Inspeksi dan audit', 'Checklist inspeksi alat dan area kerja, audit internal SMKK'],
+          ['Pelaporan', 'Format laporan berkala dan statistik kinerja keselamatan'],
+          ['Investigasi insiden', 'Prosedur pelaporan dan investigasi serta tindak lanjut'],
+        ],
+      },
+      links: [
+        { href: '/materi-safety-talk-harian/', text: 'Materi safety talk harian' },
+        { href: '/penyusunan-hiradc-jsa/', text: 'Penyusunan HIRADC dan JSA' },
+        { href: '/emergency-response-plan/', text: 'Emergency response plan proyek' },
+      ],
+    },
+    {
+      id: 'biaya', nav: 'Biaya keselamatan',
+      heading: 'Rincian biaya penerapan SMKK dalam penawaran',
+      paragraphs: [
+        'Biaya penerapan SMKK perlu dirinci dalam penawaran sesuai ketentuan, misalnya untuk penyiapan RKK, sosialisasi dan pelatihan, alat pelindung kerja dan diri, asuransi dan perizinan, personel keselamatan konstruksi, fasilitas sarana kesehatan, rambu-rambu, serta konsultasi dengan ahli keselamatan konstruksi. Rincian yang realistis dan sesuai kebutuhan pekerjaan membantu penawaran dinilai wajar dan dapat dilaksanakan.',
+        'Kami membantu menyusun rincian biaya berdasarkan kebutuhan pengendalian risiko yang tercantum dalam RKK, sehingga angka di penawaran konsisten dengan dokumen teknis.',
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang SMKK Konstruksi',
+  faqs: [
+    { q: 'Apakah SMKK berbeda dengan SMK3?', a: 'Ya. SMKK diatur oleh Kementerian PUPR khusus untuk penyelenggaraan jasa konstruksi dan mencakup keselamatan keteknikan, K3, keselamatan publik, dan lingkungan. SMK3 berdasarkan PP 50/2012 adalah sistem manajemen K3 perusahaan secara umum. Kontraktor besar sering perlu menerapkan keduanya.' },
+    { q: 'Apakah RKK wajib dalam setiap tender?', a: 'RKK merupakan bagian dari penerapan SMKK dan umumnya dipersyaratkan dalam dokumen pemilihan pekerjaan konstruksi. Bentuk dan kedalaman persyaratan mengikuti dokumen pemilihan dan tingkat risiko pekerjaan.' },
+    { q: 'Berapa lama penyusunan RKK untuk tender?', a: 'Bergantung pada kompleksitas pekerjaan dan kelengkapan dokumen pemilihan. Kirim dokumen sedini mungkin karena RKK harus konsisten dengan metode pelaksanaan dan jadwal yang Anda tawarkan.' },
+    { q: 'Apakah konsultan bisa menyediakan Ahli K3 Konstruksi untuk proyek?', a: 'Personel inti proyek sebaiknya merupakan bagian dari organisasi penyedia jasa sesuai ketentuan dokumen pemilihan. Kami membantu menyiapkan kompetensi melalui pelatihan dan sertifikasi Ahli K3 Konstruksi.' },
+    { q: 'Apa kesalahan RKK yang paling sering terjadi?', a: 'Identifikasi bahaya yang terlalu umum, pengendalian yang langsung melompat ke APD tanpa mempertimbangkan eliminasi dan rekayasa, uraian pekerjaan yang tidak sesuai kuantitas, serta rincian biaya yang tidak sesuai kebutuhan pengendalian.' },
+    { q: 'Apakah pendampingan bisa untuk subkontraktor?', a: 'Bisa. Subkontraktor perlu menyelaraskan program keselamatannya dengan RKK kontraktor utama. Kami dapat membantu kontraktor utama menyusun mekanisme pengendalian subkontraktor.' },
+    { q: 'Bagaimana dengan proyek swasta?', a: 'Proyek swasta tetap tunduk pada regulasi keselamatan konstruksi dan K3 yang berlaku. Banyak pemilik proyek swasta juga mensyaratkan dokumen setara RKK dan program keselamatan proyek.' },
+    { q: 'Apakah perlu kunjungan ke proyek?', a: 'Untuk penyusunan RKK tender, kunjungan lokasi membantu bila dimungkinkan. Untuk pendampingan pelaksanaan, kunjungan berkala ke proyek diperlukan agar penerapan dapat diverifikasi.' },
+  ],
+  ctaHeading: 'Siapkan RKK yang kuat sebelum tenggat tender',
+  cta: 'Kirim ringkasan pekerjaan, dokumen pemilihan, dan tenggat penawaran. Kami bantu menyusun RKK dan program keselamatan yang sesuai metode pelaksanaan Anda.',
+  related: [
+    { href: '/pelatihan-ahli-k3-konstruksi-muda-madya/', text: 'Pelatihan Ahli K3 Konstruksi' },
+    { href: '/pelatihan-ahli-k3-konstruksi-makassar-balikpapan/', text: 'Ahli K3 Konstruksi Makassar dan Balikpapan' },
+    { href: '/pelatihan-k3-ketinggian-tkbt/', text: 'K3 bekerja di ketinggian' },
+    { href: '/jasa-riksa-uji-k3/', text: 'Riksa uji alat angkat proyek' },
+    { href: '/contractor-safety-management-system-csms/', text: 'CSMS kontraktor' },
+    { href: '/industri/', text: 'Solusi K3 per industri' },
+    { href: '/layanan/', text: 'Semua layanan' },
+  ],
+  sources: [
+    { text: 'Undang-Undang Nomor 2 Tahun 2017 tentang Jasa Konstruksi' },
+    { text: 'Peraturan Menteri PUPR Nomor 10 Tahun 2021 tentang Pedoman Sistem Manajemen Keselamatan Konstruksi' },
+  ],
+};
+---
+<ServiceLayout page={page} />

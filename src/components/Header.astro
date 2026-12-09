@@ -4,10 +4,21 @@ import { WA_DISPLAY, waLink } from '../data/contact.js';
 const currentPath = Astro.url.pathname;
 
 const isPelatihanActive =
-  currentPath.startsWith('/pelatihan') || currentPath.startsWith('/lpk-k3') || currentPath.startsWith('/in-house');
+  currentPath.startsWith('/pelatihan') ||
+  currentPath.startsWith('/lpk-k3') ||
+  currentPath.startsWith('/in-house') ||
+  currentPath.startsWith('/jadwal-pelatihan') ||
+  currentPath.startsWith('/lokasi');
 const isKonsultasiActive =
   currentPath.startsWith('/panduan-penerapan-smk3') ||
   currentPath.startsWith('/konsultasi-') ||
+  currentPath.startsWith('/konsultan-') ||
+  currentPath.startsWith('/layanan') ||
+  currentPath.startsWith('/industri') ||
+  currentPath.startsWith('/smkk-') ||
+  currentPath.startsWith('/pengukuran-') ||
+  currentPath.startsWith('/penyusunan-') ||
+  currentPath.startsWith('/emergency-') ||
   currentPath.startsWith('/jasa-') ||
   currentPath.startsWith('/contractor-') ||
   currentPath.startsWith('/executive-') ||
@@ -22,7 +33,10 @@ const isKonsultasiActive =
 const isRegulasiActive =
   currentPath.startsWith('/downloads/') ||
   currentPath.startsWith('/penyakit-akibat-kerja') ||
-  currentPath.startsWith('/artikel');
+  currentPath.startsWith('/artikel') ||
+  currentPath.startsWith('/cek-sertifikat') ||
+  currentPath.startsWith('/biaya-pelatihan') ||
+  currentPath.startsWith('/faq');
 
 const kemnakerPrograms = [
   { name: 'Ahli K3 Umum', tag: 'SKP Kemnaker', href: '/pelatihan-ahli-k3-umum/' },
@@ -32,6 +46,15 @@ const kemnakerPrograms = [
   { name: 'Teknisi & Ahli K3 Listrik', tag: 'Permen 12/2015', href: '/pelatihan-k3-listrik/' },
   { name: 'K3 Ruang Terbatas', tag: 'Confined Space', href: '/pelatihan-k3-ruang-terbatas/' },
   { name: 'Petugas P3K Tempat Kerja', tag: 'Kemnaker & BNSP', href: '/pelatihan-petugas-p3k-kemnaker-bnsp/' },
+  { name: 'Ahli K3 Kimia', tag: 'Kepmen 187/1999', href: '/pelatihan-ahli-k3-kimia/' },
+  { name: 'K3 Ketinggian TKBT', tag: 'Permen 9/2016', href: '/pelatihan-k3-ketinggian-tkbt/' },
+  { name: 'SIO Operator Forklift', tag: 'Permen 8/2020', href: '/pelatihan-sio-operator-forklift/' },
+  { name: 'Operator Crane & Rigger', tag: 'PAA', href: '/pelatihan-operator-crane-rigger/' },
+  { name: 'Operator Boiler', tag: 'PUBT', href: '/pelatihan-operator-boiler/' },
+  { name: 'Ahli K3 Pesawat Angkat', tag: 'Spesialis', href: '/pelatihan-ahli-k3-pesawat-angkat-angkut/' },
+  { name: 'Ahli K3 PUBT', tag: 'Spesialis', href: '/pelatihan-ahli-k3-pesawat-uap-bejana-tekan/' },
+  { name: 'Ahli K3 Lift & Eskalator', tag: 'Spesialis', href: '/pelatihan-ahli-k3-lift-eskalator/' },
+  { name: 'Hiperkes Dokter & Paramedis', tag: 'Kesehatan Kerja', href: '/pelatihan-dokter-paramedis-hiperkes/' },
 ];
 
 const bnspPrograms = [
@@ -46,6 +69,9 @@ const bnspPrograms = [
 ];
 
 const corporatePrograms = [
+  { name: 'Jadwal Pelatihan K3 2027', desc: 'Program, durasi & format kelas', href: '/jadwal-pelatihan-k3-2027/' },
+  { name: 'Pelatihan per Kota', desc: 'Jawa, Sumatra, Kalimantan & Sulawesi', href: '/lokasi/' },
+  { name: 'Lead Auditor ISO 45001', desc: 'Auditor sistem manajemen K3', href: '/pelatihan-lead-auditor-iso-45001/' },
   { name: 'In-House Training Multi-Kota', desc: 'Jakarta, Surabaya & Balikpapan', href: '/in-house-training-k3-jakarta-surabaya-balikpapan/' },
   { name: 'Spill Response B3 & Drill', desc: 'Tanggap darurat tumpahan kimia & minyak', href: '/pelatihan-spill-response-b3-oil-spill-drill/' },
   { name: 'Investigasi Insiden RCA & SCAT', desc: 'Analisis akar penyebab kecelakaan kerja', href: '/pelatihan-investigasi-kecelakaan-kerja-rca-scat/' },
@@ -53,7 +79,13 @@ const corporatePrograms = [
 ];
 
 const konsultasiSystem = [
-  { name: 'Audit SMK3 PP 50/2012', desc: 'Pendampingan 64–166 kriteria', href: '/panduan-penerapan-smk3/' },
+  { name: 'Jasa Konsultan SMK3', desc: 'Pendampingan 64–166 kriteria PP 50/2012', href: '/jasa-konsultan-smk3/' },
+  { name: 'Konsultan ISO 45001', desc: 'Sampai audit badan sertifikasi', href: '/konsultan-iso-45001/' },
+  { name: 'Konsultan ISO 14001 & 9001', desc: 'Lingkungan & mutu terintegrasi', href: '/konsultan-iso-14001-iso-9001/' },
+  { name: 'SMKK Konstruksi', desc: 'RKK & Permen PUPR 10/2021', href: '/smkk-konstruksi/' },
+  { name: 'Jasa Riksa Uji K3', desc: 'PAA, PUBT, listrik, petir, lift', href: '/jasa-riksa-uji-k3/' },
+  { name: 'Pengukuran Lingkungan Kerja', desc: 'Permenaker 5/2018', href: '/pengukuran-lingkungan-kerja/' },
+  { name: 'Panduan Penerapan SMK3', desc: 'Referensi 166 kriteria audit', href: '/panduan-penerapan-smk3/' },
   { name: 'Konsultasi IMS (ISO & SMK3)', desc: 'Integrasi ISO 45001, 9001 & 14001', href: '/konsultasi-integrated-management-system/' },
   { name: 'Audit Kepatuhan Regulasi K3', desc: 'Legal register & verifikasi izin', href: '/audit-kepatuhan-regulasi-k3/' },
   { name: 'Pengesahan P2K3 & Lisensi P3K', desc: 'Pengurusan kelembagaan Disnaker', href: '/jasa-pengesahan-p2k3-lisensi-p3k/' },
@@ -63,6 +95,8 @@ const konsultasiSystem = [
 ];
 
 const konsultasiEngineering = [
+  { name: 'HIRADC & JSA', desc: 'Risk register per aktivitas', href: '/penyusunan-hiradc-jsa/' },
+  { name: 'Emergency Response Plan', desc: 'Prosedur, ERT & drill', href: '/emergency-response-plan/' },
   { name: 'Studi HAZOP / HAZID', desc: 'Identifikasi bahaya proses pabrik', href: '/jasa-konsultasi-hazop/' },
   { name: 'Fire Risk Assessment', desc: 'Audit proteksi & risiko kebakaran', href: '/fire-risk-assessment/' },
   { name: 'Management of Change (MOC)', desc: 'Kendali perubahan & PSSR fasilitas', href: '/management-of-change-k3/' },
@@ -73,6 +107,9 @@ const konsultasiEngineering = [
 ];
 
 const regulasiLinks = [
+  { name: 'Cek Keaslian Sertifikat K3', desc: 'Verifikasi Kemnaker & BNSP', href: '/cek-sertifikat-k3/' },
+  { name: 'Biaya Pelatihan K3', desc: 'Komponen biaya & cara membandingkan', href: '/biaya-pelatihan-k3/' },
+  { name: 'FAQ K3', desc: 'Pertanyaan umum sertifikasi & layanan', href: '/faq/' },
   { name: 'Checklist Audit SMK3 166 Kriteria', desc: 'Instrumen evaluasi PP 50/2012', href: '/downloads/Checklist-Audit-SMK3-166-Kriteria.html' },
   { name: 'Template Formulir JSA Excel', desc: 'Format identifikasi bahaya kerja', href: '/downloads/Formulir-JSA-Job-Safety-Analysis.html' },
   { name: 'Tabel NAB Kebisingan K3', desc: 'Referensi batas pajanan aman', href: '/downloads/Tabel-Nilai-Ambang-Batas-Kebisingan-K3.html' },
@@ -298,6 +335,13 @@ const regulasiLinks = [
                     ))}
                   </ul>
                 </div>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 px-1">
+                <a href="/industri/" class="text-xs font-bold text-slate-600 hover:text-emerald-800">Solusi per Industri</a>
+                <a href="/layanan/" class="text-xs font-bold text-emerald-700 hover:text-emerald-800 inline-flex items-center gap-1">
+                  <span>Lihat Semua Layanan</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
               </div>
             </div>
           </div>

@@ -1,0 +1,143 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'service',
+  title: 'Jasa Pengukuran Lingkungan Kerja K3 | Konsultan K3',
+  description: 'Pengukuran lingkungan kerja sesuai Permenaker 5/2018: kebisingan, getaran, iklim kerja, pencahayaan, debu, dan bahan kimia beserta rekomendasi.',
+  canonical: '/pengukuran-lingkungan-kerja/',
+  label: 'Pengukuran Lingkungan Kerja',
+  parent: { href: '/layanan/', label: 'Layanan' },
+  eyebrow: 'Higiene industri / Permenaker 5 Tahun 2018',
+  h1: 'Jasa Pengukuran Lingkungan Kerja Sesuai Permenaker 5/2018',
+  intro: 'Ketahui secara terukur apakah pekerja Anda terpapar kebisingan, panas, debu, atau bahan kimia di atas nilai ambang batas. Kami mengoordinasikan pengukuran faktor fisika, kimia, biologi, ergonomi, dan psikologi bersama PJK3 dan laboratorium mitra, lalu menerjemahkan hasilnya menjadi rekomendasi pengendalian yang bisa dijalankan.',
+  serviceType: 'Pengukuran dan evaluasi lingkungan kerja K3',
+  image: '/assets/images/pelatihan-higiene-industri-pasuruan-hero.jpg',
+  imageAlt: 'Ilustrasi petugas higiene industri melakukan pengukuran di area produksi',
+  highlights: ['Faktor fisika, kimia, biologi', 'Dibandingkan dengan NAB', 'Rekomendasi pengendalian'],
+  primaryCta: 'Minta Rencana Titik Ukur',
+  presetMessage: 'Halo Kak, kami mau minta penawaran pengukuran lingkungan kerja (kebisingan, iklim kerja, debu, kimia) untuk lokasi kami.',
+  brief: 'Siapkan denah area, daftar proses dan bahan kimia, jumlah pekerja per area, shift kerja, dan hasil pengukuran sebelumnya bila ada.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'kewajiban', nav: 'Kewajiban',
+      heading: 'Mengapa pengukuran lingkungan kerja wajib dilakukan',
+      paragraphs: [
+        'Permenaker 5 Tahun 2018 tentang Keselamatan dan Kesehatan Kerja Lingkungan Kerja mewajibkan pengurus dan pengusaha melaksanakan syarat K3 lingkungan kerja, termasuk pengukuran dan pengendalian faktor fisika, kimia, biologi, ergonomi, dan psikologi, serta penyediaan fasilitas kebersihan dan sanitasi. Hasil pengukuran dibandingkan dengan nilai ambang batas (NAB) dan menjadi dasar pengendalian.',
+        'Pengukuran juga menjadi bukti penting dalam audit SMK3, ISO 45001, dan pemeriksaan pengawas ketenagakerjaan. Tanpa data, perusahaan tidak dapat menunjukkan bahwa paparan pekerja terkendali, dan program seperti konservasi pendengaran atau pemilihan APD tidak memiliki dasar.',
+        'Pengukuran dilakukan oleh personel dan pihak yang berwenang sesuai ketentuan, misalnya PJK3 bidang lingkungan kerja dan laboratorium yang kompeten. Kami mengoordinasikan pekerjaan bersama mitra tersebut dan membantu perusahaan memahami hasilnya.',
+      ],
+    },
+    {
+      id: 'parameter', nav: 'Parameter',
+      heading: 'Parameter yang dapat diukur',
+      paragraphs: [
+        'Parameter dipilih berdasarkan proses, bahan, dan keluhan pekerja, bukan sekadar daftar paket. Tabel berikut merangkum parameter yang paling sering dibutuhkan industri.',
+      ],
+      table: {
+        headers: ['Faktor', 'Parameter', 'Contoh area'],
+        rows: [
+          ['Fisika', 'Kebisingan, getaran tangan-lengan dan seluruh tubuh, iklim kerja (ISBB), pencahayaan, radiasi non-pengion', 'Ruang mesin, kompresor, pengecoran, gudang, ruang kontrol'],
+          ['Kimia', 'Debu total dan respirabel, uap pelarut, gas, logam di udara tempat kerja', 'Pengecatan, pengelasan, laboratorium, pencampuran bahan'],
+          ['Biologi', 'Mikroorganisme di udara dan permukaan', 'Rumah sakit, pengolahan makanan, pengolahan limbah'],
+          ['Ergonomi', 'Postur kerja, angkat angkut manual, desain stasiun kerja', 'Lini perakitan, gudang, kantor'],
+          ['Psikologi', 'Faktor stres kerja dan beban kerja mental', 'Pekerjaan shift, layanan pelanggan, ruang kontrol'],
+        ],
+      },
+      links: [
+        { href: '/program-pengendalian-kebisingan/', text: 'Program pengendalian kebisingan' },
+        { href: '/penilaian-risiko-ergonomi/', text: 'Penilaian risiko ergonomi' },
+        { href: '/downloads/Tabel-Nilai-Ambang-Batas-Kebisingan-K3.html', text: 'Tabel NAB kebisingan' },
+      ],
+    },
+    {
+      id: 'metode', nav: 'Metode',
+      heading: 'Strategi sampling: area, personal, dan kelompok pajanan',
+      paragraphs: [
+        'Pengukuran area menggambarkan kondisi di suatu lokasi, sedangkan pengukuran personal menggambarkan dosis yang diterima pekerja selama shift. Keduanya punya kegunaan berbeda. Untuk evaluasi paparan pekerja terhadap NAB, pengukuran personal pada kelompok pekerja dengan pajanan serupa (similar exposure group) memberikan gambaran yang lebih representatif.',
+        'Rencana titik ukur disusun berdasarkan denah, alur proses, jumlah pekerja, dan jadwal operasi. Pengukuran sebaiknya dilakukan saat produksi berjalan normal agar hasilnya mewakili kondisi sebenarnya. Kondisi saat pengukuran, seperti mesin yang beroperasi dan ventilasi yang aktif, dicatat dalam laporan.',
+      ],
+      table: {
+        headers: ['Pendekatan', 'Kegunaan', 'Catatan'],
+        rows: [
+          ['Pengukuran area', 'Pemetaan kondisi dan identifikasi sumber', 'Dasar peta kebisingan atau zona panas'],
+          ['Pengukuran personal', 'Evaluasi dosis pekerja selama shift', 'Dibandingkan dengan NAB berdasarkan waktu pajanan'],
+          ['Pengukuran sumber', 'Evaluasi efektivitas pengendalian teknis', 'Sebelum dan sesudah modifikasi'],
+        ],
+      },
+    },
+    {
+      id: 'laporan', nav: 'Laporan',
+      heading: 'Isi laporan yang diterima perusahaan',
+      paragraphs: [
+        'Laporan pengukuran harus dapat digunakan oleh tim HSE, engineering, dan manajemen, bukan hanya berisi angka. Setiap hasil dibandingkan dengan NAB, diberi interpretasi, dan diikuti rekomendasi pengendalian sesuai hierarki.',
+      ],
+      list: [
+        'Ruang lingkup, metode, peralatan, dan bukti kalibrasi alat ukur.',
+        'Denah titik ukur dan kondisi operasi saat pengukuran.',
+        'Hasil pengukuran per titik atau per pekerja dibandingkan dengan NAB.',
+        'Interpretasi dan identifikasi area atau kelompok pekerja berisiko.',
+        'Rekomendasi pengendalian: eliminasi, substitusi, rekayasa, administratif, dan APD.',
+        'Usulan frekuensi pengukuran ulang dan pemantauan kesehatan pekerja terkait.',
+      ],
+    },
+    {
+      id: 'tindak-lanjut', nav: 'Tindak lanjut',
+      heading: 'Dari angka ke pengendalian yang nyata',
+      paragraphs: [
+        'Hasil di atas NAB membutuhkan tindakan, bukan sekadar pembagian APD. Untuk kebisingan, langkahnya bisa berupa peredaman sumber, enclosure, rotasi kerja, program konservasi pendengaran, dan audiometri berkala. Untuk debu dan bahan kimia, prioritasnya ventilasi lokal, substitusi bahan, dan program perlindungan pernapasan yang mencakup uji kecocokan respirator.',
+        'Kami dapat melanjutkan hasil pengukuran ke penyusunan program pengendalian, pemilihan APD yang tepat, serta pelatihan higiene industri untuk tim internal.',
+      ],
+      links: [
+        { href: '/alat-pelindung-diri/', text: 'Panduan pemilihan APD' },
+        { href: '/penyakit-akibat-kerja/', text: 'Pencegahan penyakit akibat kerja' },
+        { href: '/pelatihan-higiene-industri-muda-himu-bnsp/', text: 'Pelatihan Higiene Industri Muda' },
+      ],
+    },
+    {
+      id: 'penawaran', nav: 'Penawaran',
+      heading: 'Faktor yang menentukan lingkup dan biaya pengukuran',
+      table: {
+        headers: ['Faktor', 'Pengaruh'],
+        rows: [
+          ['Jumlah titik dan parameter', 'Penentu utama durasi dan biaya laboratorium'],
+          ['Pengukuran personal atau area', 'Pengukuran personal butuh alat per pekerja dan durasi satu shift'],
+          ['Analisis laboratorium', 'Parameter kimia tertentu memerlukan analisis sampel di laboratorium'],
+          ['Lokasi dan akses', 'Biaya mobilisasi tim dan alat ke lokasi'],
+          ['Jadwal operasi', 'Pengukuran shift malam atau akhir pekan bila proses berjalan saat itu'],
+        ],
+      },
+      paragraphs: [
+        'Minta setiap penawaran menyebutkan daftar titik dan parameter, metode, kalibrasi alat, kompetensi personel, serta format laporan agar perbandingan adil.',
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Pengukuran Lingkungan Kerja',
+  faqs: [
+    { q: 'Seberapa sering pengukuran lingkungan kerja harus dilakukan?', a: 'Frekuensi mengikuti ketentuan peraturan, tingkat risiko, dan perubahan proses. Pengukuran ulang juga diperlukan setelah perubahan mesin, bahan, atau tata letak, dan untuk memverifikasi efektivitas pengendalian.' },
+    { q: 'Apa itu NAB?', a: 'Nilai ambang batas adalah standar faktor bahaya di tempat kerja yang dapat diterima pekerja tanpa mengakibatkan penyakit atau gangguan kesehatan dalam pekerjaan sehari-hari untuk waktu tertentu. NAB tercantum dalam Permenaker 5/2018.' },
+    { q: 'Apakah pengukuran harus dilakukan saat produksi berjalan?', a: 'Ya, sebaiknya pada kondisi operasi normal agar hasil mewakili paparan sebenarnya. Kondisi saat pengukuran dicatat dalam laporan.' },
+    { q: 'Apakah hasil pengukuran bisa dipakai untuk audit SMK3?', a: 'Bisa, sepanjang pengukuran dilakukan oleh pihak yang berwenang dengan metode dan alat yang terkalibrasi, serta ditindaklanjuti dengan pengendalian.' },
+    { q: 'Apa beda pengukuran ini dengan pemantauan lingkungan untuk izin lingkungan?', a: 'Pengukuran lingkungan kerja menilai paparan pekerja di dalam tempat kerja. Pemantauan lingkungan untuk persetujuan lingkungan menilai dampak ke lingkungan sekitar seperti emisi cerobong, udara ambien, dan air limbah. Parameter dan bakunya berbeda.' },
+    { q: 'Apakah kantor juga perlu pengukuran?', a: 'Kantor juga tempat kerja. Pencahayaan, kualitas udara dalam ruangan, dan ergonomi stasiun kerja sering menjadi parameter yang relevan untuk kantor.' },
+    { q: 'Bagaimana jika hasil melebihi NAB?', a: 'Tetapkan pengendalian sesuai hierarki, mulai dari menghilangkan atau mengurangi sumber, pengendalian teknis, pengaturan waktu kerja, hingga APD yang tepat. Lakukan pengukuran ulang untuk memastikan pengendalian efektif dan pantau kesehatan pekerja terkait.' },
+    { q: 'Berapa lama laporan selesai?', a: 'Bergantung pada jumlah parameter dan kebutuhan analisis laboratorium. Parameter langsung baca lebih cepat dibanding parameter yang membutuhkan analisis sampel. Estimasi waktu dicantumkan dalam penawaran.' },
+  ],
+  ctaHeading: 'Dapatkan data paparan yang bisa dipertanggungjawabkan',
+  cta: 'Kirim denah, daftar proses, dan jumlah pekerja per area. Kami susun rencana titik ukur dan penawaran yang transparan.',
+  related: [
+    { href: '/program-pengendalian-kebisingan/', text: 'Program pengendalian kebisingan' },
+    { href: '/penilaian-risiko-ergonomi/', text: 'Penilaian risiko ergonomi' },
+    { href: '/pelatihan-higiene-industri-pasuruan-sidoarjo/', text: 'Pelatihan higiene industri Pasuruan dan Sidoarjo' },
+    { href: '/jasa-konsultan-smk3/', text: 'Konsultan SMK3' },
+    { href: '/jasa-riksa-uji-k3/', text: 'Riksa uji K3' },
+    { href: '/layanan/', text: 'Semua layanan' },
+  ],
+  sources: [
+    { text: 'Peraturan Menteri Ketenagakerjaan Nomor 5 Tahun 2018 tentang Keselamatan dan Kesehatan Kerja Lingkungan Kerja' },
+    { text: 'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja' },
+  ],
+};
+---
+<ServiceLayout page={page} />

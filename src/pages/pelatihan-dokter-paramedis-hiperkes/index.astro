@@ -1,0 +1,167 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'course',
+  title: 'Pelatihan Hiperkes Dokter & Paramedis K3 | Konsultan K3',
+  description: 'Pelatihan Hiperkes dan K3 bagi Dokter Perusahaan dan Paramedis (Perawat/Bidan) sesuai Permenakertrans 1/1976 & 1/1979. Syarat, silabus, dan sertifikasi.',
+  canonical: '/pelatihan-dokter-paramedis-hiperkes/',
+  label: 'Hiperkes Dokter & Paramedis',
+  parent: { href: '/pelatihan/', label: 'Pelatihan' },
+  eyebrow: 'Kesehatan Kerja / Higiene Perusahaan & K3',
+  h1: 'Pelatihan Hiperkes dan K3 bagi Dokter Perusahaan dan Paramedis',
+  intro: 'Dokter perusahaan dan tenaga paramedis (perawat maupun bidan) yang bertugas di klinik perusahaan, tambang, migas, konstruksi, dan manufaktur wajib memiliki sertifikat pelatihan Hiperkes dan K3. Program ini membekali tenaga medis untuk menyelenggarakan pelayanan kesehatan kerja, mengevaluasi hasil MCU berbasis risiko, mendiagnosis Penyakit Akibat Kerja (PAK), serta merancang program promotif-preventif di tempat kerja.',
+  image: '/assets/images/pelatihan-k3-rumah-sakit-bandung-hero.jpg',
+  imageAlt: 'Ilustrasi tenaga medis perusahaan mengikuti pembinaan Hiperkes dan kesehatan kerja',
+  highlights: ['Permenakertrans 1/1976 & 1/1979', 'Jalur Dokter & Jalur Paramedis', 'MCU, PAK & kesehatan kerja industri'],
+  primaryCta: 'Tanya Jadwal Hiperkes',
+  presetMessage: 'Halo Kak, saya mau tanya jadwal, syarat, dan biaya pelatihan Hiperkes dan K3 untuk Dokter atau Paramedis perusahaan.',
+  brief: 'Sebutkan kategori peserta (Dokter atau Paramedis/Perawat/Bidan), status (utusan perusahaan/klinik atau individu), jumlah peserta, dan kota.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'apa', nav: 'Apa itu Hiperkes',
+      heading: 'Apa itu Pelatihan Hiperkes dan K3 bagi Dokter dan Paramedis',
+      paragraphs: [
+        'Hiperkes (Higiene Perusahaan, Kesehatan, dan Keselamatan Kerja) adalah disiplin yang menghubungkan ilmu kedokteran dan kesehatan masyarakat dengan faktor bahaya di tempat kerja. Berbeda dengan praktik medis umum di rumah sakit yang berfokus pada pengobatan pasien, dokter dan paramedis perusahaan harus memahami paparan kebisingan, debu, bahan kimia, ergonomi, serta kelelahan shift agar dapat mencegah gangguan kesehatan sebelum terjadi.',
+        'Kewajiban latihan Hiperkes bagi dokter perusahaan diatur sejak Permenakertranskop Nomor PER.01/MEN/1976, sedangkan bagi tenaga paramedis perusahaan diatur dalam Permenakertrans Nomor PER.01/MEN/1979. Tanpa sertifikat Hiperkes, klinik perusahaan sering mendapat temuan pada audit SMK3 PP 50/2012, pemeriksaan pengawas ketenagakerjaan, maupun verifikasi kontrak medis di sektor migas dan pertambangan.',
+        'Pelatihan ini melayani dua kelompok sekaligus: perusahaan/klinik industri yang ingin memenuhi kepatuhan pelayanan kesehatan kerja, serta dokter, perawat, dan bidan yang ingin berkarier sebagai dokter perusahaan, site medic, atau occupational health nurse di industri.',
+      ],
+    },
+    {
+      id: 'jenjang', nav: 'Jenjang & jalur',
+      heading: 'Jenjang / Jenis Pelatihan Hiperkes: Jalur Dokter dan Jalur Paramedis',
+      paragraphs: [
+        'Penyelenggaraan pelatihan dipisahkan berdasarkan profesi medis karena cakupan kewenangan klinis dan regulasinya berbeda antara dokter dan paramedis.',
+      ],
+      table: {
+        headers: ['Jalur Program', 'Peserta Sasaran', 'Kewenangan & Manfaat Utama'],
+        rows: [
+          ['Hiperkes & K3 bagi Dokter Perusahaan', 'Dokter umum / dokter perusahaan / dokter klinik industri & provider MCU', 'Memenuhi syarat Permenakertrans 1/1976, dasar penyelenggaraan pelayanan kesehatan kerja, analisis fit-to-work & diagnosis PAK, serta syarat administratif pengajuan SKP Dokter Pemeriksa Kesehatan Tenaga Kerja sesuai ketentuan'],
+          ['Hiperkes & K3 bagi Paramedis Perusahaan', 'Perawat (D3/S1/Ners), Bidan, dan tenaga paramedis klinik/site medic', 'Memenuhi syarat Permenakertrans 1/1979, operasional klinik perusahaan, P3K lanjutan, pemantauan kesehatan pekerja, serta pengelolaan rekam medis kerja'],
+        ],
+      },
+      list: [
+        'Untuk tenaga non-medis di tempat kerja yang ditunjuk membantu pertolongan pertama saat kecelakaan, jalur yang tepat adalah Pelatihan Petugas P3K (Permenaker 15/2008), bukan Hiperkes.',
+        'Untuk rumah sakit yang ingin membangun sistem keselamatan seluruh fasilitas, program dapat dilengkapi dengan pelatihan K3 Rumah Sakit & Faskes.',
+      ],
+      links: [
+        { href: '/pelatihan-petugas-p3k-kemnaker-bnsp/', text: 'Pelatihan Petugas P3K untuk pekerja non-medis' },
+        { href: '/pelatihan-k3-rumah-sakit-faskes-bnsp/', text: 'Pelatihan K3 Rumah Sakit & Faskes' },
+      ],
+    },
+    {
+      id: 'hukum', nav: 'Dasar hukum',
+      heading: 'Dasar Hukum Pelatihan Hiperkes dan Pelayanan Kesehatan Kerja',
+      paragraphs: [
+        'Penyelenggaraan pembinaan dilaksanakan bersama lembaga penyelenggara dan PJK3 mitra berlisensi sesuai ketentuan Kementerian Ketenagakerjaan RI yang berlaku.',
+      ],
+      list: [
+        'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja (khususnya Pasal 8 mengenai pemeriksaan kesehatan tenaga kerja).',
+        'Peraturan Menteri Tenaga Kerja, Transmigrasi, dan Koperasi Nomor PER.01/MEN/1976 tentang Kewajiban Latihan Hiperkes Bagi Dokter Perusahaan.',
+        'Peraturan Menteri Tenaga Kerja dan Transmigrasi Nomor PER.01/MEN/1979 tentang Kewajiban Latihan Hygiene Perusahaan, Kesehatan dan Keselamatan Kerja Bagi Tenaga Para Medis Perusahaan.',
+        'Peraturan Menteri Tenaga Kerja dan Transmigrasi Nomor PER.02/MEN/1980 tentang Pemeriksaan Kesehatan Tenaga Kerja dalam Penyelenggaraan Keselamatan Kerja.',
+        'Peraturan Menteri Tenaga Kerja dan Transmigrasi Nomor PER.03/MEN/1982 tentang Pelayanan Kesehatan Kerja.',
+        'Peraturan Presiden Nomor 7 Tahun 2019 tentang Penyakit Akibat Kerja serta Permenaker Nomor 5 Tahun 2018 tentang K3 Lingkungan Kerja.',
+      ],
+    },
+    {
+      id: 'silabus', nav: 'Silabus',
+      heading: 'Silabus Pembelajaran Hiperkes Dokter & Paramedis',
+      paragraphs: [
+        'Kurikulum dirancang agar tenaga medis mampu menerjemahkan data lingkungan kerja menjadi keputusan klinis yang tepat bagi kesehatan pekerja.',
+      ],
+      table: {
+        headers: ['Kelompok Materi', 'Cakupan Pembahasan'],
+        rows: [
+          ['Kebijakan & Regulasi Kesehatan Kerja', 'UU 1/1970, Permenakertrans 1/1976, 1/1979, 2/1980, 3/1982, Perpres 7/2019 tentang PAK, kelembagaan P2K3'],
+          ['Higiene Industri & Faktor Bahaya', 'Faktor fisika (kebisingan, getaran, iklim kerja, radiasi), kimia (debu, pelarut, logam berat), biologi, ergonomi, dan psikososial (Permenaker 5/2018)'],
+          ['Pemeriksaan Kesehatan Tenaga Kerja (MCU)', 'Perancangan paket MCU awal, berkala, dan khusus berbasis hazard mapping; penentuan status fit-to-work dan return-to-work'],
+          ['Penyakit Akibat Kerja (PAK)', 'Tujuh langkah diagnosis klinis PAK, hubungan pajanan dengan gangguan kesehatan, pelaporan dan manfaat jaminan kecelakaan kerja'],
+          ['Toksikologi Industri & Biomonitoring', 'Jalur paparan bahan toksik, pemantauan biologis (biological exposure indices), pencegahan keracunan kerja'],
+          ['Ergonomi, Gizi Kerja & Fatigue', 'Pencegahan gangguan otot-rangka (MSDs), manajemen kelelahan kerja shift, gizi dan hidrasi pekerja di area panas'],
+          ['P3K, Kegawatdaruratan & Klinik Kerja', 'Pengelolaan klinik perusahaan, respons trauma industri, luka bakar kimia, evakuasi medis (medevac), dan pelaporan bulanan kesehatan kerja'],
+          ['Studi Kasus & Evaluasi', 'Kunjungan/observasi perusahaan atau studi kasus penilaian risiko kesehatan kerja, penyusunan makalah, serta ujian evaluasi'],
+        ],
+      },
+      links: [
+        { href: '/penyakit-akibat-kerja/', text: 'Baca panduan lengkap Penyakit Akibat Kerja (PAK)' },
+        { href: '/pengukuran-lingkungan-kerja/', text: 'Pengukuran faktor bahaya lingkungan kerja Permenaker 5/2018' },
+      ],
+    },
+    {
+      id: 'alur', nav: 'Alur & ujian',
+      heading: 'Alur Pelatihan dan Ujian Sertifikasi Hiperkes',
+      list: [
+        'Pendaftaran dan verifikasi ijazah profesi medis (Dokter, Perawat, atau Bidan).',
+        'Pembinaan materi Hiperkes dan K3 (tersedia kelas tatap muka maupun kombinasi sesuai ketentuan penyelenggara resmi).',
+        'Pembahasan studi kasus lingkungan kerja, MCU berbasis risiko, dan diagnosis PAK.',
+        'Evaluasi pemahaman (pre-test, post-test, dan tugas/seminar sesuai ketentuan kurikulum).',
+        'Penerbitan sertifikat Hiperkes dan K3 resmi setelah peserta memenuhi kehadiran dan kelulusan evaluasi.',
+      ],
+      paragraphs: [
+        'Khusus bagi dokter yang akan mengajukan SKP Dokter Pemeriksa Kesehatan Tenaga Kerja untuk menandatangani laporan MCU sesuai Permenaker 2/1980, sertifikat Hiperkes ini merupakan salah satu prasyarat utama yang dilampirkan dalam permohonan ke Kementerian Ketenagakerjaan RI.',
+      ],
+    },
+    {
+      id: 'syarat', nav: 'Persyaratan',
+      heading: 'Persyaratan Peserta Pelatihan Hiperkes',
+      table: {
+        headers: ['Persyaratan', 'Jalur Dokter Perusahaan', 'Jalur Paramedis Perusahaan'],
+        rows: [
+          ['Latar belakang pendidikan', 'Lulusan Profesi Dokter (ijazah dokter / surat keterangan lulus profesi sesuai ketentuan batch)', 'Lulusan D3/D4/S1 Keperawatan, Ners, Kebidanan, atau tenaga paramedis relevan'],
+          ['Identitas & dokumen', 'Fotokopi KTP, ijazah profesi dokter, STR (bila sudah memiliki), pas foto formal', 'Fotokopi KTP, ijazah terakhir, STR (bila sudah memiliki), pas foto formal'],
+          ['Status peserta', 'Terbuka bagi dokter perusahaan/klinik maupun dokter individu yang mempersiapkan karier K3', 'Terbuka bagi paramedis perusahaan/site medic maupun individu'],
+        ],
+      },
+      paragraphs: [
+        'Konfirmasikan ketentuan terbaru terkait format berkas dan apakah peserta lulusan baru yang sedang memproses STR dapat mendaftar pada gelombang yang dipilih.',
+      ],
+    },
+    {
+      id: 'kepatuhan-klinik', nav: 'Kepatuhan perusahaan',
+      heading: 'Kewajiban Perusahaan Terkait Pelayanan Kesehatan Kerja',
+      paragraphs: [
+        'Banyak perusahaan sudah rutin mengadakan Medical Check-Up (MCU) tahunan, tetapi belum memenuhi syarat formal Permenakertrans 2/1980 dan 3/1982: paket MCU tidak disesuaikan dengan paparan bahaya tiap bagian (misalnya pekerja bising tanpa audiometri atau pekerja debu tanpa spirometri), dokter pemeriksa belum memiliki kewenangan yang sesuai, atau hasil MCU hanya disimpan tanpa program tindak lanjut.',
+        'Dengan dokter dan paramedis yang terlatih Hiperkes, perusahaan dapat menghubungkan data pengukuran lingkungan kerja, program konservasi pendengaran, penilaian ergonomi, dan statistik kesehatan kerja menjadi satu sistem pencegahan yang utuh.',
+      ],
+      links: [
+        { href: '/program-pengendalian-kebisingan/', text: 'Program pengendalian kebisingan & konservasi pendengaran' },
+        { href: '/penilaian-risiko-ergonomi/', text: 'Penilaian risiko ergonomi stasiun kerja' },
+        { href: '/jasa-konsultan-smk3/', text: 'Pendampingan audit SMK3 PP 50/2012' },
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Pelatihan Hiperkes',
+  faqs: [
+    { q: 'Apakah sertifikat Hiperkes berlaku seumur hidup atau perlu diperpanjang?', a: 'Sertifikat pelatihan Hiperkes sendiri merupakan bukti telah mengikuti latihan wajib, sedangkan kewenangan administratif tertentu seperti SKP Dokter Pemeriksa Kesehatan Tenaga Kerja memiliki masa berlaku dan ketentuan perpanjangan tersendiri dari Kemnaker RI. Pastikan status ketentuan terbaru saat mengajukan SKP.' },
+    { q: 'Apakah dokter umum yang belum bekerja di perusahaan boleh mengikuti pelatihan Hiperkes?', a: 'Boleh. Banyak dokter dan perawat individu mengambil pelatihan Hiperkes sebagai bekal melamar posisi dokter perusahaan, dokter klinik provider MCU, atau tenaga medis site di sektor migas dan tambang.' },
+    { q: 'Apakah bidan atau tenaga kesehatan masyarakat (SKM) bisa masuk jalur Hiperkes Paramedis?', a: 'Bidan umumnya termasuk dalam kategori tenaga paramedis untuk jalur Hiperkes Paramedis, sedangkan lulusan SKM (non-klinis) biasanya lebih tepat diarahkan ke Ahli K3 Umum atau Higiene Industri Muda (HIMU) sesuai ketentuan penyelenggaraan. Konfirmasikan ijazah Anda sebelum mendaftar.' },
+    { q: 'Apakah pelatihan Hiperkes tersedia dalam format daring/online atau tatap muka?', a: 'Format penyelenggaraan (tatap muka, blended, atau daring) mengikuti kebijakan resmi lembaga penyelenggara pada periode berjalan. Hubungi kami untuk mengecek format batch terdekat.' },
+    { q: 'Apa beda sertifikat Hiperkes Dokter dengan SKP Dokter Pemeriksa Kesehatan Tenaga Kerja?', a: 'Sertifikat Hiperkes adalah bukti kelulusan pelatihan wajib bagi dokter perusahaan. SKP Dokter Pemeriksa Kesehatan Tenaga Kerja adalah surat penunjukan lanjutan dari Kemnaker RI agar dokter berwenang melaksanakan dan menandatangani pemeriksaan kesehatan tenaga kerja sesuai Permenaker 2/1980.' },
+    { q: 'Apakah perusahaan jasa MCU (laboratorium klinik) wajib memiliki dokter bersertifikat Hiperkes?', a: 'Ya. Penyedia layanan pemeriksaan kesehatan tenaga kerja (PJK3 bidang kesehatan kerja) wajib didukung dokter yang memiliki kompetensi Hiperkes dan penunjukan sesuai ketentuan agar laporan MCU sah untuk audit K3.' },
+    { q: 'Apakah tersedia pelatihan in-house Hiperkes untuk grup rumah sakit atau klinik korporasi?', a: 'Bisa dikoordinasikan bila jumlah dokter atau paramedis dalam satu grup perusahaan/jaringan klinik mencukupi kuota penyelenggaraan resmi.' },
+    { q: 'Bagaimana cara memeriksa jadwal dan mendaftar pelatihan Hiperkes 2027?', a: 'Hubungi tim kami melalui WhatsApp atau lihat daftar program di halaman Jadwal Pelatihan K3 2027 untuk informasi gelombang terbaru dan rincian berkas pendaftaran.' },
+  ],
+  ctaHeading: 'Penuhi kompetensi Hiperkes untuk klinik dan pelayanan kesehatan kerja Anda',
+  cta: 'Sebutkan kategori peserta (Dokter atau Paramedis), jumlah orang, dan kota. Kami bantu cek persyaratan berkas dan informasikan jadwal gelombang terdekat.',
+  related: [
+    { href: '/pelatihan-k3-rumah-sakit-faskes-bnsp/', text: 'Pelatihan K3 Rumah Sakit & Faskes' },
+    { href: '/pelatihan-petugas-p3k-kemnaker-bnsp/', text: 'Pelatihan Petugas P3K' },
+    { href: '/pelatihan-higiene-industri-muda-himu-bnsp/', text: 'Pelatihan Higiene Industri Muda (HIMU)' },
+    { href: '/penyakit-akibat-kerja/', text: 'Panduan Penyakit Akibat Kerja (PAK)' },
+    { href: '/pengukuran-lingkungan-kerja/', text: 'Pengukuran Lingkungan Kerja' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal Pelatihan K3 2027' },
+    { href: '/biaya-pelatihan-k3/', text: 'Komponen Biaya Pelatihan K3' },
+    { href: '/pelatihan/', text: 'Katalog Pelatihan K3' },
+  ],
+  sources: [
+    { text: 'Peraturan Menteri Tenaga Kerja, Transmigrasi, dan Koperasi Nomor PER.01/MEN/1976 tentang Kewajiban Latihan Hiperkes Bagi Dokter Perusahaan' },
+    { text: 'Peraturan Menteri Tenaga Kerja dan Transmigrasi Nomor PER.01/MEN/1979 tentang Kewajiban Latihan Hiperkes Bagi Tenaga Para Medis Perusahaan' },
+    { text: 'Peraturan Menteri Tenaga Kerja dan Transmigrasi Nomor PER.02/MEN/1980 tentang Pemeriksaan Kesehatan Tenaga Kerja' },
+    { text: 'Peraturan Menteri Tenaga Kerja dan Transmigrasi Nomor PER.03/MEN/1982 tentang Pelayanan Kesehatan Kerja' },
+    { text: 'Peraturan Presiden Nomor 7 Tahun 2019 tentang Penyakit Akibat Kerja' },
+  ],
+};
+---
+<ServiceLayout page={page} />

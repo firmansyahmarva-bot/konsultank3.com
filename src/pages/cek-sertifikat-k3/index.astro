@@ -1,0 +1,146 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'info',
+  title: 'Cara Cek Keaslian Sertifikat K3 Resmi | Konsultan K3',
+  description: 'Panduan cara cek keaslian sertifikat, Lisensi K3 (SIO), dan SKP Kemnaker RI serta sertifikat kompetensi BNSP lewat kanal resmi. Kenali ciri sertifikat palsu.',
+  canonical: '/cek-sertifikat-k3/',
+  label: 'Cek Sertifikat K3',
+  parent: { href: '/pelatihan/', label: 'Pelatihan' },
+  eyebrow: 'Panduan Verifikasi HRD, HSE & Pekerja',
+  h1: 'Cara Cek Keaslian Sertifikat, Lisensi K3 (SIO), SKP Kemnaker & BNSP',
+  intro: 'Sertifikat K3 palsu atau diterbitkan lembaga tidak berizin adalah risiko serius bagi perusahaan: menggugurkan audit SMK3, membatalkan prakualifikasi CSMS, hingga menimbulkan tanggung jawab hukum saat terjadi kecelakaan kerja. Gunakan panduan praktis ini untuk memverifikasi keabsahan sertifikat Kemnaker RI, sertifikat kompetensi BNSP, dan legalitas penyelenggaranya.',
+  image: '/assets/images/hero-safety-officer.jpg',
+  imageAlt: 'Ilustrasi verifikasi dokumen sertifikat dan lisensi keselamatan kerja',
+  highlights: ['Verifikasi kanal resmi Kemnaker', 'Verifikasi LSP & sertifikat BNSP', 'Kenali ciri sertifikat palsu'],
+  primaryCta: 'Tanya Verifikasi & Pelatihan Resmi',
+  presetMessage: 'Halo Kak, saya mau konsultasi soal keabsahan skema sertifikasi K3 atau perpanjangan lisensi K3.',
+  brief: 'Ingin memastikan skema apa yang sah untuk posisi tertentu, atau perlu memperpanjang SIO/SKP yang mendekati kedaluwarsa? Tanyakan ke tim kami.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'jenis-dokumen', nav: 'Jenis dokumen K3',
+      heading: 'Kenali Perbedaan Jenis Sertifikat dan Lisensi K3 di Indonesia',
+      paragraphs: [
+        'Sebelum memeriksa keaslian dokumen, tim HRD dan pengadaan perlu membedakan jenis dokumen K3 yang sah sesuai kegunaannya. Tidak jarang pelamar kerja atau kontraktor melampirkan "sertifikat kehadiran pelatihan" biasa untuk posisi yang secara hukum mensyaratkan Lisensi K3 (SIO) atau SKP dari Kemnaker RI.',
+      ],
+      table: {
+        headers: ['Jenis Dokumen', 'Instansi Penerbit', 'Kegunaan Hukum / Audit', 'Masa Berlaku Umum'],
+        rows: [
+          ['Sertifikat Pembinaan K3', 'Kementerian Ketenagakerjaan RI', 'Bukti lulus pembinaan (mis. Calon Ahli K3 Umum/Spesialis, Auditor, Operator)', 'Sertifikat pembinaan tidak kedaluwarsa; kewenangan operasional tetap mengacu pada SKP/Lisensi'],
+          ['SKP & Kartu Kewenangan Ahli K3', 'Kementerian Ketenagakerjaan RI', 'Bukti penunjukan resmi Ahli K3 pada perusahaan tertentu (Umum, Kebakaran, Listrik, Kimia, PAA, PUBT, Lift)', 'Umumnya 3 tahun dan dapat diperpanjang'],
+          ['Lisensi K3 (SIO / Petugas / Teknisi)', 'Kementerian Ketenagakerjaan RI', 'Kewenangan mengoperasikan alat atau bertugas sebagai petugas/teknisi K3 (Forklift, Crane, Boiler, P3K, Listrik, Ruang Terbatas, Kebakaran)', 'Umumnya 5 tahun dan dapat diperpanjang'],
+          ['Sertifikat Kompetensi Kerja', 'BNSP (melalui LSP terlisensi)', 'Pengakuan kompetensi profesi berbasis SKKNI (POP, Ahli K3 Konstruksi, HIMU, H2S, K3RS, K3 Lab, PPPA/PPPU)', 'Umumnya 3 tahun dan dapat disertifikasi ulang'],
+          ['Sertifikat Kehadiran / Internal', 'Lembaga training atau perusahaan', 'Bukti telah mengikuti pelatihan non-lisensi (mis. awareness, RCA, safety leadership, internal auditor)', 'Sesuai kebijakan perusahaan/standar terkait'],
+        ],
+      },
+    },
+    {
+      id: 'cek-kemnaker', nav: 'Cek Kemnaker RI',
+      heading: 'Langkah Mengecek Keaslian Sertifikat, Lisensi K3 (SIO) & SKP Kemnaker RI',
+      paragraphs: [
+        'Kementerian Ketenagakerjaan RI telah mendigitalisasi layanan K3 melalui portal resmi di bawah domain pemerintah kemnaker.go.id (termasuk layanan informasi K3 seperti TemanK3 yang dikelola Ditjen Binwasnaker & K3). Untuk memverifikasi dokumen Kemnaker milik kandidat atau kontraktor, ikuti langkah berikut:',
+      ],
+      list: [
+        'Pindai QR code resmi pada sertifikat elektronik, Lisensi K3 (SIO), atau SKP. Pastikan alamat tujuan pindaian benar-benar berada pada domain resmi pemerintah Indonesia berakhiran .go.id (bukan domain pribadi, blog, atau layanan pemendek tautan yang mencurigakan).',
+        'Cocokkan data yang tampil pada sistem resmi dengan dokumen fisik/PDF: nama lengkap pemegang, NIK/identitas (bila ditampilkan), nomor registrasi sertifikat/lisensi, bidang & kelas kewenangan (misalnya Forklift Kelas II vs Kelas I), serta tanggal terbit dan tanggal kedaluwarsa.',
+        'Khusus SKP Ahli K3, periksa nama perusahaan yang tercantum pada SKP. SKP melekat pada perusahaan pengusul; bila Ahli K3 berpindah perusahaan, wajib diajukan pembaruan/mutasi SKP agar sah untuk P2K3 di perusahaan baru.',
+        'Periksa daftar PJK3 penyelenggara pembinaan pada portal resmi kemnaker.go.id untuk memastikan lembaga penyelenggara benar memiliki Surat Keputusan Penunjukan (SKP) PJK3 yang aktif pada bidang pembinaan tersebut.',
+        'Untuk dokumen terbitan lama sebelum penerapan QR code elektronik, verifikasi dapat dilakukan dengan menghubungi PJK3 penyelenggara awal atau mengajukan konfirmasi resmi ke instansi ketenagakerjaan terkait.',
+      ],
+    },
+    {
+      id: 'cek-bnsp', nav: 'Cek BNSP',
+      heading: 'Langkah Mengecek Keaslian Sertifikat Kompetensi BNSP',
+      paragraphs: [
+        'Sertifikat kompetensi kerja berlogo Garuda diterbitkan oleh Badan Nasional Sertifikasi Profesi (BNSP) melalui Lembaga Sertifikasi Profesi (LSP) yang memiliki lisensi aktif. Untuk memeriksa keabsahannya:',
+      ],
+      list: [
+        'Kunjungi situs resmi BNSP di bnsp.go.id untuk mengecek status lisensi LSP penerbit serta ruang lingkup skema kompetensi yang diizinkan pada LSP tersebut.',
+        'Periksa elemen penting pada fisik/salinan sertifikat: logo Garuda, nomor seri blanko, nomor registrasi kompetensi, nama lengkap pemegang, judul skema kompetensi beserta unit kompetensi di halaman belakang, tanda tangan ketua/pengurus LSP, dan tanggal terbit.',
+        'Gunakan fitur verifikasi/pencarian data pemegang sertifikat pada kanal resmi BNSP (bnsp.go.id) atau portal verifikasi resmi milik LSP penerbit yang terdaftar di BNSP.',
+        'Pastikan masa berlaku sertifikat kompetensi (umumnya 3 tahun sejak diterbitkan) masih aktif saat digunakan untuk tender, mobilisasi proyek, atau audit.',
+      ],
+    },
+    {
+      id: 'ciri-palsu', nav: 'Ciri palsu',
+      heading: 'Ciri-Ciri Sertifikat K3 Mencurigakan atau Palsu yang Wajib Diwaspadai',
+      paragraphs: [
+        'Tim HRD, HSE, dan procurement kontraktor (CSMS) sering menemukan dokumen bermasalah saat verifikasi massal. Waspadai tanda-tanda berikut:',
+      ],
+      table: {
+        headers: ['Tanda Bahaya', 'Penjelasan & Risiko'],
+        rows: [
+          ['QR code mengarah ke domain non-.go.id', 'Tautan pindaian menuju situs web tak dikenal, Google Drive pribadi, atau situs tiruan yang menyerupai portal pemerintah'],
+          ['Sertifikat terbit tanpa kehadiran/ujian', 'Pemegang dokumen mengaku tidak pernah mengikuti pembinaan, praktik, atau asesmen resmi'],
+          ['Ketidaksesuaian nomenklatur regulasi', 'Misalnya mencantumkan "Forklift Kelas III" pada terbitan terbaru padahal Permenaker 8/2020 hanya mengenal Kelas I dan II untuk forklift'],
+          ['Kualitas tata letak & data janggal', 'Font nama/nomor registrasi berbeda warna atau miring (indikasi edit gambar), tanggal terbit di hari libur, atau tanda tangan terpotong'],
+          ['PJK3 / LSP tidak terdaftar atau izin mati', 'Nama penyelenggara tidak ditemukan pada direktori PJK3 Kemnaker atau direktori LSP BNSP'],
+          ['SKP masih atas nama perusahaan lama', 'Bukan sertifikat palsu, tetapi tidak sah dipakai untuk legalitas P2K3/penunjukan di perusahaan baru sebelum dimutasi'],
+        ],
+      },
+    },
+    {
+      id: 'tidak-ditemukan', nav: 'Jika data tidak muncul',
+      heading: 'Apa yang Harus Dilakukan Jika Nomor Sertifikat Tidak Ditemukan',
+      paragraphs: [
+        'Data yang belum tampil saat dicek tidak otomatis berarti dokumen palsu, tetapi harus diklarifikasi sebelum personel diizinkan bekerja pada tugas berisiko tinggi atau dokumen dipakai untuk audit.',
+      ],
+      list: [
+        'Periksa ulang ketepatan penulisan nomor registrasi, spasi, tanda garis miring, atau huruf besar/kecil saat memasukkan data pencarian.',
+        'Pastikan apakah dokumen terbitan sangat baru (masih dalam tahap sinkronisasi sistem) atau terbitan lama sebelum sistem digitalisasi penuh.',
+        'Hubungi lembaga PJK3 atau LSP penyelenggara yang tercantum pada sertifikat dengan melampirkan foto dokumen untuk meminta surat klarifikasi tertulis.',
+        'Bila penyelenggara tidak dapat dihubungi atau menolak memberikan bukti pelaporan resmi ke Kemnaker/BNSP, tunda penempatan personel pada pekerjaan wajib lisensi dan lakukan pembinaan ulang melalui jalur resmi.',
+      ],
+    },
+    {
+      id: 'sop-hrd', nav: 'SOP verifikasi HRD',
+      heading: 'Praktik Terbaik Verifikasi Sertifikat untuk HRD & CSMS Kontraktor',
+      paragraphs: [
+        'Membangun SOP verifikasi sederhana jauh lebih murah dibanding menghadapi temuan pengawas ketenagakerjaan atau insiden yang melibatkan operator tidak berlisensi.',
+      ],
+      list: [
+        'Wajibkan verifikasi QR code / portal resmi sebelum menandatangani kontrak kerja operator alat berat, teknisi listrik, petugas ruang terbatas, atau Ahli K3.',
+        'Simpan daftar induk (matrix) seluruh sertifikat, SIO, dan SKP karyawan beserta pengingat otomatis 90 hari sebelum masa berlaku berakhir.',
+        'Terapkan aturan verifikasi yang sama pada seluruh personel kontraktor sebelum menerbitkan izin masuk kerja (site pass) dalam proses CSMS.',
+        'Pastikan setiap rencana pelatihan baru perusahaan selalu menanyakan nama PJK3/LSP penerbit yang berizin resmi sebelum menerbitkan PO.',
+      ],
+      links: [
+        { href: '/contractor-safety-management-system-csms/', text: 'Layanan penyusunan sistem CSMS kontraktor' },
+        { href: '/audit-kepatuhan-regulasi-k3/', text: 'Audit kepatuhan regulasi dan matriks kompetensi K3' },
+        { href: '/biaya-pelatihan-k3/', text: 'Cara memilih penyelenggara pelatihan resmi & aman' },
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Cek Keaslian Sertifikat K3',
+  faqs: [
+    { q: 'Apakah KonsultanK3.com memiliki database untuk mengecek semua sertifikat di Indonesia?', a: 'Tidak. Database resmi sertifikat dan lisensi K3 berada di Kementerian Ketenagakerjaan RI (kemnaker.go.id) dan BNSP (bnsp.go.id). Halaman ini adalah panduan independen agar HRD, HSE, dan pekerja tahu cara memeriksa keasliannya secara tepat.' },
+    { q: 'Apakah sertifikat K3 yang tidak memiliki QR code pasti palsu?', a: 'Tidak selalu. Sertifikat dan SIO terbitan beberapa tahun lalu (sebelum digitalisasi penuh) belum dilengkapi QR code elektronik. Keabsahannya dapat diverifikasi melalui PJK3 penyelenggara awal atau konfirmasi ke instansi ketenagakerjaan.' },
+    { q: 'Bagaimana membedakan sertifikat K3 resmi Kemnaker dengan sertifikat pelatihan biasa?', a: 'Sertifikat pembinaan resmi Kemnaker diterbitkan dan ditandatangani pejabat berwenang Kementerian Ketenagakerjaan RI (bukan hanya kop dan tanda tangan lembaga pelatihan), serta dilengkapi jalur penerbitan SKP atau Lisensi K3.' },
+    { q: 'Apakah sertifikat BNSP bisa menggantikan SIO Forklift atau SKP Ahli K3 Umum Kemnaker?', a: 'Tidak otomatis saling menggantikan. Untuk kewajiban yang secara eksplisit diatur dalam Permenaker (seperti SKP Ahli K3 Umum sebagai sekretaris P2K3 atau Lisensi K3/SIO operator pesawat angkat-angkut dan boiler), perusahaan tetap harus memenuhi ketentuan Kemnaker RI.' },
+    { q: 'Berapa lama masa berlaku SIO, SKP Ahli K3, dan sertifikat BNSP?', a: 'Secara umum Lisensi K3 (SIO/Petugas/Teknisi) Kemnaker berlaku 5 tahun, SKP Ahli K3 berlaku 3 tahun, dan Sertifikat Kompetensi BNSP berlaku 3 tahun. Selalu cek tanggal berlaku yang tercetak pada masing-masing dokumen.' },
+    { q: 'Apa risiko hukum bagi perusahaan jika menerima karyawan atau kontraktor ber-SIO palsu?', a: 'Selain menjadi temuan berat dalam audit SMK3 dan pengawasan ketenagakerjaan, bila terjadi kecelakaan kerja, perusahaan dinilai lalai mempekerjakan tenaga kerja yang tidak berwenang sesuai UU 1/1970 dan peraturan teknis terkait.' },
+    { q: 'Bagaimana jika kartu SIO atau sertifikat asli saya hilang atau rusak?', a: 'Segera siapkan laporan kehilangan (bila hilang) dan bukti salinan/nomor registrasi, lalu koordinasikan pengurusan penerbitan pengganti atau duplikat melalui PJK3/LSP penerbit awal sesuai prosedur instansi terkait.' },
+    { q: 'Bagaimana memastikan pelatihan yang akan kami ikuti benar-benar resmi?', a: 'Tanyakan secara terbuka sebelum mendaftar: siapa PJK3 berlisensi Kemnaker atau LSP berlisensi BNSP penyelenggaranya, cek namanya di direktori resmi pemerintah, dan pastikan mekanisme evaluasi/ujian dilaksanakan sesuai aturan.' },
+  ],
+  ctaHeading: 'Perlu pelatihan resmi atau bantuan audit matriks sertifikat tim Anda?',
+  cta: 'Hubungi tim kami untuk memastikan skema sertifikasi yang sah sesuai regulasi, merencanakan perpanjangan SIO/SKP, atau menjadwalkan pelatihan resmi bersama PJK3 & LSP mitra.',
+  related: [
+    { href: '/pelatihan/', text: 'Katalog Pelatihan Resmi Kemnaker & BNSP' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal Pelatihan K3 2027' },
+    { href: '/biaya-pelatihan-k3/', text: 'Panduan Biaya & Memilih Penyelenggara Resmi' },
+    { href: '/pelatihan-ahli-k3-umum/', text: 'Pelatihan Ahli K3 Umum Kemnaker' },
+    { href: '/pelatihan-sio-operator-forklift/', text: 'Pelatihan SIO Operator Forklift' },
+    { href: '/audit-kepatuhan-regulasi-k3/', text: 'Audit Kepatuhan Regulasi K3' },
+    { href: '/faq/', text: 'FAQ Lengkap K3' },
+  ],
+  sources: [
+    { href: 'https://kemnaker.go.id', text: 'Portal Resmi Kementerian Ketenagakerjaan RI (kemnaker.go.id)' },
+    { href: 'https://bnsp.go.id', text: 'Portal Resmi Badan Nasional Sertifikasi Profesi (bnsp.go.id)' },
+    { text: 'Peraturan Menteri Tenaga Kerja Nomor PER.04/MEN/1995 tentang Perusahaan Jasa K3 (PJK3)' },
+    { text: 'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja' },
+  ],
+};
+---
+<ServiceLayout page={page} />
