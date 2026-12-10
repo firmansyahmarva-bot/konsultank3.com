@@ -1,143 +1,218 @@
 ---
-import ServiceLayout from '../../layouts/ServiceLayout.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { waLink, WA_DISPLAY } from '../../data/contact.js';
+import { industryGroups, industryHubs } from '../../data/industries/index.js';
 
-const page = {
-  kind: 'hub',
-  title: 'Solusi K3 per Industri di Indonesia | Konsultan K3',
-  description: 'Program pelatihan dan konsultasi K3 per sektor: migas, pertambangan, konstruksi, manufaktur, kimia, rumah sakit, pembangkit listrik, logistik, dan gedung.',
-  canonical: '/industri/',
-  label: 'Industri',
-  eyebrow: 'Solusi K3 per sektor industri',
-  h1: 'Solusi Pelatihan dan Konsultasi K3 Sesuai Risiko Industri Anda',
-  intro: 'Setiap sektor punya bahaya dominan, regulasi khusus, dan tuntutan pemilik proyek yang berbeda. Halaman ini memetakan kewajiban kompetensi dan layanan K3 yang paling sering dibutuhkan per industri, sehingga tim HSE dan HRD bisa menyusun rencana tahunan tanpa melewatkan kewajiban penting.',
-  image: '/assets/images/hero-safety-officer.jpg',
-  imageAlt: 'Ilustrasi petugas K3 di lingkungan industri',
-  highlights: ['Pemetaan kewajiban per sektor', 'Pelatihan + konsultasi terpadu', 'Kemnaker RI & BNSP'],
-  primaryCta: 'Konsultasi Kebutuhan Sektor Anda',
-  presetMessage: 'Halo Kak, saya mau konsultasi kebutuhan pelatihan dan sistem K3 sesuai industri perusahaan kami.',
-  brief: 'Sebutkan sektor, jenis kegiatan utama, jumlah pekerja, dan lokasi. Kami bantu menyusun daftar prioritas kompetensi dan layanan untuk tahun anggaran 2027.',
-  updated: 'Desember 2026',
-  sections: [
+const title = 'Solusi K3 untuk 10 Sektor Industri | Konsultan K3';
+const description = 'Program pelatihan K3 Kemnaker dan BNSP serta konsultasi SMK3, ISO 45001, SMKP, SMKK, dan riksa uji untuk 10 sektor industri utama Indonesia.';
+const canonical = '/industri/';
+const presetMessage = 'Halo Kak, saya mau konsultasi kebutuhan pelatihan dan sistem K3 sesuai sektor industri perusahaan kami.';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
     {
-      id: 'migas', nav: 'Migas & petrokimia',
-      heading: 'Minyak dan gas, kilang, serta petrokimia',
-      paragraphs: [
-        'Bahaya utama berasal dari pelepasan hidrokarbon, gas beracun H2S, kebakaran dan ledakan, ruang terbatas pada tangki dan vessel, serta pekerjaan panas. Pemilik kontrak umumnya mensyaratkan CSMS, kajian keselamatan proses, dan personel bersertifikat sebelum mobilisasi.',
-      ],
-      cards: [
-        { href: '/pelatihan-petugas-gas-beracun-h2s-bnsp/', tag: 'Pelatihan', title: 'Petugas Gas Beracun H2S', desc: 'Kompetensi deteksi dan respons gas H2S.' },
-        { href: '/pelatihan-k3-ruang-terbatas/', tag: 'Pelatihan', title: 'K3 Ruang Terbatas', desc: 'Masuk tangki, vessel, dan saluran secara aman.' },
-        { href: '/pelatihan-spill-response-b3-oil-spill-drill/', tag: 'Pelatihan', title: 'Spill Response & Oil Spill Drill', desc: 'Respons tumpahan minyak dan B3.' },
-        { href: '/jasa-konsultasi-hazop/', tag: 'Konsultasi', title: 'Studi HAZOP / HAZID', desc: 'Kajian risiko proses untuk desain dan modifikasi.' },
-        { href: '/contractor-safety-management-system-csms/', tag: 'Konsultasi', title: 'CSMS Kontraktor', desc: 'Prakualifikasi dan pengawasan vendor.' },
-        { href: '/emergency-response-plan/', tag: 'Konsultasi', title: 'Emergency Response Plan', desc: 'Prosedur dan drill keadaan darurat.' },
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Beranda', item: 'https://konsultank3.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Industri', item: 'https://konsultank3.com/industri/' },
       ],
     },
     {
-      id: 'tambang', nav: 'Tambang & smelter',
-      heading: 'Pertambangan mineral, batubara, dan smelter',
-      paragraphs: [
-        'Kegiatan tambang berada di bawah rezim keselamatan pertambangan Minerba dengan SMKP, kewajiban pengawas operasional, dan pengoperasian alat berat dalam jumlah besar. Kawasan smelter seperti di Sulawesi menambah risiko panas, logam cair, dan bahan kimia proses.',
-      ],
-      cards: [
-        { href: '/pelatihan-pop-pertambangan-bnsp/', tag: 'Pelatihan', title: 'POP Pertambangan', desc: 'Pengawas operasional pertama sesuai skema BNSP.' },
-        { href: '/pelatihan-sio-alat-berat-kendari-morowali/', tag: 'Pelatihan', title: 'SIO Alat Berat Kendari & Morowali', desc: 'Operator alat berat untuk kawasan tambang dan smelter.' },
-        { href: '/pendampingan-smkp-minerba/', tag: 'Konsultasi', title: 'Pendampingan SMKP Minerba', desc: 'Penerapan sistem manajemen keselamatan pertambangan.' },
-        { href: '/penyusunan-dokumen-smkp-kontraktor-tambang/', tag: 'Konsultasi', title: 'Dokumen SMKP Kontraktor', desc: 'Dokumen SMKP untuk kontraktor IUJP.' },
-        { href: '/pengukuran-lingkungan-kerja/', tag: 'Konsultasi', title: 'Pengukuran Lingkungan Kerja', desc: 'Debu, kebisingan, dan iklim kerja di area operasi.' },
-      ],
+      '@type': 'CollectionPage',
+      '@id': 'https://konsultank3.com/industri/#page',
+      name: 'Solusi Pelatihan dan Konsultasi K3 untuk 10 Sektor Industri Indonesia',
+      description,
+      url: 'https://konsultank3.com/industri/',
+      hasPart: industryHubs.map((s) => ({
+        '@type': 'WebPage',
+        name: s.h1,
+        url: `https://konsultank3.com/industri/${s.slug}/`,
+      })),
     },
-    {
-      id: 'konstruksi', nav: 'Konstruksi',
-      heading: 'Konstruksi gedung, infrastruktur, dan EPC',
-      paragraphs: [
-        'Proyek konstruksi wajib menerapkan SMKK berdasarkan Permen PUPR 10/2021, termasuk RKK pada dokumen tender. Bahaya terbesar adalah jatuh dari ketinggian, runtuhnya struktur, alat angkat, dan listrik sementara.',
-      ],
-      cards: [
-        { href: '/smkk-konstruksi/', tag: 'Konsultasi', title: 'SMKK Konstruksi', desc: 'RKK, RMPK, dan sistem keselamatan proyek.' },
-        { href: '/pelatihan-ahli-k3-konstruksi-muda-madya/', tag: 'Pelatihan', title: 'Ahli K3 Konstruksi', desc: 'Jenjang muda dan madya skema BNSP.' },
-        { href: '/pelatihan-k3-ketinggian-tkbt/', tag: 'Pelatihan', title: 'K3 Bekerja di Ketinggian', desc: 'TKPK, TKBT 1, TKBT 2 sesuai Permenaker 9/2016.' },
-        { href: '/pelatihan-operator-crane-rigger/', tag: 'Pelatihan', title: 'Operator Crane & Rigger', desc: 'SIO pesawat angkat dan juru ikat.' },
-      ],
-    },
-    {
-      id: 'manufaktur', nav: 'Manufaktur & kimia',
-      heading: 'Manufaktur, kawasan industri, dan pabrik kimia',
-      paragraphs: [
-        'Pabrik di kawasan seperti Cikarang, Karawang, Cilegon, dan Gresik umumnya diaudit pengawas ketenagakerjaan dan klien global sekaligus. Kewajiban yang sering menjadi temuan: Ahli K3 Umum, P2K3, riksa uji pesawat angkat dan boiler, SIO operator, serta pengukuran lingkungan kerja.',
-      ],
-      cards: [
-        { href: '/pelatihan-ahli-k3-umum/', tag: 'Pelatihan', title: 'Ahli K3 Umum', desc: 'Kompetensi inti untuk P2K3 dan sistem K3.' },
-        { href: '/pelatihan-ahli-k3-kimia/', tag: 'Pelatihan', title: 'Ahli K3 Kimia', desc: 'Pengendalian bahan kimia berbahaya Kepmenaker 187/1999.' },
-        { href: '/pelatihan-sio-operator-forklift/', tag: 'Pelatihan', title: 'SIO Operator Forklift', desc: 'Lisensi operator pesawat angkat angkut.' },
-        { href: '/pelatihan-operator-boiler/', tag: 'Pelatihan', title: 'Operator Boiler', desc: 'Operator pesawat uap kelas I dan II.' },
-        { href: '/jasa-riksa-uji-k3/', tag: 'Konsultasi', title: 'Riksa Uji K3', desc: 'Pemeriksaan dan pengujian alat serta instalasi.' },
-        { href: '/jasa-konsultan-smk3/', tag: 'Konsultasi', title: 'Konsultan SMK3', desc: 'Penerapan dan audit SMK3 PP 50/2012.' },
-      ],
-    },
-    {
-      id: 'kesehatan', nav: 'Rumah sakit & lab',
-      heading: 'Rumah sakit, fasilitas kesehatan, dan laboratorium',
-      paragraphs: [
-        'Fasilitas kesehatan menghadapi risiko biologis, bahan kimia, radiasi, ergonomi perawat, serta keselamatan kebakaran bagi pasien yang sulit dievakuasi. Akreditasi rumah sakit menuntut program K3RS yang terdokumentasi.',
-      ],
-      cards: [
-        { href: '/pelatihan-k3-rumah-sakit-faskes-bnsp/', tag: 'Pelatihan', title: 'K3 Rumah Sakit & Faskes', desc: 'Kompetensi K3RS skema BNSP.' },
-        { href: '/pelatihan-k3-laboratorium-bnsp/', tag: 'Pelatihan', title: 'K3 Laboratorium', desc: 'Biosafety dan keselamatan bahan kimia lab.' },
-        { href: '/pelatihan-dokter-paramedis-hiperkes/', tag: 'Pelatihan', title: 'Hiperkes Dokter & Paramedis', desc: 'Kompetensi pelayanan kesehatan kerja perusahaan.' },
-        { href: '/penyakit-akibat-kerja/', tag: 'Panduan', title: 'Penyakit Akibat Kerja', desc: 'Pencegahan dan pelaporan PAK.' },
-      ],
-    },
-    {
-      id: 'energi', nav: 'Energi & gedung',
-      heading: 'Pembangkit listrik, utilitas, gedung, dan logistik',
-      paragraphs: [
-        'Pembangkit dan utilitas menuntut kompetensi K3 listrik dan pesawat uap. Gedung komersial, hotel, dan mal perlu memastikan lift, eskalator, dan sistem proteksi kebakaran diperiksa berkala. Gudang dan pusat logistik paling sering bermasalah pada forklift, rak penyimpanan, dan lalu lintas internal.',
-      ],
-      cards: [
-        { href: '/pelatihan-k3-listrik/', tag: 'Pelatihan', title: 'Teknisi & Ahli K3 Listrik', desc: 'Kompetensi Permenaker 12/2015.' },
-        { href: '/pelatihan-ahli-k3-pesawat-uap-bejana-tekan/', tag: 'Pelatihan', title: 'Ahli K3 PUBT', desc: 'Pengawasan boiler dan bejana tekan.' },
-        { href: '/pelatihan-ahli-k3-lift-eskalator/', tag: 'Pelatihan', title: 'Ahli K3 Lift & Eskalator', desc: 'Pengawasan elevator dan eskalator gedung.' },
-        { href: '/pelatihan-k3-kebakaran/', tag: 'Pelatihan', title: 'K3 Penanggulangan Kebakaran', desc: 'Petugas peran kebakaran hingga ahli K3 kebakaran.' },
-        { href: '/fire-risk-assessment/', tag: 'Konsultasi', title: 'Fire Risk Assessment', desc: 'Kajian kecukupan proteksi kebakaran gedung.' },
-      ],
-    },
-    {
-      id: 'kewajiban-umum', nav: 'Kewajiban lintas sektor',
-      heading: 'Kewajiban K3 yang berlaku hampir di semua sektor',
-      paragraphs: [
-        'Terlepas dari sektornya, beberapa kewajiban hampir selalu muncul dalam pemeriksaan. Gunakan tabel ini sebagai daftar periksa awal sebelum menyusun anggaran pelatihan dan konsultasi.',
-      ],
-      table: {
-        headers: ['Kewajiban', 'Dasar umum', 'Tindak lanjut'],
-        rows: [
-          ['Pembentukan dan pengesahan P2K3', 'UU 1/1970 dan peraturan pelaksanaannya', 'Ahli K3 Umum sebagai sekretaris, pengesahan ke Disnaker'],
-          ['Penerapan SMK3', 'PP 50/2012', 'Penerapan sistem dan audit sesuai kriteria perusahaan'],
-          ['Petugas P3K dan kotak P3K', 'Permenaker 15/2008', 'Pelatihan dan lisensi petugas P3K'],
-          ['Penanggulangan kebakaran', 'Kepmenaker 186/1999', 'Unit penanggulangan kebakaran dan petugas terlatih'],
-          ['Pengukuran lingkungan kerja', 'Permenaker 5/2018', 'Pengukuran berkala dan pengendalian'],
-          ['Riksa uji alat dan instalasi', 'Peraturan teknis per jenis alat', 'Pemeriksaan dan pengujian berkala oleh pihak berwenang'],
-        ],
-      },
-    },
-  ],
-  faqs: [
-    { q: 'Industri saya tidak tercantum, apakah tetap bisa dibantu?', a: 'Bisa. Kewajiban K3 dasar berlaku lintas sektor, dan kebutuhan khusus dapat dipetakan dari jenis kegiatan, peralatan, dan bahan yang digunakan. Kirim gambaran proses kerja Anda untuk analisis awal.' },
-    { q: 'Bagaimana menentukan prioritas bila anggaran terbatas?', a: 'Mulailah dari kewajiban yang paling berisiko menimbulkan kecelakaan serius dan temuan hukum: operator alat berisiko tinggi, riksa uji alat angkat dan boiler, petugas kebakaran dan P3K, serta Ahli K3 Umum untuk P2K3. Setelah itu lanjutkan ke sistem manajemen dan kajian risiko.' },
-    { q: 'Apakah pelatihan bisa disesuaikan dengan proses kerja kami?', a: 'Program in-house dapat memakai studi kasus, prosedur, dan peralatan dari lokasi Anda, sepanjang kurikulum wajib skema sertifikasi tetap terpenuhi.' },
-    { q: 'Apakah kontraktor kami juga bisa ikut?', a: 'Ya. Banyak pemilik fasilitas menyertakan kontraktor utama dalam pelatihan atau program CSMS agar standar keselamatan di lapangan seragam.' },
-    { q: 'Apakah layanan tersedia untuk lokasi terpencil?', a: 'Pekerjaan di site tambang, proyek, atau fasilitas lepas pantai dapat direncanakan dengan memperhitungkan akses, izin masuk, dan mobilisasi tim.' },
-  ],
-  ctaHeading: 'Susun rencana K3 2027 sesuai sektor Anda',
-  cta: 'Kirim sektor, lokasi, dan jumlah pekerja. Kami bantu menyusun daftar kewajiban kompetensi dan layanan yang bisa langsung dimasukkan ke anggaran tahunan.',
-  related: [
-    { href: '/layanan/', text: 'Semua layanan konsultasi K3' },
-    { href: '/pelatihan/', text: 'Katalog pelatihan K3' },
-    { href: '/lokasi/', text: 'Layanan per kota' },
-    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal pelatihan 2027' },
-    { href: '/audit-kepatuhan-regulasi-k3/', text: 'Audit kepatuhan regulasi K3' },
-    { href: '/minta-penawaran/', text: 'Minta penawaran' },
   ],
 };
+
+const crossSectorRows = [
+  ['Pembentukan & pengesahan P2K3', 'UU 1/1970 & peraturan pelaksanaannya', 'Ahli K3 Umum sebagai sekretaris, pengesahan & laporan berkala ke Disnaker'],
+  ['Penerapan & audit SMK3', 'PP Nomor 50 Tahun 2012', 'Penerapan 64, 122, atau 166 kriteria sesuai ukuran & potensi bahaya'],
+  ['Petugas P3K & kotak P3K', 'Permenakertrans 15/2008', 'Pelatihan & lisensi petugas P3K lintas shift sesuai rasio pekerja'],
+  ['Unit penanggulangan kebakaran', 'Kepmenaker 186/1999', 'Petugas peran, regu pemadam, hingga ahli kebakaran sesuai klasifikasi risiko'],
+  ['Pengukuran lingkungan kerja', 'Permenaker 5/2018', 'Pengukuran berkala faktor fisika, kimia, biologi, ergonomi & psikologi'],
+  ['Riksa uji alat & instalasi', 'Permenaker 8/2020, 37/2016, 12/2015, 6/2017', 'Pemeriksaan & pengujian berkala bersama PJK3 mitra berizin'],
+];
+
+const faqs = [
+  { q: 'Sektor usaha kami tidak persis sama dengan 10 kategori di atas, apakah tetap bisa dibantu?', a: 'Bisa. Kewajiban K3 dasar berlaku lintas sektor, dan kebutuhan spesifik dapat dipetakan dari jenis proses, peralatan, bahan kimia, dan jumlah pekerja Anda.' },
+  { q: 'Bagaimana menentukan prioritas K3 jika anggaran perusahaan 2027 terbatas?', a: 'Mulailah dari kewajiban yang paling berisiko fatal dan paling sering menjadi temuan hukum: lisensi operator alat/teknisi kritis, riksa uji peralatan berisiko tinggi, P2K3/Ahli K3 Umum, serta petugas P3K dan kebakaran — lalu lanjutkan ke sertifikasi sistem manajemen.' },
+  { q: 'Apakah pelatihan in-house bisa disesuaikan langsung dengan risiko sektor kami?', a: 'Ya. Pada skema in-house, studi kasus, prosedur izin kerja, dan simulasi praktik disesuaikan langsung dengan aktivitas nyata di lokasi Anda sepanjang kurikulum wajib skema sertifikasi terpenuhi.' },
+  { q: 'Apakah kami bisa menggabungkan layanan untuk beberapa pabrik atau cabang di kota berbeda?', a: 'Bisa. Banyak grup perusahaan memusatkan kontrak di kantor pusat sementara tim kami melaksanakan pembinaan, riksa uji, atau pendampingan audit di tiap lokasi cabang.' },
+  { q: 'Apakah tersedia pemetaan kebutuhan K3 sekaligus per kota lokasi proyek kami?', a: 'Ya, setiap halaman sektor terhubung langsung ke 15 halaman kota & kawasan industri kami di direktori Lokasi.' },
+];
 ---
-<ServiceLayout page={page} />
+<BaseLayout
+  title={title}
+  description={description}
+  canonical={canonical}
+  ogImage="/assets/images/hero-safety-officer.jpg"
+  schema={schema}
+  presetMessage={presetMessage}
+>
+  <header class="relative overflow-hidden bg-slate-950 text-white border-b border-white/10">
+    <div class="absolute inset-0 bg-[radial-gradient(#1e293b_1px,transparent_1px)] [background-size:22px_22px] opacity-30" aria-hidden="true"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 relative z-10">
+      <nav aria-label="Breadcrumb" class="flex flex-wrap gap-2 text-sm text-slate-300 mb-8">
+        <a href="/" class="hover:text-amber-400">Beranda</a><span aria-hidden="true">/</span><span aria-current="page" class="text-white">Industri</span>
+      </nav>
+
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs font-bold">
+            <span class="w-2 h-2 rounded-full bg-amber-400" aria-hidden="true"></span>
+            <span>Solusi K3 Khusus untuk 10 Sektor Industri Utama</span>
+          </div>
+          <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">
+            Solusi Pelatihan &amp; Konsultasi K3 Sesuai Risiko Industri Anda
+          </h1>
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+            Setiap industri punya bahaya dominan, rezim regulasi, dan syarat audit klien yang berbeda. Pilih sektor Anda untuk melihat peta bahaya, pelatihan Kemnaker RI &amp; BNSP wajib, layanan konsultasi, dan roadmap prioritas K3 2027.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href={waLink(presetMessage)} target="_blank" rel="noopener noreferrer" class="btn-shine inline-flex rounded-xl px-6 py-4 bg-emerald-600 hover:bg-emerald-500 font-bold">
+              Konsultasi Kebutuhan Sektor
+            </a>
+            <a href="/minta-penawaran/" class="inline-flex rounded-xl px-6 py-4 border border-white/20 hover:bg-white/10 font-semibold">
+              Minta Penawaran Tertulis
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <img
+            src="/assets/images/hero-safety-officer.jpg"
+            alt="Ilustrasi petugas K3 meninjau penerapan keselamatan kerja di sektor industri"
+            width="1024"
+            height="768"
+            fetchpriority="high"
+            class="w-full aspect-[4/3] object-cover rounded-3xl border border-white/15 shadow-2xl"
+          />
+          <p class="text-xs text-slate-400 mt-3">Pemetaan kewajiban regulasi, kompetensi SDM, riksa uji, dan sistem manajemen sesuai sektor perusahaan.</p>
+        </div>
+      </div>
+
+      <nav aria-label="Pilih kelompok industri" class="flex flex-wrap gap-2 mt-10 pt-6 border-t border-white/10">
+        {industryGroups.map((g) => (
+          <a href={`#${g.id}`} class="px-4 py-2 rounded-full bg-white/10 hover:bg-emerald-600 text-xs sm:text-sm font-semibold text-white transition-colors">
+            {g.nav} ({g.sectors.length})
+          </a>
+        ))}
+        <a href="#kewajiban-lintas-sektor" class="px-4 py-2 rounded-full bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/30 text-xs sm:text-sm font-semibold text-amber-200 transition-colors">
+          Kewajiban Lintas Sektor
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 space-y-14">
+    {industryGroups.map((group) => (
+      <section id={group.id} class="scroll-mt-24 space-y-6">
+        <div class="max-w-3xl">
+          <p class="text-xs font-bold uppercase tracking-widest text-emerald-700">{group.nav}</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-1">{group.heading}</h2>
+          <p class="text-slate-600 mt-2 leading-relaxed">{group.intro}</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {group.sectors.map((s) => (
+            <a
+              href={`/industri/${s.slug}/`}
+              class="group flex flex-col rounded-3xl overflow-hidden bg-white border border-slate-200 hover:border-emerald-300 shadow-sm hover:shadow-lg transition-all"
+            >
+              <div class="relative overflow-hidden bg-slate-900">
+                <img
+                  src={s.heroImage}
+                  alt={s.heroAlt}
+                  width="640"
+                  height="480"
+                  loading="lazy"
+                  class="w-full aspect-[4/3] object-cover block group-hover:scale-[1.03] transition-transform duration-300"
+                />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-950/80 backdrop-blur text-[10px] font-bold uppercase tracking-wider text-amber-300">
+                  {s.category}
+                </span>
+              </div>
+              <div class="p-5 flex-grow flex flex-col justify-between space-y-3">
+                <div>
+                  <h3 class="font-serif text-xl font-bold text-slate-900 group-hover:text-emerald-800 transition-colors">
+                    {s.shortName}
+                  </h3>
+                  <p class="text-xs text-slate-600 mt-2 leading-relaxed">{s.heroSubcaption}</p>
+                </div>
+                <span class="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 pt-2 border-t border-slate-100">
+                  <span>Buka panduan &amp; solusi sektor</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <section id="kewajiban-lintas-sektor" class="scroll-mt-24 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-5">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-widest text-emerald-700">Daftar Periksa Dasar</p>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Kewajiban K3 yang Berlaku Hampir di Semua Sektor</h2>
+        <p class="text-slate-600 mt-2">Terlepas dari sektornya, enam kewajiban berikut paling sering menjadi poin awal pemeriksaan pengawas ketenagakerjaan dan auditor.</p>
+      </div>
+      <div class="overflow-x-auto rounded-xl border border-slate-200" role="region" aria-label="Kewajiban K3 lintas sektor" tabindex="0">
+        <table class="w-full text-sm text-left">
+          <caption class="sr-only">Daftar kewajiban K3 umum lintas sektor industri di Indonesia</caption>
+          <thead class="bg-slate-900 text-white">
+            <tr>
+              <th scope="col" class="p-4 font-semibold">Kewajiban</th>
+              <th scope="col" class="p-4 font-semibold">Dasar Regulasi</th>
+              <th scope="col" class="p-4 font-semibold">Tindak Lanjut Perusahaan</th>
+            </tr>
+          </thead>
+          <tbody>
+            {crossSectorRows.map(([kewajiban, dasar, tindak]) => (
+              <tr class="border-t border-slate-200 even:bg-slate-50">
+                <th scope="row" class="p-4 align-top font-semibold text-slate-900">{kewajiban}</th>
+                <td class="p-4 align-top text-slate-700">{dasar}</td>
+                <td class="p-4 align-top text-slate-700">{tindak}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq-industri-heading" class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+      <h2 id="faq-industri-heading" class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mb-6">Pertanyaan Umum Solusi K3 per Industri</h2>
+      <div class="divide-y divide-slate-200">
+        {faqs.map(({ q, a }) => (
+          <details class="faq-item py-4">
+            <summary class="cursor-pointer font-bold text-slate-900 leading-relaxed">{q}</summary>
+            <p class="pt-3 text-slate-700 leading-relaxed text-sm sm:text-base">{a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section class="rounded-3xl bg-slate-950 text-white p-6 sm:p-10 border border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+      <div class="max-w-2xl space-y-2">
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold">Susun Rencana K3 2027 Sesuai Risiko Sektor Anda</h2>
+        <p class="text-slate-300 leading-relaxed">Kirimkan sektor usaha, jumlah pekerja, dan kota lokasi Anda. Kami bantu menyusun daftar prioritas sertifikasi, riksa uji, dan konsultasi untuk anggaran tahunan.</p>
+      </div>
+      <div class="flex flex-wrap gap-3 shrink-0">
+        <a href={waLink(presetMessage)} target="_blank" rel="noopener noreferrer" class="inline-flex rounded-xl bg-emerald-600 hover:bg-emerald-500 px-6 py-4 font-bold">
+          WhatsApp {WA_DISPLAY}
+        </a>
+        <a href="/minta-penawaran/" class="inline-flex rounded-xl border border-white/20 hover:bg-white/10 px-6 py-4 font-semibold">
+          Form Penawaran
+        </a>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
