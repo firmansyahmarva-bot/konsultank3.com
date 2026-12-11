@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { WA_DISPLAY } from '../../data/contact.js';
 
 const title = "Tentang KonsultanK3.com";
 const description = "Tentang portal KonsultanK3.com: pusat literatur edukasi keselamatan kerja, konsultasi kepatuhan, dan panduan sertifikasi resmi Kemnaker RI sejak 2011.";
@@ -152,7 +153,7 @@ const aboutSchema = {
         <div class="space-y-1">
           <span class="text-xs uppercase tracking-wider text-slate-400 font-bold">Kontak Layanan</span>
           <p class="font-bold text-white text-base">Konsultasi via WhatsApp</p>
-          <p class="text-xs text-amber-400">0895-1025-3435</p>
+          <p class="text-xs text-amber-400">{WA_DISPLAY}</p>
         </div>
       </div>
     </div>

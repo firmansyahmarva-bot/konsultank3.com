@@ -1,0 +1,215 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'course',
+  title: 'Pelatihan Teknisi K3 Listrik Resmi Kemnaker RI',
+  description: 'Pelatihan & sertifikasi Teknisi K3 Listrik resmi Kemnaker RI sesuai Permenaker 12/2015. Syarat, silabus, praktik panel & LOTO, publik dan in-house.',
+  canonical: '/pelatihan-teknisi-k3-listrik/',
+  label: 'Teknisi K3 Listrik',
+  parent: { href: '/pelatihan/', label: 'Pelatihan' },
+  eyebrow: 'Sertifikasi Kemnaker RI • Permenaker 12/2015',
+  h1: 'Pelatihan dan Sertifikasi Teknisi K3 Listrik Resmi Kemnaker RI',
+  intro: 'Program pembinaan kompetensi teknis bagi teknisi pemeliharaan, instalatir, dan operator panel listrik di pabrik, gedung bertingkat, pembangkit, maupun fasilitas industri agar berwenang menangani pemasangan, pengoperasian, dan pemeliharaan instalasi listrik secara aman dengan sertifikat dan lisensi K3 Kemnaker RI.',
+  image: '/assets/images/pelatihan-k3-listrik-karawang-hero.jpg',
+  imageAlt: 'Ilustrasi pelatihan keselamatan kerja dan inspeksi panel bagi Teknisi K3 Listrik',
+  highlights: [
+    'Sertifikat & Lisensi K3 Teknisi Listrik Kemnaker RI',
+    'Diselenggarakan bersama PJK3 mitra berlisensi Kemnaker RI',
+    'Kelas publik nasional & in-house di fasilitas pabrik atau gedung',
+  ],
+  presetMessage: 'Halo Kak, saya ingin menanyakan jadwal, persyaratan, dan biaya pelatihan Teknisi K3 Listrik Kemnaker RI.',
+  briefHeading: 'Rencana Pengajuan Teknisi K3 Listrik',
+  brief: 'Sampaikan jumlah teknisi, latar belakang pendidikan/pengalaman, lokasi pabrik atau gedung, dan pilihan format kelas (publik atau in-house).',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'pengertian',
+      nav: 'Apa Itu',
+      heading: 'Apa itu Teknisi K3 Listrik dan Mengapa Perusahaan Membutuhkannya',
+      paragraphs: [
+        'Teknisi K3 Listrik adalah tenaga teknis ketenagalistrikan di tempat kerja yang telah mengikuti pembinaan K3 bidang listrik serta memiliki sertifikat dan lisensi (kartu kewenangan) resmi dari Kementerian Ketenagakerjaan RI. Berbeda dari teknisi listrik umum yang hanya berfokus pada fungsi rangkaian agar mesin menyala, Teknisi K3 Listrik dibekali kewenangan hukum dan kompetensi keselamatan untuk bekerja pada instalasi listrik bertegangan rendah maupun menengah tanpa memicu sengatan listrik, busur api (arc flash), atau kebakaran akibat kegagalan isolasi.',
+        'Dalam praktik industri dan gedung komersial, pekerjaan seperti penguncian dan pelabelan energi berbahaya (Lockout/Tagout atau LOTO), pengukuran tahanan isolasi, pemeriksaan panel distribusi utama (MDP/LVMDP), penggantian breaker, hingga perawatan sistem pembumian (grounding) dan penyalur petir memiliki risiko fatalitas seketika jika dikerjakan tanpa prosedur K3 yang terstandar. Kehadiran Teknisi K3 Listrik berlisensi menjadi syarat mutlak baik saat inspeksi pengawas ketenagakerjaan, audit SMK3 PP 50/2012, maupun proses riksa uji instalasi listrik dan penyalur petir berkala.',
+        'Banyak perusahaan baru menyadari pentingnya lisensi Teknisi K3 Listrik ketika menghadapi temuan audit eksternal atau saat kontraktor pemeliharaan MEP (Mechanical, Electrical, Plumbing) ditolak izin kerjanya oleh tim HSE pemilik proyek. Dengan mensertifikasi teknisi internal maupun tim kontraktor pemeliharaan sejak awal, perusahaan mengamankan kontinuitas operasi sekaligus membuktikan kepatuhan terhadap peraturan ketenagakerjaan nasional.',
+      ],
+      links: [
+        { href: '/pelatihan-k3-listrik/', text: 'Lihat gambaran umum program Teknisi & Ahli K3 Listrik' },
+        { href: '/jasa-riksa-uji-k3/', text: 'Layanan riksa uji instalasi listrik & penyalur petir bersama PJK3 mitra' },
+      ],
+    },
+    {
+      id: 'jenjang',
+      nav: 'Jenjang & Kewenangan',
+      heading: 'Jenjang / Jenis Pelatihan Teknisi K3 Listrik dan Perbedaannya dengan Ahli K3 Listrik',
+      paragraphs: [
+        'Regulasi K3 ketenagalistrikan di Indonesia membagi pembinaan personel secara tegas berdasarkan tingkat tanggung jawab di lapangan. Pemilihan jenjang yang tepat sangat penting agar HRD dan manajer teknik tidak salah mendaftarkan personel—misalnya mendaftarkan teknisi pemeliharaan harian ke kelas perencanaan, atau sebaliknya menugaskan lulusan SMA/SMK ke program Ahli K3 Listrik yang mensyaratkan jenjang pendidikan tinggi.',
+        'Secara operasional, Teknisi K3 Listrik bertindak sebagai pelaksana langsung pemasangan, pengoperasian, dan pemeliharaan instalasi listrik di tempat kerja. Sementara itu, Ahli K3 Listrik berperan di level perencanaan teknis, pengawasan kepatuhan, evaluasi gambar satu garis (single line diagram), dan pendampingan pemeriksaan/pengujian.',
+      ],
+      table: {
+        headers: ['Aspek Pembanding', 'Teknisi K3 Listrik', 'Ahli K3 Listrik'],
+        rows: [
+          ['Fokus Peran Utama', 'Pelaksana teknis pemasangan, pengoperasian, perawatan, dan perbaikan instalasi listrik secara aman', 'Perencanaan sistem K3 listrik, pengawasan kepatuhan, evaluasi gambar kerja, dan pendampingan riksa uji'],
+          ['Latar Belakang Pendidikan Umum', 'Minimal SMK / SMA sederajat (diutamakan jurusan teknik listrik/elektro) dengan pengalaman kerja listrik', 'Minimal D3 / S1 teknik (terutama elektro/listrik) sesuai ketentuan pembinaan Kemnaker RI'],
+          ['Area Kewenangan di Lapangan', 'Eksekusi LOTO, pemeliharaan panel LVMDP/SDP, motor, genset, grounding, dan tindakan darurat listrik', 'Menetapkan prosedur K3 listrik perusahaan, verifikasi desain proteksi, dan menyusun laporan kepatuhan'],
+          ['Keterkaitan dalam Struktur Kerja', 'Bekerja di bawah koordinasi pengawas teknik/Ahli K3 Listrik dan wajib memiliki lisensi aktif', 'Diperlukan pada perusahaan dengan kapasitas daya besar (misalnya pembangkitan/distribusi di atas ambang regulasi)'],
+        ],
+      },
+      paragraphsAfter: [],
+    },
+    {
+      id: 'dasar-hukum',
+      nav: 'Dasar Hukum',
+      heading: 'Dasar Hukum Pelatihan dan Lisensi Teknisi K3 Listrik',
+      paragraphs: [
+        'Kewajiban sertifikasi Teknisi K3 Listrik bukan sekadar kebijakan internal perusahaan multinasional, melainkan amanat langsung peraturan perundang-undangan ketenagakerjaan di Indonesia. Pengawas ketenagakerjaan berwenang memeriksa kecocokan antara jenis pekerjaan listrik yang berlangsung di lapangan dengan lisensi K3 yang dimiliki personel pelaksana.',
+      ],
+      list: [
+        'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja — menetapkan kewajiban pengurus dalam mencegah bahaya aliran listrik dan memastikan tenaga kerja memahami cara kerja aman.',
+        'Peraturan Menteri Ketenagakerjaan Nomor 12 Tahun 2015 tentang Keselamatan dan Kesehatan Kerja Listrik di Tempat Kerja — menjadi acuan utama pembagian kewenangan Teknisi K3 Listrik dan Ahli K3 Listrik, pelaksanaan pemeriksaan dan pengujian berkala, serta penerapan standar PUIL.',
+        'Peraturan Menteri Ketenagakerjaan Nomor 33 Tahun 2015 tentang Perubahan atas Permenaker 12/2015 — penyesuaian ketentuan pelaksanaan K3 listrik di tempat kerja.',
+        'Peraturan Menteri Ketenagakerjaan Nomor 2 Tahun 1989 tentang Pengawasan Instalasi Penyalur Petir — berkaitan erat dengan pemeliharaan dan pengujian sistem proteksi petir dan pembumian oleh personel berkompeten.',
+        'Persyaratan Umum Instalasi Listrik (PUIL) yang berlaku sebagai rujukan standar teknis pemasangan, kode warna penghantar, proteksi arus lebih, dan sistem pembumian.',
+      ],
+      links: [
+        { href: '/audit-kepatuhan-regulasi-k3/', text: 'Cek kepatuhan regulasi K3 listrik & instalasi di perusahaan Anda' },
+      ],
+    },
+    {
+      id: 'silabus',
+      nav: 'Silabus',
+      heading: 'Silabus Pembelajaran Teknisi K3 Listrik Kemnaker RI',
+      paragraphs: [
+        'Materi pembinaan disusun mengikuti kurikulum resmi pembinaan K3 listrik yang berlaku dan dipadukan dengan studi kasus kegagalan instalasi yang kerap terjadi di pabrik manufaktur, gedung komersial, maupun proyek konstruksi. Peserta tidak hanya mempelajari teori kelistrikan dasar, tetapi juga cara membaca risiko sebelum membuka pintu panel.',
+      ],
+      table: {
+        headers: ['Kelompok Materi', 'Pokok Bahasan Utama', 'Keluaran Kompetensi Peserta'],
+        rows: [
+          ['Regulasi & Dasar K3 Listrik', 'UU 1/1970, Permenaker 12/2015, tanggung jawab hukum teknisi, sistem izin kerja listrik (Electrical Work Permit)', 'Memahami batas kewenangan hukum dan kapan pekerjaan wajib dihentikan (stop work authority)'],
+          ['Identifikasi Bahaya Listrik', 'Sengatan listrik (electric shock), arc flash & arc blast, pembebanan lebih, hubung singkat, bahaya listrik statis & petir', 'Mampu menyusun JSA/HIRADC khusus pekerjaan pemeliharaan dan troubleshooting panel'],
+          ['Standar Teknis & Proteksi', 'Penerapan PUIL, sistem pembumian (grounding), proteksi ELCB/RCCB/MCB, klasifikasi area berbahaya (hazardous area)', 'Mampu memeriksa kelayakan sistem pengaman dan mendeteksi penyimpangan instalasi'],
+          ['Prosedur Kerja Aman & LOTO', 'Isolasi energi listrik, verifikasi nol tegangan (test before touch), pemasangan LOTO, penggunaan APD listrik (sarung tangan isolasi, arc-rated PPE)', 'Terampil melakukan urutan isolasi, penguncian, pengujian tegangan nol, dan pelepasan LOTO'],
+          ['Praktik & Penanganan Darurat', 'Pengukuran tahanan isolasi/pembumian, simulasi inspeksi panel, pertolongan pertama korban tersengat listrik, dan pemadaman awal kebakaran listrik', 'Siap menghadapi evaluasi praktik dan merespons insiden listrik secara aman'],
+        ],
+      },
+    },
+    {
+      id: 'alur',
+      nav: 'Alur & Ujian',
+      heading: 'Alur Pelatihan dan Ujian Sertifikasi Teknisi K3 Listrik',
+      paragraphs: [
+        'Pelatihan diselenggarakan bersama PJK3 mitra berlisensi Kemnaker RI dalam format kelas tatap muka maupun kombinasi teori daring dan praktik lapangan sesuai ketentuan pembinaan yang berlaku. Durasi pembinaan umumnya mengikuti kurikulum resmi selama beberapa hari efektif termasuk sesi praktik dan evaluasi akhir.',
+      ],
+      list: [
+        'Verifikasi berkas administrasi peserta (ijazah, KTP, surat keterangan kerja, dan dokumen pendukung) sebelum gelombang pembinaan ditutup.',
+        'Pembekalan teori peraturan perundangan, prinsip proteksi listrik, serta analisis studi kasus kecelakaan kerja akibat kelalaian isolasi energi.',
+        'Sesi praktik lapangan atau bengkel kerja: pemeriksaan panel distribusi, simulasi prosedur LOTO, pengukuran dasar, dan penggunaan APD berisolasi.',
+        'Ujian evaluasi teori dan penilaian praktik oleh penguji yang ditetapkan dalam skema pembinaan Kemnaker RI.',
+        'Pengajuan penerbitan sertifikat pembinaan dan lisensi K3 (kartu kewenangan Teknisi K3 Listrik) melalui mekanisme resmi Kemnaker RI.',
+      ],
+      links: [
+        { href: '/cek-sertifikat-k3/', text: 'Cara memverifikasi keaslian sertifikat dan lisensi K3 Kemnaker' },
+        { href: '/jadwal-pelatihan-k3-2027/', text: 'Lihat pola jadwal gelombang pelatihan K3 2027' },
+      ],
+    },
+    {
+      id: 'persyaratan',
+      nav: 'Persyaratan',
+      heading: 'Persyaratan Peserta Pelatihan Teknisi K3 Listrik',
+      paragraphs: [
+        'Sebelum mendaftarkan tim, bagian HRD atau kepala departemen teknik perlu memastikan setiap calon peserta memenuhi syarat administratif dan kesehatan kerja agar proses verifikasi di PJK3 mitra berjalan lancar tanpa penundaan.',
+      ],
+      list: [
+        'Pendidikan minimal SMK / SMA sederajat (latar belakang teknik listrik/elektro atau pengalaman kerja di bidang instalasi dan pemeliharaan listrik sangat dianjurkan).',
+        'Sehat jasmani dan rohani, serta tidak buta warna (kemampuan membedakan kode warna kabel fasa, netral, dan pembumian sangat krusial di lapangan).',
+        'Fotokopi / pindaian KTP yang masih berlaku dan ijazah terakhir.',
+        'Surat keterangan kerja atau surat penugasan resmi dari perusahaan (untuk peserta utusan perusahaan).',
+        'Pas foto berwarna sesuai ketentuan administrasi pendaftaran PJK3 mitra.',
+      ],
+    },
+    {
+      id: 'perbandingan-format',
+      nav: 'Publik vs In-House',
+      heading: 'Memilih Kelas Publik atau In-House Training untuk Tim Teknisi Anda',
+      paragraphs: [
+        'Perusahaan dengan kebutuhan mendesak untuk 1 hingga 4 teknisi baru umumnya lebih efisien mengikuti kelas publik terjadwal. Sebaliknya, pabrik, rumah sakit, hotel, maupun kontraktor MEP yang memiliki 10 teknisi atau lebih sering memilih skema in-house agar jadwal tidak mengganggu giliran shift pemeliharaan dan materi praktik langsung merujuk pada panel LVMDP, genset, dan prosedur LOTO milik perusahaan sendiri.',
+      ],
+      table: {
+        headers: ['Pertimbangan', 'Kelas Publik', 'In-House Training'],
+        rows: [
+          ['Jumlah Peserta Ideal', '1–5 orang per pengiriman atau peserta perorangan', 'Rombongan tim maintenance, utility, dan kontraktor (10+ orang)'],
+          ['Penyesuaian Materi', 'Mengikuti kurikulum standar nasional dan studi kasus umum industri', 'Kurikulum resmi tetap terpenuhi dengan penyesuaian studi kasus panel & prosedur LOTO di lokasi Anda'],
+          ['Fleksibilitas Jadwal', 'Mengikuti kalender gelombang PJK3 mitra', 'Dapat diatur per gelombang shift agar operasional fasilitas tidak berhenti'],
+          ['Jangkauan Lokasi', 'Jakarta, Bekasi–Cikarang–Karawang, Surabaya, Semarang, Medan, Batam, Balikpapan, Makassar', 'Seluruh kawasan industri dan proyek di Indonesia'],
+        ],
+      },
+      links: [
+        { href: '/pelatihan-k3-listrik-karawang-cikarang-bekasi/', text: 'Kelas K3 Listrik untuk koridor Karawang, Cikarang & Bekasi' },
+        { href: '/in-house-training-k3-jakarta-surabaya-balikpapan/', text: 'Informasi penyelenggaraan In-House Training K3 korporat' },
+        { href: '/biaya-pelatihan-k3/', text: 'Komponen biaya pelatihan & cara membandingkan penawaran' },
+      ],
+    },
+    {
+      id: 'perpanjangan',
+      nav: 'Masa Berlaku',
+      heading: 'Masa Berlaku Lisensi Teknisi K3 Listrik dan Mekanisme Perpanjangan',
+      paragraphs: [
+        'Lisensi K3 Teknisi Listrik yang diterbitkan oleh Kemnaker RI memiliki masa berlaku tertentu sesuai ketentuan yang tercantum pada kartu kewenangan (umumnya 5 tahun). Menjelang habis masa berlaku, perusahaan wajib menjadwalkan perpanjangan sebelum tanggal kedaluwarsa agar teknisi tidak kehilangan kewenangan hukum saat mengerjakan pemeliharaan panel atau mendampingi riksa uji.',
+        'Jika perusahaan memiliki banyak teknisi dengan tanggal habis lisensi yang berbeda-beda, sangat disarankan memasukkannya ke dalam matriks kompetensi tahunan bersama sertifikasi operator crane, forklift, dan Ahli K3 Umum. Tim kami dapat membantu memetakan kebutuhan perpanjangan maupun pendaftaran baru dalam satu rencana pelatihan tahunan.',
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Pelatihan Teknisi K3 Listrik',
+  faqs: [
+    {
+      q: 'Apa perbedaan utama Teknisi K3 Listrik dengan Ahli K3 Listrik?',
+      a: 'Teknisi K3 Listrik berfokus pada pelaksanaan teknis di lapangan (pemasangan, pengoperasian, pemeliharaan, LOTO, perbaikan panel) dengan syarat pendidikan minimal SMA/SMK sederajat. Ahli K3 Listrik berfokus pada perencanaan, evaluasi desain, pengawasan, dan audit kepatuhan K3 listrik dengan syarat pendidikan minimal D3/S1 teknik.',
+    },
+    {
+      q: 'Apakah teknisi lulusan SMK bisa mengikuti pelatihan Teknisi K3 Listrik?',
+      a: 'Ya, lulusan SMK atau SMA sederajat yang bekerja di bidang instalasi atau pemeliharaan listrik dapat mengikuti pembinaan Teknisi K3 Listrik sepanjang memenuhi syarat administrasi dan tidak buta warna.',
+    },
+    {
+      q: 'Mengapa syarat tidak buta warna penting bagi Teknisi K3 Listrik?',
+      a: 'Kode warna penghantar listrik (fasa R/S/T, netral, dan pembumian/PE), indikator lampu status panel, serta penandaan tegangan pada sistem kelistrikan bergantung pada akurasi penglihatan warna untuk mencegah salah sambung yang berakibat fatal.',
+    },
+    {
+      q: 'Apakah sertifikat dan lisensi dikeluarkan oleh Kemnaker RI?',
+      a: 'Ya. Pembinaan dilaksanakan bersama PJK3 mitra berlisensi Kemnaker RI, dan sertifikat pembinaan serta lisensi K3 (kartu kewenangan) diterbitkan oleh Kemnaker RI sesuai mekanisme resmi yang berlaku.',
+    },
+    {
+      q: 'Apakah pelatihan ini mencakup materi Lockout/Tagout (LOTO) dan arc flash?',
+      a: 'Ya. Pengendalian energi berbahaya melalui prosedur isolasi dan LOTO, verifikasi tegangan nol, serta pengenalan bahaya sengatan listrik dan busur api (arc flash) beserta pemilihan APD-nya termasuk dalam pokok bahasan penting.',
+    },
+    {
+      q: 'Berapa lama waktu penerbitan sertifikat dan lisensi setelah lulus ujian?',
+      a: 'Proses penerbitan sertifikat dan lisensi mengikuti antrean verifikasi administrasi dan penerbitan resmi di Kemnaker RI. Umumnya PJK3 mitra dapat menerbitkan surat keterangan telah mengikuti pembinaan terlebih dahulu bila dibutuhkan untuk keperluan administrasi proyek sambil menunggu dokumen fisik/digital terbit.',
+    },
+    {
+      q: 'Apakah perusahaan harus memilih antara kelas publik atau in-house?',
+      a: 'Untuk 1–5 teknisi, kelas publik lebih praktis. Untuk 10 peserta atau lebih—misalnya satu departemen engineering pabrik, gedung bertingkat, atau tim kontraktor MEP—in-house training jauh lebih hemat biaya dan dapat dibagi per shift.',
+    },
+    {
+      q: 'Bagaimana cara mengecek keaslian sertifikat dan lisensi Teknisi K3 Listrik?',
+      a: 'Keaslian dokumen pembinaan Kemnaker RI dapat diverifikasi melalui kanal resmi Kemnaker (seperti layanan Teman K3 atau QR code pada dokumen terbaru). Panduan lengkap langkah verifikasinya tersedia di halaman Cek Sertifikat K3 kami.',
+    },
+  ],
+  ctaHeading: 'Konsultasikan Kebutuhan Sertifikasi Teknisi K3 Listrik Tim Anda',
+  cta: 'Kirimkan jumlah teknisi, lokasi pabrik atau gedung, serta preferensi kelas publik atau in-house agar kami kirimkan jadwal gelombang terdekat dan penawaran resmi.',
+  related: [
+    { href: '/pelatihan-k3-listrik/', text: 'Program Teknisi & Ahli K3 Listrik' },
+    { href: '/pelatihan-k3-listrik-karawang-cikarang-bekasi/', text: 'Pelatihan K3 Listrik Karawang, Cikarang & Bekasi' },
+    { href: '/jasa-riksa-uji-k3/', text: 'Jasa Riksa Uji Instalasi Listrik & Penyalur Petir' },
+    { href: '/pelatihan-regu-pemadam-kebakaran-fire-warden/', text: 'Pelatihan Regu Pemadam Kebakaran & Fire Warden' },
+    { href: '/pelatihan-k3-ketinggian-tkbt/', text: 'Pelatihan K3 Bekerja di Ketinggian (TKBT)' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal Pelatihan K3 2027' },
+    { href: '/cek-sertifikat-k3/', text: 'Panduan Cek Sertifikat K3 Kemnaker & BNSP' },
+    { href: '/minta-penawaran/', text: 'Form Permintaan Penawaran In-House' },
+  ],
+  sources: [
+    { href: 'https://jdih.kemnaker.go.id', text: 'JDIH Kemnaker RI — Permenaker No. 12 Tahun 2015 tentang K3 Listrik di Tempat Kerja' },
+    { text: 'Undang-Undang No. 1 Tahun 1970 tentang Keselamatan Kerja' },
+    { text: 'Permenaker No. 33 Tahun 2015 tentang Perubahan atas Permenaker 12/2015' },
+  ],
+};
+---
+<ServiceLayout page={page} />

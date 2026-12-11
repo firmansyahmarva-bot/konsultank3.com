@@ -1,6 +1,6 @@
-export const WA_NUMBER = "6289510253435";
-export const WA_DISPLAY = "0895-1025-3435";
-export const WA_SCHEMA = "+62-895-1025-3435";
+export const WA_NUMBER = "628212628696";
+export const WA_DISPLAY = "+62 821-2628-696";
+export const WA_SCHEMA = "+62-821-2628-696";
 export const WA_GREETING = "Halo Kak";
 
 const DEFAULT_WA_TEXT =

@@ -7,8 +7,8 @@ const __dirname = path.dirname(__filename);
 const rootDir = path.join(__dirname, '..');
 const distDir = path.join(rootDir, 'dist');
 
-const expectedWaNumber = '6289510253435';
-const forbiddenStrings = ['81392943146', '813-9294-3146', '813 9294 3146'];
+const expectedWaNumber = '628212628696';
+const forbiddenStrings = ['81392943146', '813-9294-3146', '813 9294 3146', '89510253435', '895-1025-3435', '895 1025 3435'];
 
 function getAllHtmlFiles(dir, skipDirs = []) {
   let results = [];

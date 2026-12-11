@@ -122,6 +122,44 @@ const page = {
         { href: '/management-of-change-k3/', text: 'Management of Change' },
       ],
     },
+    {
+      id: 'contoh-penerapan', nav: 'Contoh & Lingkup',
+      heading: 'Contoh Aktivitas Berisiko Tinggi yang Wajib Memiliki JSA dan Pengendalian Spesifik',
+      paragraphs: [
+        'Dalam audit SMK3 PP 50/2012 maupun ISO 45001, auditor kerap menguji apakah register HIRADC benar-benar diturunkan menjadi JSA di lantai kerja. Pekerjaan rutin dan nonrutin di bawah ini hampir selalu diperiksa ketertelusurannya antara risk register, izin kerja (Permit to Work), kompetensi personel, dan alat pelindung diri di lapangan.',
+      ],
+      table: {
+        headers: ['Jenis Pekerjaan', 'Bahaya Kritis Utama', 'Pengendalian Kunci yang Wajib Tercatat'],
+        rows: [
+          ['Bekerja di ketinggian (atap, scaffolding, rak gudang)', 'Jatuh dari ketinggian, benda jatuh menimpa pekerja di bawah', 'Izin kerja ketinggian, personel bersertifikat TKBT/TKPK, full body harness 2 lanyard, barikade area bawah'],
+          ['Pekerjaan listrik & perbaikan panel', 'Sengatan listrik, arc flash, penyalaan tak terduga saat perbaikan', 'Isolasi energi & LOTO, test before touch, Teknisi K3 Listrik berlisensi, sarung tangan isolasi'],
+          ['Masuk ruang terbatas (tangki, silo, sump pit)', 'Kekurangan oksigen, gas beracun (H2S/CO), terperangkap', 'Gas test awal & berkala, blower ventilasi, standby man di luar lubang, personel bersertifikat confined space'],
+          ['Pengangkatan beban dengan crane / forklift', 'Beban terlepas, alat terguling, tabrakan dengan pejalan kaki', 'SIO operator & rigger aktif, riksa uji PAA masih berlaku, rencana angkat (lifting plan), pemisahan jalur'],
+          ['Pengelasan & pekerjaan panas (hot work)', 'Kebakaran, ledakan uap mudah terbakar, asap las beracun', 'Izin kerja panas, pembersihan bahan mudah terbakar, APAR siaga, fire watcher, ventilasi lokal'],
+        ],
+      },
+    },
+    {
+      id: 'persiapan-klien', nav: 'Persiapan Klien',
+      heading: 'Dokumen yang Perlu Disiapkan Tim Anda Sebelum Kick-Off HIRADC & JSA',
+      paragraphs: [
+        'Agar workshop penyusunan HIRADC berjalan cepat dan menghasilkan register yang akurat, tim internal perusahaan cukup menyiapkan dokumen operasional yang sudah ada tanpa perlu membuat format baru dari nol. Tim konsultan kami akan memetakan data tersebut ke struktur matriks risiko yang disepakati.',
+      ],
+      list: [
+        'Daftar departemen, alur proses produksi/jasa, serta jumlah tenaga kerja per area atau shift.',
+        'Daftar mesin, peralatan berisiko tinggi (pesawat angkat-angkut, boiler, panel listrik), dan daftar bahan kimia (MSDS/SDS).',
+        'Catatan kecelakaan kerja, near-miss, serta hasil pengukuran lingkungan kerja sebelumnya (jika sudah ada).',
+        'Daftar pekerjaan nonrutin dan aktivitas kontraktor yang rutin masuk ke area perusahaan.',
+        'Dokumen HIRADC atau JSA lama (apabila proyek ini bertujuan melakukan pembaruan menyeluruh menjelang audit).',
+      ],
+      paragraphs: [
+        'Dengan menyiapkan bahan dasar tersebut, sesi workshop bersama pemilik proses dapat langsung berfokus pada validasi bahaya nyata di lapangan dan penentuan pengendalian yang paling praktis dijalankan oleh operator.',
+      ],
+      links: [
+        { href: '/downloads/Formulir-JSA-Job-Safety-Analysis.html', text: 'Unduh template formulir JSA siap pakai' },
+        { href: '/pengukuran-lingkungan-kerja/', text: 'Pengukuran lingkungan kerja sebagai input data bahaya fisik & kimia' },
+      ],
+    },
   ],
   faqHeading: 'Pertanyaan yang Sering Diajukan tentang HIRADC dan JSA',
   faqs: [

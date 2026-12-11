@@ -1,0 +1,207 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+
+const page = {
+  kind: 'course',
+  title: 'Pelatihan Regu Pemadam Kebakaran & Fire Warden',
+  description: 'Pelatihan Regu Penanggulangan Kebakaran (Kelas C) dan Fire Warden (Kelas D) Kemnaker RI sesuai Kepmenaker 186/1999. Teori, praktik APAR, hydrant, evakuasi.',
+  canonical: '/pelatihan-regu-pemadam-kebakaran-fire-warden/',
+  label: 'Regu Pemadam & Fire Warden',
+  parent: { href: '/pelatihan/', label: 'Pelatihan' },
+  eyebrow: 'Sertifikasi Kemnaker RI • Kepmenaker 186/1999',
+  h1: 'Pelatihan Regu Pemadam Kebakaran (Kelas C) dan Fire Warden (Kelas D)',
+  intro: 'Pembinaan resmi Kemnaker RI untuk membentuk Petugas Peran Kebakaran (Fire Warden / Kelas D) dan Regu Penanggulangan Kebakaran (Kelas C) di pabrik, gudang, gedung bertingkat, rumah sakit, dan hotel sesuai rasio ketenagakerjaan pada Kepmenaker 186/1999.',
+  image: '/assets/images/fire-safety-apar.jpg',
+  imageAlt: 'Ilustrasi pelatihan pemadaman api dan penggunaan APAR bagi Regu Pemadam Kebakaran dan Fire Warden',
+  highlights: [
+    'Sertifikat & Lisensi K3 Kebakaran Kelas D / C Kemnaker RI',
+    'Diselenggarakan bersama PJK3 mitra berlisensi Kemnaker RI',
+    'Praktik langsung APAR, selang hydrant, dan skenario evakuasi',
+  ],
+  presetMessage: 'Halo Kak, saya ingin menanyakan jadwal, syarat, dan penawaran pelatihan Regu Pemadam Kebakaran / Fire Warden (Kelas C & D) Kemnaker RI.',
+  briefHeading: 'Informasi Tim Kebakaran Anda',
+  brief: 'Informasikan jenis fasilitas (pabrik, gudang, gedung, atau RS), jumlah pekerja/lantai, kelas sertifikasi yang dibutuhkan (D atau C), dan perkiraan peserta.',
+  updated: 'Desember 2026',
+  sections: [
+    {
+      id: 'pengertian',
+      nav: 'Apa Itu',
+      heading: 'Apa itu Regu Pemadam Kebakaran dan Fire Warden di Tempat Kerja',
+      paragraphs: [
+        'Dalam sistem tanggap darurat perusahaan, tiga menit pertama sejak munculnya titik api atau asap menentukan apakah insiden dapat dipadamkan di tempat atau berkembang menjadi kebakaran besar yang mengancam nyawa dan aset. Untuk menjawab fase kritis tersebut sebelum dinas pemadam kebakaran kota tiba, regulasi K3 mewajibkan perusahaan membentuk organisasi penanggulangan kebakaran internal yang diisi oleh personel terlatih dan berlisensi.',
+        'Petugas Peran Kebakaran—yang di lingkungan gedung perkantoran, hotel, rumah sakit, dan pabrik modern populer disebut Fire Warden atau Floor Warden—merupakan personel sertifikasi Kelas D yang bertugas melakukan pencegahan harian di area kerjanya, memantau jalur evakuasi, membunyikan alarm saat bahaya, mengarahkan evakuasi penghuni/pekerja ke titik kumpul, serta melakukan pemadaman awal memakai APAR.',
+        'Sementara itu, Regu Penanggulangan Kebakaran (sertifikasi Kelas C) adalah tim inti tanggap darurat (Emergency Response Team / ERT) di lokasi yang bertugas secara khusus mengoperasikan sistem proteksi kebakaran skala lebih besar seperti fire hydrant, fire hose, pompa kebakaran, serta melaksanakan teknik pemadaman terkoordinasi dan penyelamatan awal bersama koordinator penanggulangan kebakaran.',
+      ],
+      links: [
+        { href: '/pelatihan-k3-kebakaran/', text: 'Lihat struktur lengkap K3 Penanggulangan Kebakaran Kelas D, C, B, dan A' },
+        { href: '/emergency-response-plan/', text: 'Layanan penyusunan Emergency Response Plan (ERP) & skenario drill' },
+      ],
+    },
+    {
+      id: 'jenjang',
+      nav: 'Jenjang Kelas',
+      heading: 'Jenjang / Jenis Pelatihan Kebakaran: Peran Fire Warden (Kelas D) vs Regu Pemadam (Kelas C)',
+      paragraphs: [
+        'Kepmenaker Nomor 186 Tahun 1999 membagi unit penanggulangan kebakaran menjadi empat tingkatan kompetensi dari Kelas D hingga Kelas A. Pada tingkat pelaksana lapangan, perusahaan paling sering menyiapkan kombinasi Petugas Peran Kebakaran (Kelas D) yang tersebar di setiap lantai atau departemen, serta Regu Penanggulangan Kebakaran (Kelas C) yang siaga penuh dalam tim ERT.',
+      ],
+      table: {
+        headers: ['Aspek', 'Fire Warden / Petugas Peran Kebakaran (Kelas D)', 'Regu Penanggulangan Kebakaran (Kelas C)'],
+        rows: [
+          ['Fokus Tugas', 'Inspeksi harian area/lantai, pemadaman awal dengan APAR/fire blanket, memimpin evakuasi penghuni ke titik kumpul', 'Operasi pemadaman terpadu menggunakan hydrant, selang, nozzle, pompa kebakaran, serta penyelamatan awal'],
+          ['Penempatan Ideal', 'Minimal 2 orang untuk setiap 25 tenaga kerja di tiap lantai, area gudang, atau shift kerja', 'Tim inti ERT fasilitas/pabrik dengan tingkat bahaya kebakaran sedang hingga berat'],
+          ['Sertifikasi & Dokumen', 'Sertifikat & Kartu Lisensi K3 Petugas Peran Kebakaran (Kelas D) Kemnaker RI', 'Sertifikat & Buku Kerja / Lisensi K3 Regu Penanggulangan Kebakaran (Kelas C) Kemnaker RI'],
+          ['Penekanan Praktik', 'Pengenalan kelas api, teknik PASS dengan berbagai media APAR, simulasi komunikasi evakuasi', 'Formasi regu selang hydrant, teknik penyemprotan kabut/jet, pemadaman kolam api/gas, penggunaan SCBA dasar'],
+        ],
+      },
+    },
+    {
+      id: 'dasar-hukum',
+      nav: 'Dasar Hukum',
+      heading: 'Dasar Hukum Pembentukan Fire Warden dan Regu Pemadam Kebakaran',
+      paragraphs: [
+        'Kewajiban menyediakan petugas peran kebakaran dan regu pemadam yang tersertifikasi berlaku lintas sektor—baik gedung perkantoran, hotel, rumah sakit, gudang logistik, maupun pabrik manufaktur dan petrokimia—dan kerap menjadi poin pemeriksaan utama pada audit SMK3 maupun inspeksi proteksi kebakaran.',
+      ],
+      list: [
+        'Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja — mewajibkan syarat keselamatan untuk mencegah, mengurangi, dan memadamkan kebakaran serta memberi pertolongan pada kecelakaan.',
+        'Keputusan Menteri Tenaga Kerja Nomor Kep-186/MEN/1999 tentang Unit Penanggulangan Kebakaran di Tempat Kerja — mengatur klasifikasi tingkat potensi bahaya kebakaran tempat kerja (ringan, sedang I/II/III, berat) serta rasio wajib jumlah Petugas Peran Kebakaran, Regu Penanggulangan Kebakaran, Koordinator (Kelas B), dan Ahli K3 Kebakaran (Kelas A).',
+        'Peraturan Menteri Tenaga Kerja dan Transmigrasi Nomor Per-04/MEN/1980 tentang Syarat-syarat Pemasangan dan Pemeliharaan Alat Pemadam Api Ringan (APAR) — menjadi acuan teknis penempatan, inspeksi bulanan, dan pengisian ulang APAR yang wajib dipahami Fire Warden.',
+        'Peraturan Pemerintah Nomor 50 Tahun 2012 tentang Penerapan SMK3 — kesiapan tanggap darurat dan kompetensi personel penanggulangan kebakaran menjadi bagian kriteria audit sistem manajemen K3.',
+      ],
+      links: [
+        { href: '/fire-risk-assessment/', text: 'Layanan Fire Risk Assessment untuk menilai klasifikasi bahaya kebakaran tempat kerja' },
+      ],
+    },
+    {
+      id: 'silabus',
+      nav: 'Silabus',
+      heading: 'Silabus Pembelajaran Fire Warden (Kelas D) dan Regu Pemadam (Kelas C)',
+      paragraphs: [
+        'Kurikulum pembinaan menggabungkan pemahaman sifat api dan regulasi dengan latihan fisik pemadaman terkendali. Peserta dibiasakan mengenali jenis bahan bakar di area kerjanya masing-masing sehingga tidak salah memilih media pemadam (misalnya tidak menyemprotkan air ke panel listrik aktif atau minyak panas).',
+      ],
+      table: {
+        headers: ['Modul Pelatihan', 'Materi Kelas D (Fire Warden)', 'Materi Tambahan Kelas C (Regu Pemadam)'],
+        rows: [
+          ['Dasar Regulasi & Organisasi', 'Kepmenaker 186/1999, tugas dan wewenang Fire Warden, struktur organisasi tanggap darurat', 'Koordinasi komando insiden (ICS) internal dan serah terima komando dengan Dinas Pemadam Kebakaran'],
+          ['Ilmu Api & Klasifikasi Kebakaran', 'Segitiga dan tetrahedron api, perpindahan panas, kelas kebakaran A, B, C, D, dan K', 'Perilaku api di ruang tertutup (flashover/backdraft) dan karakter bahaya bahan kimia mudah terbakar'],
+          ['Sarana Proteksi Aktif & Pasif', 'Jenis media APAR (powder, CO2, foam, clean agent), sistem alarm, sprinkler, pintu darurat & jalur evakuasi', 'Sistem fire hydrant (pillar, box, siamese), pompa kebakaran (jockey, electric, diesel), dan dasar SCBA'],
+          ['Prosedur Evakuasi & Inspeksi', 'Checklist inspeksi harian area lantai, teknik penyapuan ruangan (sweeping), perhitungan kepala di assembly point', 'Teknik penyelamatan korban (victim rescue) dan pengamanan area berbahaya saat insiden'],
+          ['Praktik Pemadaman Lapangan', 'Pemadaman api awal dengan karung basah / fire blanket dan APAR di fire ground', 'Formasi tim 2–3 selang hydrant bertekanan, pengendalian nozzle, dan simulasi pemadaman terpadu'],
+        ],
+      },
+    },
+    {
+      id: 'alur',
+      nav: 'Alur & Ujian',
+      heading: 'Alur Pelatihan dan Ujian Sertifikasi Kemnaker RI',
+      paragraphs: [
+        'Pelatihan dilaksanakan bersama PJK3 mitra berlisensi Kemnaker RI. Karena membutuhkan keterampilan motorik dalam memegang selang bertekanan, mengarahkan nozzle APAR, serta koordinasi evakuasi, sesi praktik lapangan merupakan bagian wajib dari evaluasi kelulusan.',
+      ],
+      list: [
+        'Pendaftaran peserta dan verifikasi kelengkapan berkas administratif serta surat keterangan sehat dari dokter.',
+        'Pembekalan teori di kelas mengenai regulasi Kepmenaker 186/1999, anatomi api, sistem proteksi gedung/pabrik, dan manajemen evakuasi.',
+        'Latihan praktik di lapangan pemadaman (fire ground) atau fasilitas hydrant perusahaan untuk skema in-house.',
+        'Ujian tulis evaluasi pemahaman materi dan penilaian keterampilan praktik langsung oleh tim penguji.',
+        'Pengajuan penerbitan sertifikat dan lisensi K3 Penanggulangan Kebakaran Kelas D atau Kelas C ke Kemnaker RI melalui PJK3 mitra.',
+      ],
+      links: [
+        { href: '/cek-sertifikat-k3/', text: 'Panduan verifikasi keaslian sertifikat dan lisensi K3 Kemnaker' },
+        { href: '/jadwal-pelatihan-k3-2027/', text: 'Cek pola jadwal gelombang pelatihan K3 tahun 2027' },
+      ],
+    },
+    {
+      id: 'persyaratan',
+      nav: 'Persyaratan',
+      heading: 'Persyaratan Peserta Pelatihan Fire Warden dan Regu Pemadam',
+      paragraphs: [
+        'Pekerjaan pemadaman api dan evakuasi menuntut ketahanan fisik dasar serta kemampuan merespons instruksi komando secara cepat. Perusahaan perlu menyaring calon peserta sesuai persyaratan berikut sebelum jadwal kelas dimulai:',
+      ],
+      list: [
+        'Pendidikan minimal SMA / SMK sederajat (untuk jenjang Kelas D dan Kelas C).',
+        'Sehat jasmani dan rohani, memiliki kebugaran fisik memadai untuk latihan praktik pemadaman, dibuktikan dengan surat keterangan sehat dokter.',
+        'Fotokopi / pindaian KTP yang masih berlaku dan ijazah pendidikan terakhir.',
+        'Surat keterangan kerja atau surat penunjukan sebagai calon anggota tim tanggap darurat / Fire Warden dari perusahaan.',
+        'Pas foto berwarna sesuai format administrasi PJK3 mitra.',
+      ],
+    },
+    {
+      id: 'kebutuhan-perusahaan',
+      nav: 'Menghitung Kebutuhan',
+      heading: 'Cara Menghitung Kebutuhan Jumlah Fire Warden & Regu Pemadam di Perusahaan',
+      paragraphs: [
+        'Banyak HSE officer bertanya berapa banyak personel yang harus dikirim untuk memenuhi audit SMK3 dan Kepmenaker 186/1999. Patokan paling dasar adalah memastikan setiap 25 pekerja memiliki minimal 2 Petugas Peran Kebakaran (Kelas D) yang tersebar merata di seluruh shift kerja dan lantai gedung. Jika perusahaan bekerja dalam 3 shift, perhitungan dilakukan untuk masing-masing shift agar tidak terjadi kekosongan petugas pada shift malam.',
+        'Untuk perusahaan dengan klasifikasi potensi bahaya kebakaran sedang II, sedang III, atau berat—seperti pabrik tekstil, kimia, kayu, kertas, plastik, gudang pelumas, maupun hotel/mal besar—keberadaan Regu Penanggulangan Kebakaran (Kelas C) yang terlatih mengoperasikan hydrant menjadi pelengkap wajib di samping Koordinator (Kelas B) dan Ahli K3 Kebakaran (Kelas A).',
+      ],
+      links: [
+        { href: '/pelatihan-ahli-k3-kebakaran-jakarta/', text: 'Program lanjutan K3 Kebakaran (Kelas B & A) di Jakarta' },
+        { href: '/jasa-konsultan-smk3/', text: 'Pendampingan pemenuhan kriteria tanggap darurat SMK3 PP 50/2012' },
+        { href: '/minta-penawaran/', text: 'Minta penawaran in-house fire drill & sertifikasi Kelas D/C' },
+      ],
+    },
+    {
+      id: 'in-house-vs-publik',
+      nav: 'Publik vs In-House',
+      heading: 'Kelas Publik vs In-House Training di Lokasi Fasilitas Anda',
+      paragraphs: [
+        'Untuk pengiriman bertahap 1–4 orang atau penggantian Fire Warden yang mengundurkan diri, kelas publik sangat efektif. Namun, jika Anda ingin melatih satu regu ERT sekaligus atau melatih seluruh Floor Warden gedung dalam satu agenda, in-house training memberikan nilai tambah besar karena latihan simulasi dapat diselaraskan dengan denah jalur evakuasi, lokasi titik kumpul, serta titik hydrant aktual milik perusahaan Anda.',
+      ],
+      links: [
+        { href: '/biaya-pelatihan-k3/', text: 'Faktor penentu biaya pelatihan K3 & cara menyusun anggaran' },
+        { href: '/pelatihan-petugas-p3k-kemnaker-bnsp/', text: 'Lengkapi tim ERT Anda dengan sertifikasi Petugas P3K Kemnaker/BNSP' },
+      ],
+    },
+  ],
+  faqHeading: 'Pertanyaan yang Sering Diajukan tentang Pelatihan Regu Pemadam & Fire Warden',
+  faqs: [
+    {
+      q: 'Apa perbedaan Fire Warden (Kelas D) dengan Regu Pemadam Kebakaran (Kelas C)?',
+      a: 'Fire Warden atau Petugas Peran Kebakaran (Kelas D) bertugas di area/lantai masing-masing untuk pencegahan, evakuasi, dan pemadaman awal memakai APAR. Regu Penanggulangan Kebakaran (Kelas C) adalah tim inti tanggap darurat (ERT) yang dilatih memadamkan kebakaran menggunakan sistem hydrant, selang bertekanan, dan peralatan pemadaman terpadu.',
+    },
+    {
+      q: 'Berapa jumlah minimal Fire Warden (Kelas D) yang wajib dimiliki perusahaan?',
+      a: 'Mengacu pada ketentuan Kepmenaker 186/1999, perusahaan wajib memiliki minimal 2 orang Petugas Peran Kebakaran untuk setiap 25 tenaga kerja, dan sebarannya perlu memperhatikan pembagian shift kerja serta lantai gedung.',
+    },
+    {
+      q: 'Apakah peserta langsung mendapat lisensi Kemnaker RI setelah lulus?',
+      a: 'Ya. Peserta yang mengikuti pembinaan melalui PJK3 mitra berlisensi Kemnaker RI dan dinyatakan lulus evaluasi teori serta praktik akan diajukan penerbitan sertifikat dan lisensi K3 Kebakaran resmi dari Kemnaker RI.',
+    },
+    {
+      q: 'Apakah boleh langsung ikut Kelas C tanpa mengambil Kelas D terlebih dahulu?',
+      a: 'Dalam praktik penyelenggaraan PJK3 mitra, pelatihan Kelas C dapat diikuti langsung apabila kurikulum materi dasar Kelas D telah tercakup atau sesuai persyaratan pembinaan jenjang regu pemadam yang dibuka pada gelombang tersebut. Tim kami akan mengecek opsi gelombang yang paling tepat untuk tim Anda.',
+    },
+    {
+      q: 'Apakah praktik pemadaman api dan hydrant bisa dilakukan di lokasi pabrik kami?',
+      a: 'Bisa pada format in-house training apabila perusahaan memiliki area terbuka yang aman, fasilitas APAR/hydrant memadai, serta izin keselamatan area kerja. Jika fasilitas pabrik tidak memungkinkan penyalaan api terbuka, praktik dapat diarahkan ke fasilitas fire ground mitra.',
+    },
+    {
+      q: 'Siapa saja di perusahaan yang sebaiknya menjadi Fire Warden?',
+      a: 'Perwakilan dari tiap departemen, lantai gedung, gudang, resepsionis/sekuriti, dan kepala shift produksi merupakan kandidat ideal karena mereka paling mengenal tata letak ruangan, penghuni lantai, serta potensi bahaya di area masing-masing.',
+    },
+    {
+      q: 'Apakah pelatihan ini juga relevan untuk gedung perkantoran, hotel, dan rumah sakit?',
+      a: 'Sangat relevan. Gedung bertingkat, hotel, mal, dan rumah sakit memiliki risiko tinggi terkait evakuasi penghuni/pasien yang tidak mengenal gedung, sehingga keberadaan Floor Warden Kelas D dan Regu Pemadam Kelas C menjadi standar wajib manajemen gedung dan akreditasi.',
+    },
+    {
+      q: 'Apakah sertifikat Kelas D dan Kelas C memiliki masa berlaku?',
+      a: 'Ya, lisensi K3 memiliki masa berlaku yang tertera pada kartu kewenangan (umumnya 5 tahun) dan perlu diperpanjang sebelum masa berlakunya habis agar status kepatuhan perusahaan tetap terjaga.',
+    },
+  ],
+  ctaHeading: 'Siapkan Tim Fire Warden & Regu Pemadam Bersertifikat di Fasilitas Anda',
+  cta: 'Hubungi tim kami untuk mendapatkan jadwal kelas publik terdekat atau penawaran in-house training Kelas D dan Kelas C sesuai jumlah shift dan karyawan di lokasi Anda.',
+  related: [
+    { href: '/pelatihan-k3-kebakaran/', text: 'Pelatihan K3 Penanggulangan Kebakaran (Kelas A–D)' },
+    { href: '/pelatihan-ahli-k3-kebakaran-jakarta/', text: 'Pelatihan Ahli K3 Kebakaran Jakarta' },
+    { href: '/fire-risk-assessment/', text: 'Jasa Fire Risk Assessment Gedung & Pabrik' },
+    { href: '/emergency-response-plan/', text: 'Konsultasi Emergency Response Plan (ERP)' },
+    { href: '/pelatihan-petugas-p3k-kemnaker-bnsp/', text: 'Pelatihan Petugas P3K Kemnaker & BNSP' },
+    { href: '/pelatihan-teknisi-k3-listrik/', text: 'Pelatihan Teknisi K3 Listrik Kemnaker RI' },
+    { href: '/jadwal-pelatihan-k3-2027/', text: 'Jadwal Pelatihan K3 2027' },
+    { href: '/minta-penawaran/', text: 'Form Permintaan Penawaran' },
+  ],
+  sources: [
+    { href: 'https://jdih.kemnaker.go.id', text: 'JDIH Kemnaker RI — Kepmenaker No. Kep-186/MEN/1999 tentang Unit Penanggulangan Kebakaran di Tempat Kerja' },
+    { text: 'Undang-Undang No. 1 Tahun 1970 tentang Keselamatan Kerja' },
+    { text: 'Permenakertrans No. Per-04/MEN/1980 tentang Syarat Pemasangan dan Pemeliharaan APAR' },
+  ],
+};
+---
+<ServiceLayout page={page} />

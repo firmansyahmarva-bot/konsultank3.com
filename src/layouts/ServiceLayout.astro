@@ -65,7 +65,12 @@ if (kind === 'service') {
   graph.push({
     '@type': 'Course', '@id': url + '#course', name: page.h1, description, url, provider,
     inLanguage: 'id',
-    hasCourseInstance: { '@type': 'CourseInstance', courseMode: ['Onsite', 'Blended'], location: 'Indonesia' },
+    hasCourseInstance: {
+      '@type': 'CourseInstance',
+      courseMode: ['Onsite', 'Blended'],
+      location: 'Indonesia',
+      courseSchedule: page.courseSchedule || { '@type': 'Schedule', repeatFrequency: 'P1M' },
+    },
   });
 } else if (kind === 'hub') {
   graph.push({ '@type': 'CollectionPage', '@id': url + '#page', name: page.h1, description, url, isPartOf: { '@type': 'WebSite', url: 'https://konsultank3.com' } });

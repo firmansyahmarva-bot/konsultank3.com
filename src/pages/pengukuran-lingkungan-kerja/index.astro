@@ -112,6 +112,44 @@ const page = {
         'Minta setiap penawaran menyebutkan daftar titik dan parameter, metode, kalibrasi alat, kompetensi personel, serta format laporan agar perbandingan adil.',
       ],
     },
+    {
+      id: 'sektor-prioritas', nav: 'Prioritas per Sektor',
+      heading: 'Parameter Lingkungan Kerja Prioritas Menurut Jenis Tempat Kerja',
+      paragraphs: [
+        'Tidak semua fasilitas memerlukan seluruh parameter pengujian sekaligus. Pemilihan titik dan parameter yang tepat membantu perusahaan mengendalikan anggaran sekaligus menjawab temuan audit pengawas ketenagakerjaan maupun auditor SMK3/ISO 45001 secara tepat sasaran.',
+      ],
+      table: {
+        headers: ['Jenis Fasilitas', 'Parameter Fisika & Kimia Prioritas', 'Area Pengukuran yang Umum Diperiksa'],
+        rows: [
+          ['Pabrik manufaktur, logam & otomotif', 'Kebisingan (dBA), iklim kerja panas (ISBB), pencahayaan, debu total/respirabel, uap pelarut/logam', 'Lini stamping/press, area pengelasan, ruang kompresor/genset, area pengecatan'],
+          ['Gudang logistik & pusat distribusi', 'Pencahayaan lorong rak, emisi gas buang (CO/NOx) di area bongkar muat, kebisingan, ergonomi angkat beban', 'Area dock loading, lorong racking tinggi, ruang pengisian baterai forklift, ruang packing'],
+          ['Gedung perkantoran, hotel & rumah sakit', 'Kualitas udara dalam ruangan (IAQ: CO2, suhu, kelembapan, mikrobiologi), pencahayaan layar kerja, ergonomi', 'Ruang kerja tertutup ber-AC sentral, ruang genset basement, laboratorium, ruang laundry/boiler RS'],
+          ['Pabrik kimia, petrokimia & laboratorium', 'Gas/uap bahan kimia berbahaya (VOC, BTX, amonia, H2S), ventilasi lokal (fume hood), paparan personal', 'Area reaktor/mixing, tangki penyimpanan bahan kimia, area sampling, laboratorium QA/QC'],
+        ],
+      },
+      links: [
+        { href: '/industri/manufaktur/', text: 'Solusi K3 sektor manufaktur & pabrik' },
+        { href: '/industri/rumah-sakit-faskes/', text: 'Solusi K3 rumah sakit & fasilitas kesehatan' },
+        { href: '/industri/kimia-petrokimia/', text: 'Solusi K3 industri kimia & petrokimia' },
+      ],
+    },
+    {
+      id: 'persiapan-lokasi', nav: 'Persiapan Lapangan',
+      heading: 'Persiapan Perusahaan Sebelum Hari Pengukuran Lingkungan Kerja',
+      paragraphs: [
+        'Pengukuran yang valid membutuhkan kondisi kerja yang representatif dan koordinasi area yang tertib. Persiapan sederhana sebelum tim penguji tiba akan mencegah pengukuran ulang dan memastikan seluruh titik dapat diselesaikan sesuai jadwal.',
+      ],
+      list: [
+        'Siapkan denah tata letak (layout) area kerja beserta perkiraan jumlah pekerja yang berada di tiap titik selama shift normal.',
+        'Pastikan mesin, sistem ventilasi, dan pencahayaan beroperasi dalam kondisi produksi normal (bukan saat mesin dimatikan untuk pemeliharaan).',
+        'Sediakan Safety Data Sheet (SDS) untuk bahan kimia yang digunakan agar penentuan metode sampling kimia dan analisis laboratorium tepat.',
+        'Tunjuk pendamping HSE atau kepala area yang memahami akses lokasi, aturan APD wajib, serta izin masuk ke ruang produksi atau utilitas.',
+        'Kumpulkan hasil pengukuran lingkungan kerja periode sebelumnya (jika tersedia) agar tim dapat membandingkan tren paparan sebelum dan sesudah pengendalian diterapkan.',
+      ],
+      paragraphs: [
+        'Koordinasi awal yang rapi memastikan seluruh titik pengukuran dapat diselesaikan tepat waktu tanpa mengganggu target produksi harian maupun jam istirahat pekerja.',
+      ],
+    },
   ],
   faqHeading: 'Pertanyaan yang Sering Diajukan tentang Pengukuran Lingkungan Kerja',
   faqs: [

@@ -38,7 +38,7 @@ for (const file of files) {
   }
 
   const htmlNoScripts = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '');
-  const waMatches = htmlNoScripts.match(/https:\/\/wa\.me\/6289510253435\?text=[^"'\s<>]+/gi) || [];
+  const waMatches = htmlNoScripts.match(/https:\/\/wa\.me\/628212628696\?text=[^"'\s<>]+/gi) || [];
   for (const link of waMatches) {
     waCount++;
     const decoded = decodeURIComponent(link.split('?text=')[1] || '');
